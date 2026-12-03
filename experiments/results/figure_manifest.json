@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-01T19:41:11Z",
+  "generated_by": "experiments/generate_figures.py",
+  "style": {
+    "palette": "Okabe-Ito",
+    "pdf_fonttype": 42,
+    "ps_fonttype": 42,
+    "png_dpi": 300,
+    "overlap_check_passed": true
+  },
+  "figures": [
+    {
+      "figure_id": "fig1_architecture",
+      "pdf_path": "paper/figures/fig1_architecture.pdf",
+      "png_path": "paper/figures/fig1_architecture.png",
+      "dpi": 300,
+      "dimensions_in": [
+        7.16,
+        5.2
+      ],
+      "source_csvs": [
+        "experiments/results/summary.json"
+      ],
+      "caption_summary": "System architecture of the 9-organ standing bipedal bio-robot (0.62 m rig) linking oral mastication, esophageal peristalsis, gastric hydrolysis (40 mL), intestinal absorption, colon-salivary water recycling (30 mL tank, 92% colon auto-purge), the 4-tier energy cascade (14.5 kJ/g COD, 48-cell MFC, 2.5 J buffer, 0.5 F supercapacitor, 36% tendon saving), and closed-loop Kalman-filtered MFCTS thermotaxis.",
+      "panels": [
+        {
+          "panel_id": "a",
+          "title": "9-Organ Bipedal Cutaway",
+          "variables": [
+            "organs_1_to_9",
+            "tendon_elastic_return_pct",
+            "sensor_offset_m"
+          ],
+          "units": [
+            "organ_index",
+            "%",
+            "m"
+          ]
+        },
+        {
+          "panel_id": "b",
+          "title": "Digestive Mass, H2O Recycling & 4-Tier Energy Cascade",
+          "variables": [
+            "reservoir_ml",
+            "water_tank_ml",
+            "colon_waste_ml",
+            "cap_voltage_v",
+            "drive_power_mw"
+          ],
+          "units": [
+            "mL",
+            "mL",
+            "mL",
+            "V",
+            "mW"
+          ]
+        },
+        {
+          "panel_id": "c",
+          "title": "Organ 9: Closed-Loop MFCTS & Kalman Thermotaxis",
+          "variables": [
+            "load_ohm",
+            "filtered_mv",
+            "slope_mv_s",
+            "delta_t_c"
+          ],
+          "units": [
+            "Ohm",
+            "mV",
+            "mV/s",
+            "degC"
+          ]
+        }
+      ]
+    },
+    {
+      "figure_id": "fig2_feedstock_kinetics",
+      "pdf_path": "paper/figures/fig2_feedstock_kinetics.pdf",
+      "png_path": "paper/figures/fig2_feedstock_kinetics.png",
+      "dpi": 300,
+      "dimensions_in": [
+        7.16,
+        6.05
+      ],
+      "source_csvs": [
+        "experiments/results/exp1_feedstock_timeseries.csv",
+        "experiments/results/exp1_feedstock_summary.csv"
+      ],
+      "caption_summary": "Comparative 1,200 s digestion and bioelectrochemical performance of 10 mL boluses across five feedstocks plus no-feed basal control, capturing oral chewing cutoffs (0.1-5.9 s), gastric hydrolysis rates, blood-fuel absorption, MFC stack peak/mean power, marginal COD/energy yields, and buffered pH trajectories.",
+      "panels": [
+        {
+          "panel_id": "a",
+          "title": "Oral Comminution & Swallow",
+          "variables": [
+            "mouth_particle_mm"
+          ],
+          "units": [
+            "mm"
+          ]
+        },
+        {
+          "panel_id": "b",
+          "title": "Gastric Particulate Hydrolysis",
+          "variables": [
+            "particulate_cod_g_l"
+          ],
+          "units": [
+            "g/L"
+          ]
+        },
+        {
+          "panel_id": "c",
+          "title": "Intestinal Absorption & Fuel",
+          "variables": [
+            "blood_fuel_g_l"
+          ],
+          "units": [
+            "g/L"
+          ]
+        },
+        {
+          "panel_id": "d",
+          "title": "48-Cell MFC Stack Output",
+          "variables": [
+            "stack_power_mw"
+          ],
+          "units": [
+            "mW"
+          ]
+        },
+        {
+          "panel_id": "e",
+          "title": "Marginal Yield (10 mL Bolus)",
+          "variables": [
+            "marginal_energy_mj",
+            "marginal_digested_mg_cod"
+          ],
+          "units": [
+            "mJ",
+            "mg"
+          ]
+        },
+        {
+          "panel_id": "f",
+          "title": "Gastric pH & Conductivity Shift",
+          "variables": [
+            "stomach_ph"
+          ],
+          "units": [
+            "pH"
+          ]
+        }
+      ]
+    },
+    {
+      "figure_id": "fig3_mfcts_thermotaxis",
+      "pdf_path": "paper/figures/fig3_mfcts_thermotaxis.pdf",
+      "png_path": "paper/figures/fig3_mfcts_thermotaxis.png",
+      "dpi": 300,
+      "dimensions_in": [
+        7.16,
+        5.05
+      ],
+      "source_csvs": [
+        "experiments/results/exp2_thermotaxis_trajectories.csv",
+        "experiments/results/exp2_stepped_stabilizer.csv",
+        "experiments/results/exp3_kalman_timeseries.csv",
+        "experiments/results/exp3_kalman_summary.csv"
+      ],
+      "caption_summary": "Closed-loop MFCTS thermotaxis and 1D Kalman denoising: (a) 2D arena avoidance triggered by dV/dt > 0.032 mV/s 1.4 s ahead of Delta-T > 1.05 C; (b)-(c) active R_L regulation clamping baseline drift across 73-500 uL/min and 85 C disturbance near 24.0 mV vs open-loop 44.6 mV; (d) 20-seed Kalman denoising reducing RMSE by 46.7-61.6%.",
+      "panels": [
+        {
+          "panel_id": "a",
+          "title": "2D Arena Thermotaxis (74 C)",
+          "variables": [
+            "x",
+            "y",
+            "left_temp_c"
+          ],
+          "units": [
+            "m",
+            "m",
+            "degC"
+          ]
+        },
+        {
+          "panel_id": "b",
+          "title": "Pump Sweep & Thermal Rejection",
+          "variables": [
+            "filtered_mv",
+            "pump_rate_ul_min"
+          ],
+          "units": [
+            "mV",
+            "uL/min"
+          ]
+        },
+        {
+          "panel_id": "c",
+          "title": "Adaptive R_L & Thermal Rise",
+          "variables": [
+            "load_ohm",
+            "temp_c"
+          ],
+          "units": [
+            "kOhm",
+            "degC"
+          ]
+        },
+        {
+          "panel_id": "d",
+          "title": "Kalman Denoising (20-Seed Bench)",
+          "variables": [
+            "raw_mv",
+            "filtered_mv",
+            "true_mv"
+          ],
+          "units": [
+            "mV",
+            "mV",
+            "mV"
+          ]
+        }
+      ]
+    },
+    {
+      "figure_id": "fig4_energy_locomotion",
+      "pdf_path": "paper/figures/fig4_energy_locomotion.pdf",
+      "png_path": "paper/figures/fig4_energy_locomotion.png",
+      "dpi": 300,
+      "dimensions_in": [
+        7.16,
+        4.85
+      ],
+      "source_csvs": [
+        "experiments/results/exp4_energy_timeseries.csv",
+        "experiments/results/exp4_organ_power.csv"
+      ],
+      "caption_summary": "Four-tier energy cascade and 36% elastic tendon return under low-fuel start and delayed 15 mL bread refeed (t=650 s): elastic tendons delay first brownout from 538.7 s to 1,278.8 s, cut active drive draw from 1.850 to 1.184 mW (-36.0%), and raise autonomous uptime from 54.6% to 85.2% (+59.4% distance).",
+      "panels": [
+        {
+          "panel_id": "a",
+          "title": "Tier 4 Supercapacitor & Hysteresis",
+          "variables": [
+            "cap_voltage_v"
+          ],
+          "units": [
+            "V"
+          ]
+        },
+        {
+          "panel_id": "b",
+          "title": "Tier 3 Buffer Trickle-Assist",
+          "variables": [
+            "buffer_soc_pct"
+          ],
+          "units": [
+            "%"
+          ]
+        },
+        {
+          "panel_id": "c",
+          "title": "Organ Active Power Budget",
+          "variables": [
+            "active_power_mw"
+          ],
+          "units": [
+            "mW"
+          ]
+        },
+        {
+          "panel_id": "d",
+          "title": "Autonomous Range & Uptime",
+          "variables": [
+            "distance_m",
+            "active_walking_s"
+          ],
+          "units": [
+            "m",
+            "s"
+          ]
+        }
+      ]
+    },
+    {
+      "figure_id": "fig5_homeostasis",
+      "pdf_path": "paper/figures/fig5_homeostasis.pdf",
+      "png_path": "paper/figures/fig5_homeostasis.png",
+      "dpi": 300,
+      "dimensions_in": [
+        7.16,
+        4.95
+      ],
+      "source_csvs": [
+        "experiments/results/exp5_homeostasis_timeseries.csv"
+      ],
+      "caption_summary": "Five-hour (18,000 s, dt=2.5 s) multi-feed homeostasis across 2.5 h food-waste feeding, 1.0 h fasting, and 1.5 h anaerobic-sludge feeding: natural colon auto-purge triggers at 16.56 mL (t=7,890 s), colon-salivary recycling recovers 229.6 mL water, biofilm activity adapts smoothly in [0.65, 1.35], and supercapacitor voltage stays above 1.61 V (100% uptime).",
+      "panels": [
+        {
+          "panel_id": "a",
+          "title": "Gastric Volume & COD Homeostasis",
+          "variables": [
+            "reservoir_ml",
+            "total_cod_g_l"
+          ],
+          "units": [
+            "mL",
+            "g/L"
+          ]
+        },
+        {
+          "panel_id": "b",
+          "title": "Colon Sludge & Auto-Purge",
+          "variables": [
+            "colon_waste_ml"
+          ],
+          "units": [
+            "mL"
+          ]
+        },
+        {
+          "panel_id": "c",
+          "title": "Salivary Tank & Water Recovery",
+          "variables": [
+            "water_tank_ml",
+            "water_recycled_ml"
+          ],
+          "units": [
+            "mL",
+            "mL"
+          ]
+        },
+        {
+          "panel_id": "d",
+          "title": "Biofilm Adaptation & V_cap Stability",
+          "variables": [
+            "biofilm_activity",
+            "cap_voltage_v"
+          ],
+          "units": [
+            "dimensionless",
+            "V"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1700 @@
+{
+  "generated_at_utc": "2026-12-01T19:40:00Z",
+  "api_version": "ClinicalTrials.gov REST API v2",
+  "tool": "clinical_trials_api.py",
+  "domains": {
+    "closed_loop_metabolic": {
+      "label": "Closed-Loop Metabolic & Artificial Pancreas Control",
+      "organ_link": "Organs 6 & 9 (4-Tier Energy & Closed-Loop Load Homeostasis)",
+      "queries": [
+        {
+          "name": "artificial_pancreas_landscape",
+          "command": "clinical_trials_api.py count --intervention \"closed-loop artificial pancreas\"",
+          "totalCount": 215
+        },
+        {
+          "name": "artificial_pancreas_top10",
+          "command": "clinical_trials_api.py search --intervention \"closed-loop artificial pancreas\" --sort EnrollmentCount:desc --limit 10 --count-total",
+          "totalCount": 215
+        }
+      ],
+      "studies": [
+        {
+          "nctId": "NCT06081231",
+          "briefTitle": "Open-Source Artificial Pancreas System Use Among People With Type 1 Diabetes Mellitus in China",
+          "overallStatus": "UNKNOWN",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 500,
+          "conditions": [
+            "Type 1 Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "open-source APS;"
+            }
+          ],
+          "startDate": "2019-01-01",
+          "completionDate": "2026-06-01",
+          "leadSponsor": "Third Affiliated Hospital, Sun Yat-Sen University",
+          "url": "https://clinicaltrials.gov/study/NCT06081231"
+        },
+        {
+          "nctId": "NCT04200313",
+          "briefTitle": "The Insulin-Only Bionic Pancreas Pivotal Trial",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 440,
+          "conditions": [
+            "Diabetes Mellitus",
+            "Type 1 Diabetes",
+            "Diabetes Mellitus, Type 1"
+          ],
+          "interventions": [
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "Bionic Pancreas (BP) with Aspart or Lispro"
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "Bionic Pancreas with Fiasp (BPFiasp)"
+            },
+            {
+              "type": "OTHER",
+              "name": "Usual Care (UC)"
+            },
+            {
+              "type": "OTHER",
+              "name": "BP Guidance Insulin Dosing"
+            }
+          ],
+          "startDate": "2020-03-31",
+          "completionDate": "2022-01-14",
+          "leadSponsor": "Jaeb Center for Health Research",
+          "url": "https://clinicaltrials.gov/study/NCT04200313"
+        },
+        {
+          "nctId": "NCT05669547",
+          "briefTitle": "Dual Hormone Closed Loop in Type 1 Diabetes",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 243,
+          "conditions": [
+            "Diabetes Mellitus, Type 1",
+            "Diabetes type1",
+            "Diabetes"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "dual hormone fully closed loop (DHFCL)"
+            }
+          ],
+          "startDate": "2023-10-03",
+          "completionDate": "2025-10-15",
+          "leadSponsor": "UMC Utrecht",
+          "url": "https://clinicaltrials.gov/study/NCT05669547"
+        },
+        {
+          "nctId": "NCT07011147",
+          "briefTitle": "Primary Care Pragmatic, Real World Experience for Automated Insulin Delivery",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 240,
+          "conditions": [
+            "Type 1 Diabetes (T1D)",
+            "Type 2 Diabetes",
+            "Diabetes, Autoimmune",
+            "Diabetes Mellitus",
+            "Diabetes Mellitus Type 2",
+            "Diabetes Mellitus, Type I",
+            "Diabetes, Type II",
+            "Diabetes",
+            "Diabetes Mellitus, Insulin-Dependent",
+            "Diabetes Mellitus Type II",
+            "Diabetes Type 2 on Insulin"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Bionic Pancreas"
+            },
+            {
+              "type": "OTHER",
+              "name": "Routine Care"
+            }
+          ],
+          "startDate": "2026-01-16",
+          "completionDate": "2029-04-01",
+          "leadSponsor": "University of Colorado, Denver",
+          "url": "https://clinicaltrials.gov/study/NCT07011147"
+        },
+        {
+          "nctId": "NCT07835685",
+          "briefTitle": "Glycemic Control and Quality of Life Evolution for Patients With T1D Using the myLoop Powered by CamAPS FX System in Combination With FreeStyle Libre 3 / 3 Plus Sensors in France",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 220,
+          "conditions": [
+            "Diabetes Type 1"
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "No Intervention: Observational Cohort"
+            }
+          ],
+          "startDate": "2026-10",
+          "completionDate": "2028-04",
+          "leadSponsor": "mylife Diabetes Care AG",
+          "url": "https://clinicaltrials.gov/study/NCT07835685"
+        },
+        {
+          "nctId": "NCT06469593",
+          "briefTitle": "Automated Insulin Delivery for Type 1 Diabetes - Beyond Glucose Metrics",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 200,
+          "conditions": [
+            "Diabetes Mellitus, Type 1"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Automated insuling delivery system"
+            }
+          ],
+          "startDate": "2024-06-15",
+          "completionDate": "2027-12-31",
+          "leadSponsor": "Steno Diabetes Center Copenhagen",
+          "url": "https://clinicaltrials.gov/study/NCT06469593"
+        },
+        {
+          "nctId": "NCT06214780",
+          "briefTitle": "Effect of Heatwaves on Glycemic Control in People With Type 1 Diabetes Treated With Artificial Pancreas",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 193,
+          "conditions": [
+            "Type 1 Diabetes"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "advanced hybrid closed-loop"
+            }
+          ],
+          "startDate": "2024-01-22",
+          "completionDate": "2024-05-31",
+          "leadSponsor": "Castilla-La Mancha Health Service",
+          "url": "https://clinicaltrials.gov/study/NCT06214780"
+        },
+        {
+          "nctId": "NCT06834334",
+          "briefTitle": "Clinical Effectiveness of Advanced Hybrid Closed-loop Systems for Achieving Time in Tight Range Among T1D Patients",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 189,
+          "conditions": [
+            "Type 1 Diabetes (T1D)"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "MM780G"
+            },
+            {
+              "type": "DEVICE",
+              "name": "TTSX2"
+            },
+            {
+              "type": "DEVICE",
+              "name": "CamAPS"
+            }
+          ],
+          "startDate": "2025-02-27",
+          "completionDate": "2025-10-01",
+          "leadSponsor": "Castilla-La Mancha Health Service",
+          "url": "https://clinicaltrials.gov/study/NCT06834334"
+        },
+        {
+          "nctId": "NCT04190277",
+          "briefTitle": "Safety Assessment of DBLUS System in Adolescent and Adult Patients With Type 1 Diabetes and Assessment of Its Clinical Efficacy (DIABELOOP SP8)",
+          "overallStatus": "TERMINATED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 184,
+          "conditions": [
+            "Diabetes Mellitus, Type 1",
+            "Closed-Loop"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Open-loop condition"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Closed-loop condition"
+            }
+          ],
+          "startDate": "2020-01-07",
+          "completionDate": "2020-06-16",
+          "leadSponsor": "Centre d'Etudes et de Recherche pour l'Intensification du Traitement du Diab\u00e8te",
+          "url": "https://clinicaltrials.gov/study/NCT04190277"
+        },
+        {
+          "nctId": "NCT03563313",
+          "briefTitle": "The International Diabetes Closed Loop (iDCL) Trial: Clinical Acceptance of the Artificial Pancreas",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 168,
+          "conditions": [
+            "Type 1 Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "t:slim X2 with Control-IQ Technology & Dexcom G6 CGM"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Sensor-augmented pump (SAP)"
+            }
+          ],
+          "startDate": "2018-06-28",
+          "completionDate": "2019-04-08",
+          "leadSponsor": "University of Virginia",
+          "url": "https://clinicaltrials.gov/study/NCT03563313"
+        },
+        {
+          "nctId": "NCT03368937",
+          "briefTitle": "A Pilot Test of t:Slim X2 With Control-IQ Technology",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 5,
+          "conditions": [
+            "Type1 Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Tandem t:slim X2 with Control-IQ Technology"
+            }
+          ],
+          "startDate": "2017-12-08",
+          "completionDate": "2017-12-11",
+          "leadSponsor": "University of Virginia",
+          "url": "https://clinicaltrials.gov/study/NCT03368937"
+        },
+        {
+          "nctId": "NCT02750267",
+          "briefTitle": "Closed-Loop Control in Young Children 5-8 Years Old Using DiAs Platform",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 12,
+          "conditions": [
+            "Diabetes Mellitus, Type 1"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Diabetes Assistant (DiAs) with Closed-Loop"
+            }
+          ],
+          "startDate": "2016-05",
+          "completionDate": "2016-05",
+          "leadSponsor": "University of Virginia",
+          "url": "https://clinicaltrials.gov/study/NCT02750267"
+        }
+      ]
+    },
+    "gi_motility_and_dysphagia": {
+      "label": "GI Motility / Gastric Electrical Stimulation & Dysphagia Biofeedback",
+      "organ_link": "Organs 1-3 (BioSRM/ChewBot Mastication, Peristaltic Esophagus, SoGut/NERDT Stomach)",
+      "queries": [
+        {
+          "name": "gastroparesis_ges",
+          "command": "clinical_trials_api.py count --condition \"gastroparesis\" --intervention \"gastric electrical stimulation\"",
+          "totalCount": 23
+        },
+        {
+          "name": "dysphagia_biofeedback",
+          "command": "clinical_trials_api.py count --condition \"dysphagia\" --intervention \"biofeedback\"",
+          "totalCount": 29
+        }
+      ],
+      "studies": [
+        {
+          "nctId": "NCT03876288",
+          "briefTitle": "Gastroparesis Outcome Longitudinal Database Enrolled Numerically",
+          "overallStatus": "RECRUITING",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 3000,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "GI Neuromodulation"
+            },
+            {
+              "type": "DRUG",
+              "name": "Immunotherapy"
+            },
+            {
+              "type": "PROCEDURE",
+              "name": "Pyloric Therapies"
+            }
+          ],
+          "startDate": "2013-01-01",
+          "completionDate": "2028-01-01",
+          "leadSponsor": "University of Louisville",
+          "url": "https://clinicaltrials.gov/study/NCT03876288"
+        },
+        {
+          "nctId": "NCT05047289",
+          "briefTitle": "Indiana University Gastric Electrical Stimulation Registry",
+          "overallStatus": "ENROLLING_BY_INVITATION",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 1000,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [],
+          "startDate": "2020-10-20",
+          "completionDate": "2030-10-20",
+          "leadSponsor": "Indiana University",
+          "url": "https://clinicaltrials.gov/study/NCT05047289"
+        },
+        {
+          "nctId": "NCT00903799",
+          "briefTitle": "Medico-economic Evaluation of ENTERRA Therapy",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 220,
+          "conditions": [
+            "Gastroparesis",
+            "Vomiting",
+            "Nausea"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Implantation of ENTERRA therapy"
+            }
+          ],
+          "startDate": "2009-06",
+          "completionDate": "2015-11",
+          "leadSponsor": "University Hospital, Rouen",
+          "url": "https://clinicaltrials.gov/study/NCT00903799"
+        },
+        {
+          "nctId": "NCT02159586",
+          "briefTitle": "Cardiac Vagal Effects of GES in Patients With Gastroparesis and Vagal Nerve Action Potentials in Vagus Nerve",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 158,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "gastric electrical stimulator"
+            }
+          ],
+          "startDate": "2012-11-01",
+          "completionDate": "2024-09-16",
+          "leadSponsor": "Indiana University",
+          "url": "https://clinicaltrials.gov/study/NCT02159586"
+        },
+        {
+          "nctId": "NCT07556237",
+          "briefTitle": "Gastric Electrical Stimulation for Abdominal Pain in Patients With Gastroparesis",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 150,
+          "conditions": [
+            "Gastroparesis",
+            "Chronic Abdominal Pain"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Enterra\u2122 neurostimulator"
+            }
+          ],
+          "startDate": "2026-07",
+          "completionDate": "2030-07",
+          "leadSponsor": "University of Louisville",
+          "url": "https://clinicaltrials.gov/study/NCT07556237"
+        },
+        {
+          "nctId": "NCT00157755",
+          "briefTitle": "Enterra Therapy Clinical Study (Gastric Stimulation for Gastroparesis)",
+          "overallStatus": "TERMINATED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 87,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Enterra Therapy"
+            }
+          ],
+          "startDate": "2002-06",
+          "completionDate": "2009-03",
+          "leadSponsor": "MedtronicNeuro",
+          "url": "https://clinicaltrials.gov/study/NCT00157755"
+        },
+        {
+          "nctId": "NCT00432835",
+          "briefTitle": "Temporary Gastric Electrical Stimulation for Drug Refractory Gastroparesis",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "PHASE3"
+          ],
+          "enrollmentCount": 58,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Gastric Electrical Stimulator, Enterra, Medtronics, Inc."
+            }
+          ],
+          "startDate": "2005-08",
+          "completionDate": "2007-11",
+          "leadSponsor": "University of Mississippi Medical Center",
+          "url": "https://clinicaltrials.gov/study/NCT00432835"
+        },
+        {
+          "nctId": "NCT05980455",
+          "briefTitle": "Study of Enterra Programming with Nocturnal Cycling in Gastroparetics",
+          "overallStatus": "UNKNOWN",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Gastroparesis",
+            "Gastroparesis Nondiabetic",
+            "Gastroparesis Due to Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Enterra\u00ae Therapy System"
+            }
+          ],
+          "startDate": "2023-07-10",
+          "completionDate": "2025-12",
+          "leadSponsor": "Enterra Medical, Inc.",
+          "url": "https://clinicaltrials.gov/study/NCT05980455"
+        },
+        {
+          "nctId": "NCT06560307",
+          "briefTitle": "Study of Enhanced Programming Stimulation with the Enterra\u00ae Therapy System",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Gastroparesis",
+            "Gastroparesis Nondiabetic",
+            "Gastroparesis Due to Diabetes Mellitus"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Enterra Therapy System"
+            }
+          ],
+          "startDate": "2024-07-25",
+          "completionDate": "2026-12",
+          "leadSponsor": "Enterra Medical, Inc.",
+          "url": "https://clinicaltrials.gov/study/NCT06560307"
+        },
+        {
+          "nctId": "NCT04207996",
+          "briefTitle": "Vagus Nerve Response in Gastroparesis Patients",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 45,
+          "conditions": [
+            "Gastroparesis"
+          ],
+          "interventions": [],
+          "startDate": "2019-09-01",
+          "completionDate": "2021-05-27",
+          "leadSponsor": "Indiana University",
+          "url": "https://clinicaltrials.gov/study/NCT04207996"
+        },
+        {
+          "nctId": "NCT06370390",
+          "briefTitle": "Community-based Group Rehabilitation Program for Stroke Patients With Dysphagia",
+          "overallStatus": "UNKNOWN",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 200,
+          "conditions": [
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "swallowing function training"
+            }
+          ],
+          "startDate": "2024-04",
+          "completionDate": "2024-06",
+          "leadSponsor": "Copka Sonpashan",
+          "url": "https://clinicaltrials.gov/study/NCT06370390"
+        },
+        {
+          "nctId": "NCT04889170",
+          "briefTitle": "Prevalence of Subclinical and Clinical Dysphagia in Parkinson's Disease",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 180,
+          "conditions": [
+            "Parkinson Disease",
+            "Dysphagia"
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Intervention"
+            }
+          ],
+          "startDate": "2020-12-01",
+          "completionDate": "2022-12-01",
+          "leadSponsor": "Neurological Rehabilitation Hospital Rosenh\u00fcgel",
+          "url": "https://clinicaltrials.gov/study/NCT04889170"
+        },
+        {
+          "nctId": "NCT07035912",
+          "briefTitle": "Parent Implemented Oral Nutrition, Eating, and Esophageal Reflexes Reintegration Protocol: RCT",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 130,
+          "conditions": [
+            "Deglutition Disorders in Infants",
+            "Chronic Tube Feeding in Hospitalized Infants"
+          ],
+          "interventions": [
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "PIONEER Protocol"
+            }
+          ],
+          "startDate": "2027-07-01",
+          "completionDate": "2032-06-30",
+          "leadSponsor": "Nationwide Children's Hospital",
+          "url": "https://clinicaltrials.gov/study/NCT07035912"
+        },
+        {
+          "nctId": "NCT05700825",
+          "briefTitle": "Rehabilitation of Airway Protection in Parkinson's Disease",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "PHASE2"
+          ],
+          "enrollmentCount": 120,
+          "conditions": [
+            "Parkinson Disease",
+            "Dysphagia"
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Expiratory Muscle Strength Training + Cough Skill Training"
+            }
+          ],
+          "startDate": "2022-08-11",
+          "completionDate": "2027-09-01",
+          "leadSponsor": "Teachers College, Columbia University",
+          "url": "https://clinicaltrials.gov/study/NCT05700825"
+        },
+        {
+          "nctId": "NCT06638944",
+          "briefTitle": "Wearable Biofeedback for Swallowing Disorders Rehabilitation in Stroke and Parkinson Disease",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "PHASE2"
+          ],
+          "enrollmentCount": 120,
+          "conditions": [
+            "Dysphagia",
+            "Stroke",
+            "Parkinson Disease"
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "In-person sEMG-biofeedback"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Remote sEMG-biofeedback"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Standard-of-care treatment"
+            }
+          ],
+          "startDate": "2025-07-22",
+          "completionDate": "2029-04-30",
+          "leadSponsor": "University of Illinois at Urbana-Champaign",
+          "url": "https://clinicaltrials.gov/study/NCT06638944"
+        },
+        {
+          "nctId": "NCT05591040",
+          "briefTitle": "Biofeedback as an Adjunctive Treatment for Post-stroke Dysphagia",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 100,
+          "conditions": [
+            "Dysphagia",
+            "Rehabilitation",
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Biofeedback"
+            },
+            {
+              "type": "OTHER",
+              "name": "Conventional"
+            }
+          ],
+          "startDate": "2022-10-30",
+          "completionDate": "2027-12-03",
+          "leadSponsor": "IRCCS San Camillo, Venezia, Italy",
+          "url": "https://clinicaltrials.gov/study/NCT05591040"
+        },
+        {
+          "nctId": "NCT07798401",
+          "briefTitle": "Digital Intelligent Tongue-Pressure Biofeedback Resistance Training for Post-Stroke Dysphagia: A Randomized Controlled Trial",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "PHASE2"
+          ],
+          "enrollmentCount": 80,
+          "conditions": [
+            "Dysphagia",
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Digital Intelligent Tongue-Pressure Biofeedback Resistance Training"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Conventional Tongue-Pressure Resistance Training"
+            }
+          ],
+          "startDate": "2026-06-05",
+          "completionDate": "2028-12-30",
+          "leadSponsor": "First People's Hospital of Foshan",
+          "url": "https://clinicaltrials.gov/study/NCT07798401"
+        },
+        {
+          "nctId": "NCT02576470",
+          "briefTitle": "Motor Learning in Dysphagia Rehabilitation",
+          "overallStatus": "TERMINATED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 74,
+          "conditions": [
+            "Dysphagia",
+            "Swallowing Disorders",
+            "Deglutition Disorders",
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Biofeedback"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Transcranial Direct Current Stimulation"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Financial Reward"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "targeted dysphagia training maneuver"
+            },
+            {
+              "type": "RADIATION",
+              "name": "Videofluoroscopy (VF) and Barium"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Transcranial Magnetic Stimulation"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Submental Electromyography"
+            }
+          ],
+          "startDate": "2015-11",
+          "completionDate": "2019-09-19",
+          "leadSponsor": "University of Florida",
+          "url": "https://clinicaltrials.gov/study/NCT02576470"
+        },
+        {
+          "nctId": "NCT07894315",
+          "briefTitle": "EEG Feedback-Based Vagus Nerve Stimulation for Post-Stroke Dysphagia",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 60,
+          "conditions": [
+            "Ischemic Stroke",
+            "Post-stroke Dysphagia",
+            "Swallowing Disorders"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "EEG Biofeedback-Guided taVNS"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Conventional taVNS"
+            }
+          ],
+          "startDate": "2026-11",
+          "completionDate": "2027-12",
+          "leadSponsor": "First Affiliated Hospital of Fujian Medical University",
+          "url": "https://clinicaltrials.gov/study/NCT07894315"
+        },
+        {
+          "nctId": "NCT06269718",
+          "briefTitle": "The Changes of Masticatory / Swallowing Functions and Oropharyngeal Muscle Mass on Sonography After Comprehensive Swallowing Training and Tongue - Pressure Resistance Training in Stroke Patients With Dysphagia",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 60,
+          "conditions": [
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "swallowing therapy"
+            },
+            {
+              "type": "OTHER",
+              "name": "IOPI therapy"
+            }
+          ],
+          "startDate": "2023-12-01",
+          "completionDate": "2024-07-31",
+          "leadSponsor": "Chang Gung Memorial Hospital",
+          "url": "https://clinicaltrials.gov/study/NCT06269718"
+        }
+      ]
+    },
+    "bioelectronic_medicine": {
+      "label": "Bioelectronic Medicine & Autonomic Biosensing",
+      "organ_link": "Organs 5, 6 & 9 (Living MFC Thermosensor & Autonomic Sensing)",
+      "queries": [
+        {
+          "name": "intervention_bioelectronic",
+          "command": "clinical_trials_api.py count --intervention \"bioelectronic\"",
+          "totalCount": 8
+        },
+        {
+          "name": "term_bioelectronic_medicine",
+          "command": "clinical_trials_api.py search --term \"bioelectronic medicine\" --sort EnrollmentCount:desc --limit 10 --count-total",
+          "totalCount": 8
+        }
+      ],
+      "studies": [
+        {
+          "nctId": "NCT05250830",
+          "briefTitle": "TrueRelief Efficacy for Post-cesarean Pain (ELECTRON)",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 134,
+          "conditions": [
+            "Post-cesarean Pain"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "TrueRelief device"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Sham TrueRelief device"
+            }
+          ],
+          "startDate": "2022-04-18",
+          "completionDate": "2023-04-16",
+          "leadSponsor": "Ohio State University",
+          "url": "https://clinicaltrials.gov/study/NCT05250830"
+        },
+        {
+          "nctId": "NCT05381116",
+          "briefTitle": "A Sham-Controlled Study to Evaluate the Safety and Efficacy of a Smart, Self-Adjusting, Surgery-Free, Wearable Bladder Neuromodulation System for Overactive Bladder",
+          "overallStatus": "TERMINATED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 125,
+          "conditions": [
+            "Overactive Bladder",
+            "Urinary Urge Incontinence",
+            "Urge Incontinence"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Avation System"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Sham Avation System"
+            }
+          ],
+          "startDate": "2022-04-14",
+          "completionDate": "2023-07-01",
+          "leadSponsor": "Avation Medical, Inc.",
+          "url": "https://clinicaltrials.gov/study/NCT05381116"
+        },
+        {
+          "nctId": "NCT06836375",
+          "briefTitle": "Pilot Study for the Application of Low Power External Bioelectronic Devices in the Diagnosis of Bronchial Asthma.",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Asthma Bronchiale"
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Spirometry test with bronchodilation"
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Methacholine challenge"
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "impulse oscillometry"
+            },
+            {
+              "type": "OTHER",
+              "name": "Measurement of the exhaled FeNO fraction"
+            }
+          ],
+          "startDate": "2025-09-27",
+          "completionDate": "2027-02-27",
+          "leadSponsor": "Acurable Ltd.",
+          "url": "https://clinicaltrials.gov/study/NCT06836375"
+        },
+        {
+          "nctId": "NCT04100486",
+          "briefTitle": "Non-Invasive Bioelectronic Analytics",
+          "overallStatus": "ENROLLING_BY_INVITATION",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 48,
+          "conditions": [
+            "Autonomic Dysfunction",
+            "Autonomic Imbalance",
+            "Autonomic Nervous System Diseases",
+            "Vagus Nerve Autonomic Disorder"
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Standing-Squatting-Standing Test"
+            },
+            {
+              "type": "OTHER",
+              "name": "Deep Breathing Test"
+            },
+            {
+              "type": "OTHER",
+              "name": "Cold Pressor Test"
+            },
+            {
+              "type": "OTHER",
+              "name": "Cold Face Test"
+            },
+            {
+              "type": "OTHER",
+              "name": "Valsalva Maneuver"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Transcutaneous Auricular Vagus Nerve Stimulation (taVNS)"
+            }
+          ],
+          "startDate": "2019-08-29",
+          "completionDate": "2028-07",
+          "leadSponsor": "Northwell Health",
+          "url": "https://clinicaltrials.gov/study/NCT04100486"
+        },
+        {
+          "nctId": "NCT05397951",
+          "briefTitle": "The Validation Study of Bioelectronics",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 22,
+          "conditions": [
+            "Healthy",
+            "Health Behavior"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Multi-modality Noninvasive Biosensor"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Oximeter"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Portable Blood Pressure Monitor"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Vicorder Pulse Wave Velocity Monitor"
+            }
+          ],
+          "startDate": "2024-01-09",
+          "completionDate": "2026-11",
+          "leadSponsor": "University of North Carolina, Chapel Hill",
+          "url": "https://clinicaltrials.gov/study/NCT05397951"
+        },
+        {
+          "nctId": "NCT03784170",
+          "briefTitle": "FemPulse Therapy for Overactive Bladder in Women",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 21,
+          "conditions": [
+            "Urinary Bladder, Overactive"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "FemPulse System"
+            }
+          ],
+          "startDate": "2018-12-11",
+          "completionDate": "2019-12-31",
+          "leadSponsor": "FemPulse Corporation",
+          "url": "https://clinicaltrials.gov/study/NCT03784170"
+        },
+        {
+          "nctId": "NCT03874637",
+          "briefTitle": "FemPulse Therapy First-in-Human Experience",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 15,
+          "conditions": [
+            "Urinary Bladder, Overactive"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Treament"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Sham Control"
+            }
+          ],
+          "startDate": "2017-02-14",
+          "completionDate": "2017-05-17",
+          "leadSponsor": "FemPulse Corporation",
+          "url": "https://clinicaltrials.gov/study/NCT03874637"
+        },
+        {
+          "nctId": "NCT04001426",
+          "briefTitle": "Pilot Phase for an Acute Evaluation of a Non-Implantable Electrical Continence Device",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 2,
+          "conditions": [
+            "Urinary Bladder, Overactive"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "The FemPulse System"
+            }
+          ],
+          "startDate": "2019-04-04",
+          "completionDate": "2019-12-31",
+          "leadSponsor": "FemPulse Corporation",
+          "url": "https://clinicaltrials.gov/study/NCT04001426"
+        },
+        {
+          "nctId": "NCT05339893",
+          "briefTitle": "Trans Auricular Vagus Nerve Stimulation (taVNS) and Robotic Training for Paralyzed Arm After Stroke",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "PHASE2"
+          ],
+          "enrollmentCount": 40,
+          "conditions": [
+            "Stroke",
+            "Hemiparesis"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "In Motion Rehabilitation Robot"
+            }
+          ],
+          "startDate": "2022-09-12",
+          "completionDate": "2026-04-13",
+          "leadSponsor": "Northwell Health",
+          "url": "https://clinicaltrials.gov/study/NCT05339893"
+        },
+        {
+          "nctId": "NCT03385005",
+          "briefTitle": "Evaluating Neuromuscular Stimulation for Restoring Hand Movements",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentCount": 9,
+          "conditions": [
+            "Healthy Volunteers",
+            "Spinal Cord Injury Cervical",
+            "Physical and Rehabilitation Medicine"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Participants will receive neuromuscular electrical stimulation via an investigational (not FDA approved) neuromuscular stimulator."
+            }
+          ],
+          "startDate": "2017-09-15",
+          "completionDate": "2023-10-01",
+          "leadSponsor": "Northwell Health",
+          "url": "https://clinicaltrials.gov/study/NCT03385005"
+        },
+        {
+          "nctId": "NCT03680872",
+          "briefTitle": "Restoring Motor and Sensory Hand Function in Tetraplegia Using a Neural Bypass System",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 7,
+          "conditions": [
+            "Spinal Cord Injuries",
+            "Spinal Cord Injury Cervical"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Bidirectional Neural Bypass System"
+            }
+          ],
+          "startDate": "2019-09-30",
+          "completionDate": "2028-12",
+          "leadSponsor": "Chad Bouton",
+          "url": "https://clinicaltrials.gov/study/NCT03680872"
+        }
+      ]
+    },
+    "bipedal_exoskeletons": {
+      "label": "Powered Bipedal Exoskeletons & Wearable Robotic Gait Assistance",
+      "organ_link": "Organ 7 (Compliant Elastic-Tendon Bipedal Drive)",
+      "queries": [
+        {
+          "name": "powered_exoskeleton_all_landscape",
+          "command": "clinical_trials_api.py count --intervention \"powered exoskeleton\"",
+          "totalCount": 103,
+          "note": "Includes upper-limb (e.g., Armeo Power) and lower-limb systems."
+        },
+        {
+          "name": "powered_exoskeleton_gait_lower_limb_filtered",
+          "command": "clinical_trials_api.py search --intervention \"powered exoskeleton\" --advanced \"AREA[BriefTitle]gait OR AREA[BriefTitle]walking OR AREA[BriefTitle]lower OR AREA[Condition]Spinal Cord Injury OR AREA[InterventionName]ReWalk OR AREA[InterventionName]Ekso OR AREA[InterventionName]Indego\" --limit 15 --count-total",
+          "totalCount": 57
+        }
+      ],
+      "studies": [
+        {
+          "nctId": "NCT02658656",
+          "briefTitle": "Powered Exoskeletons in Persons With SCI",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 424,
+          "conditions": [
+            "Spinal Cord Injury"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "ReWalk 6.0"
+            }
+          ],
+          "startDate": "2016-08-01",
+          "completionDate": "2021-09-30",
+          "leadSponsor": "VA Office of Research and Development",
+          "url": "https://clinicaltrials.gov/study/NCT02658656"
+        },
+        {
+          "nctId": "NCT03395717",
+          "briefTitle": "Stroke Rehabilitation With Exoskeleton-assisted Gait.",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 162,
+          "conditions": [
+            "Severe Stroke",
+            "Acute Stroke",
+            "Chronic Stroke",
+            "Cerebrovascular Disorders",
+            "Brain Diseases",
+            "Central Nervous System Diseases",
+            "Vascular Diseases",
+            "Cardiovascular Diseases",
+            "Mild Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Exoskeleton-Assisted Gait Training"
+            }
+          ],
+          "startDate": "2016-03-16",
+          "completionDate": "2020-03-30",
+          "leadSponsor": "IRCCS San Raffaele Roma",
+          "url": "https://clinicaltrials.gov/study/NCT03395717"
+        },
+        {
+          "nctId": "NCT07884591",
+          "briefTitle": "Powered Exoskeleton-Assisted Walking in Persons With Spinal Cord Injury",
+          "overallStatus": "COMPLETED",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 74,
+          "conditions": [
+            "Spinal Cord Injuries (SCI)",
+            "Muscle Spasticity as a Result of Spinal Cord Injury",
+            "Rehabilitation",
+            "Exoskeleton Device"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Wearable Powered Exoskeleton"
+            }
+          ],
+          "startDate": "2024-09-01",
+          "completionDate": "2026-05-15",
+          "leadSponsor": "IRCCS San Raffaele Roma",
+          "url": "https://clinicaltrials.gov/study/NCT07884591"
+        },
+        {
+          "nctId": "NCT06107010",
+          "briefTitle": "Effects of Atalante Exoskeleton on Gait Recovery in Non- or Poorly Ambulatory Patients With Hemiparesis in the Acute/Subacute Phase (Month 1 to 4)",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 66,
+          "conditions": [
+            "Stroke, Acute",
+            "Stroke, Ischemic",
+            "Stroke, Subacute",
+            "Stroke Hemorrhagic",
+            "Cerebrovascular Disorders",
+            "Cerebrovascular Accident",
+            "Hemiparesis",
+            "Hemiparesis;Poststroke/CVA",
+            "Hemiparesis/Hemiplegia (One Sided Weakness/Paralysis)"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Use of the Atalante exoskeleton"
+            }
+          ],
+          "startDate": "2023-06-12",
+          "completionDate": "2026-02-28",
+          "leadSponsor": "Wandercraft",
+          "url": "https://clinicaltrials.gov/study/NCT06107010"
+        },
+        {
+          "nctId": "NCT03184259",
+          "briefTitle": "Interactive Exoskeleton Robot for Walking",
+          "overallStatus": "UNKNOWN",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 64,
+          "conditions": [
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Robotic ankle system"
+            },
+            {
+              "type": "DEVICE",
+              "name": "Robotic knee system"
+            }
+          ],
+          "startDate": "2017-07-12",
+          "completionDate": "2019-06-12",
+          "leadSponsor": "Chinese University of Hong Kong",
+          "url": "https://clinicaltrials.gov/study/NCT03184259"
+        },
+        {
+          "nctId": "NCT03548649",
+          "briefTitle": "The Efficacy and Safety of a New Power Exoskeleton Robot for Improving Walking Ability in Spinal Cord Injury Patients",
+          "overallStatus": "UNKNOWN",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 60,
+          "conditions": [
+            "Spinal Cord Injuries",
+            "Complete Spinal Cord Injury",
+            "Incomplete Spinal Cord Injury"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "exoskeleton robot training"
+            }
+          ],
+          "startDate": "2017-08-30",
+          "completionDate": "2018-12-31",
+          "leadSponsor": "Taipei Veterans General Hospital, Taiwan",
+          "url": "https://clinicaltrials.gov/study/NCT03548649"
+        },
+        {
+          "nctId": "NCT02114450",
+          "briefTitle": "Human-Machine System for the H2 Lower Limb Exoskeleton",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 60,
+          "conditions": [
+            "Stroke",
+            "Hemiparesis"
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Robot-assisted training with the H2 lower limb powered exoskeleton"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Supervised motor practice"
+            }
+          ],
+          "startDate": "2015-11-20",
+          "completionDate": "2029-12",
+          "leadSponsor": "University of Houston",
+          "url": "https://clinicaltrials.gov/study/NCT02114450"
+        },
+        {
+          "nctId": "NCT03980457",
+          "briefTitle": "Effects of Exoskeleton-Assisted Gait Training on Functional Rehabilitation Outcomes in Patients With Stroke",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Stroke",
+            "Weakness of Extremities as Sequela of Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Indego Exoskeleton"
+            },
+            {
+              "type": "OTHER",
+              "name": "Standard Rehabilitation"
+            }
+          ],
+          "startDate": "2021-09-01",
+          "completionDate": "2028-09-01",
+          "leadSponsor": "University of Oklahoma",
+          "url": "https://clinicaltrials.gov/study/NCT03980457"
+        },
+        {
+          "nctId": "NCT05199246",
+          "briefTitle": "Assessment of Safety and Acute Effects of a Lower-limb Powered Dermoskeleton in Patients With Neuromuscular Disorders",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Muscular Dystrophies",
+            "Congenital Myopathy",
+            "Idiopathic Inflammatory Myopathies",
+            "Mitochondrial Myopathies",
+            "Glycogen Storage Disease"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Lower-limb powered dermoskeleton"
+            }
+          ],
+          "startDate": "2021-12-01",
+          "completionDate": "2025-04-22",
+          "leadSponsor": "Institut de Myologie, France",
+          "url": "https://clinicaltrials.gov/study/NCT05199246"
+        },
+        {
+          "nctId": "NCT04228224",
+          "briefTitle": "Stroke Rehabilitation Program Based on a Powered Lower Extremity Exoskeleton in Chile",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 50,
+          "conditions": [
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Robot-assisted training with a lower extremity powered exoskeleton (H3 Exoskeleton, Spain)"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Conventional gait rehabilitation"
+            }
+          ],
+          "startDate": "2019-07-01",
+          "completionDate": "2020-03-31",
+          "leadSponsor": "Corporaci\u00f3n de Rehabilitaci\u00f3n Club de Leones Cruz del Sur",
+          "url": "https://clinicaltrials.gov/study/NCT04228224"
+        },
+        {
+          "nctId": "NCT07760116",
+          "briefTitle": "Robotic Exoskeleton Gait Training With and Without Brain-Computer Interface Control After Stroke",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 42,
+          "conditions": [
+            "Stroke",
+            "Hemiparesis",
+            "Gait Disorders, Neurologic"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Conventional exoskeleton gait training"
+            },
+            {
+              "type": "DEVICE",
+              "name": "BCI-controlled exoskeleton gait training"
+            }
+          ],
+          "startDate": "2025-01-01",
+          "completionDate": "2026-07-30",
+          "leadSponsor": "Taichung Veterans General Hospital",
+          "url": "https://clinicaltrials.gov/study/NCT07760116"
+        },
+        {
+          "nctId": "NCT07963722",
+          "briefTitle": "Effects of Powered Lower-Limb Exoskeletons During Squatting in Healthy Young Adults",
+          "overallStatus": "RECRUITING",
+          "studyType": "OBSERVATIONAL",
+          "phase": [],
+          "enrollmentCount": 40,
+          "conditions": [
+            "Electromyography",
+            "Healthy Adult",
+            "Kinematics"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Exoskeleton"
+            }
+          ],
+          "startDate": "2026-11-01",
+          "completionDate": "2027-06-19",
+          "leadSponsor": "National Yang Ming Chiao Tung University",
+          "url": "https://clinicaltrials.gov/study/NCT07963722"
+        },
+        {
+          "nctId": "NCT01701388",
+          "briefTitle": "EKSO Trial: Powered Exoskeleton for Ambulation in Subjects With Spinal Cord Injury (SCI)",
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 40,
+          "conditions": [
+            "Spinal Cord Injuries or Similar Neurological Weakness"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Ekso exoskeleton"
+            }
+          ],
+          "startDate": "2012-05",
+          "completionDate": "2027-12-31",
+          "leadSponsor": "Shirley Ryan AbilityLab",
+          "url": "https://clinicaltrials.gov/study/NCT01701388"
+        },
+        {
+          "nctId": "NCT07750808",
+          "briefTitle": "ZEPU AI9 Exoskeleton Rehabilitation Robot",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 36,
+          "conditions": [
+            "Stroke",
+            "Gait Disorders, Neurologic",
+            "Spinal Cord Injuries, Incomplete",
+            "Postoperative Complication"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "ZEPU-AI9 Lower Limb Exoskeleton Gait Training"
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Standard-of-Care Rehabilitation"
+            }
+          ],
+          "startDate": "2026-08-01",
+          "completionDate": "2026-12",
+          "leadSponsor": "Bangladesh Medical University",
+          "url": "https://clinicaltrials.gov/study/NCT07750808"
+        },
+        {
+          "nctId": "NCT05187650",
+          "briefTitle": "Effectiveness of a Powered Exoskeleton Combined With FES for Patients With Chronic SCI: a RCT",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 34,
+          "conditions": [
+            "Spinal Cord Injuries",
+            "Gait Disorders, Neurologic"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Ekso (EksoNR, Ekso Bionics)"
+            },
+            {
+              "type": "DEVICE",
+              "name": "FES (RehaMove2, Hasomed)"
+            }
+          ],
+          "startDate": "2022-03-18",
+          "completionDate": "2027-12-31",
+          "leadSponsor": "Mario Widmer",
+          "url": "https://clinicaltrials.gov/study/NCT05187650"
+        },
+        {
+          "nctId": "NCT04119063",
+          "briefTitle": "Evaluating Wearable Robotic Assistance on Gait",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentCount": 6,
+          "conditions": [
+            "Cerebral Palsy"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "powered orthosis"
+            }
+          ],
+          "startDate": "2019-09-08",
+          "completionDate": "2022-11-20",
+          "leadSponsor": "Northern Arizona University",
+          "url": "https://clinicaltrials.gov/study/NCT04119063"
+        },
+        {
+          "nctId": "NCT03924765",
+          "briefTitle": "Assistive Hip Exoskeleton Study for Stroke",
+          "overallStatus": "COMPLETED",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 10,
+          "conditions": [
+            "Lower Limb Injury",
+            "Stroke"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Powered hip exoskeleton"
+            }
+          ],
+          "startDate": "2019-07-24",
+          "completionDate": "2020-11-19",
+          "leadSponsor": "Georgia Institute of Technology",
+          "url": "https://clinicaltrials.gov/study/NCT03924765"
+        },
+        {
+          "nctId": "NCT06097000",
+          "briefTitle": "A Study of the Safety and Efficacy of Intelligent Powered Exoskeletons in Postoperative Spinal Rehabilitation",
+          "overallStatus": "RECRUITING",
+          "studyType": "INTERVENTIONAL",
+          "phase": [
+            "NA"
+          ],
+          "enrollmentCount": 80,
+          "conditions": [
+            "Exoskeleton Device"
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "powered exoskeletons"
+            }
+          ],
+          "startDate": "2023-10-20",
+          "completionDate": "2025-11-20",
+          "leadSponsor": "Xuanwu Hospital, Beijing",
+          "url": "https://clinicaltrials.gov/study/NCT06097000"
+        }
+      ]
+    }
+  }
+}

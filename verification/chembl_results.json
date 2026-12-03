@@ -1,0 +1,2666 @@
+{
+  "generated_at_utc": "2026-12-01T19:42:34Z",
+  "tool": "chembl_api.py",
+  "status": {
+    "activities": 24527044,
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "compound_records": 3824604,
+    "disinct_compounds": 2921148,
+    "publications": 101100,
+    "status": "UP",
+    "targets": 18552,
+    "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+  },
+  "exact_compound_matches": {
+    "d_glucose": {
+      "compound_name": "D-Glucose",
+      "query_inchikey": "WQZGKKKJIJFFOK-GASJEMHNSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1222250",
+          "pref_name": "DEXTROSE",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O",
+          "standard_inchi_key": "WQZGKKKJIJFFOK-GASJEMHNSA-N",
+          "full_molformula": "C6H12O6",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1222250/"
+        }
+      ]
+    },
+    "acetic_acid": {
+      "compound_name": "Acetic acid",
+      "query_inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL539",
+          "pref_name": "ACETIC ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "CC(=O)O",
+          "standard_inchi_key": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+          "full_molformula": "C2H4O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL539/"
+        }
+      ]
+    },
+    "acetate": {
+      "compound_name": "Acetate",
+      "query_inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-M",
+      "match_mode": "connectivity_14",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL539",
+          "pref_name": "ACETIC ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "CC(=O)O",
+          "standard_inchi_key": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+          "full_molformula": "C2H4O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL539/"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL4297336",
+          "pref_name": "ACETIC ACID C-11",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "C[11C](=O)O",
+          "standard_inchi_key": "QTBSBXVTEAMEQO-JVVVGQRLSA-N",
+          "full_molformula": "C2H4O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL4297336/"
+        }
+      ]
+    },
+    "propionic_acid": {
+      "compound_name": "Propionic acid",
+      "query_inchikey": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL14021",
+          "pref_name": "PROPIONIC ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "CCC(=O)O",
+          "standard_inchi_key": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+          "full_molformula": "C3H6O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14021/"
+        }
+      ]
+    },
+    "butyric_acid": {
+      "compound_name": "Butyric acid",
+      "query_inchikey": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL14227",
+          "pref_name": "BUTYRIC ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "CCCC(=O)O",
+          "standard_inchi_key": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+          "full_molformula": "C4H8O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14227/"
+        }
+      ]
+    },
+    "l_lactic_acid": {
+      "compound_name": "L-Lactic acid",
+      "query_inchikey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL330546",
+          "pref_name": "L-LACTIC ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "C[C@H](O)C(=O)O",
+          "standard_inchi_key": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+          "full_molformula": "C3H6O3",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL330546/"
+        }
+      ]
+    },
+    "urea": {
+      "compound_name": "Urea",
+      "query_inchikey": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL985",
+          "pref_name": "UREA",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "NC(N)=O",
+          "standard_inchi_key": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+          "full_molformula": "CH4N2O",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL985/"
+        }
+      ]
+    },
+    "ammonia": {
+      "compound_name": "Ammonia",
+      "query_inchikey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1160819",
+          "pref_name": "AMMONIA SOLUTION, STRONG",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "N",
+          "standard_inchi_key": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+          "full_molformula": "H3N",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1160819/"
+        }
+      ]
+    },
+    "methane": {
+      "compound_name": "Methane",
+      "query_inchikey": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL17564",
+          "pref_name": "METHANE",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "C",
+          "standard_inchi_key": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+          "full_molformula": "CH4",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL17564/"
+        }
+      ]
+    },
+    "nadh": {
+      "compound_name": "NADH",
+      "query_inchikey": "BOPGDPNILDQYTO-NNYOXOHSSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1234616",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+          "standard_inchi_key": "BOPGDPNILDQYTO-NNYOXOHSSA-N",
+          "full_molformula": "C21H29N7O14P2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1234616/"
+        }
+      ]
+    },
+    "nad_plus": {
+      "compound_name": "NAD+",
+      "query_inchikey": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1234613",
+          "pref_name": "NADIDE",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+          "standard_inchi_key": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+          "full_molformula": "C21H27N7O14P2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1234613/"
+        }
+      ]
+    },
+    "atp": {
+      "compound_name": "ATP",
+      "query_inchikey": "ZKHQWZAMYRWXGA-KQYNXXCUSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL14249",
+          "pref_name": "ADENOSINE TRIPHOSPHATE",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "ZKHQWZAMYRWXGA-KQYNXXCUSA-N",
+          "full_molformula": "C10H16N5O13P3",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14249/"
+        }
+      ]
+    },
+    "adp": {
+      "compound_name": "ADP",
+      "query_inchikey": "XTWYTFMLZFPYCI-KQYNXXCUSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL14830",
+          "pref_name": "ADENOSINE DIPHOSPHATE",
+          "molecule_type": "Small molecule",
+          "max_phase": "0.5",
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "XTWYTFMLZFPYCI-KQYNXXCUSA-N",
+          "full_molformula": "C10H15N5O10P2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14830/"
+        }
+      ]
+    },
+    "riboflavin": {
+      "compound_name": "Riboflavin",
+      "query_inchikey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1534",
+          "pref_name": "RIBOFLAVIN",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+          "standard_inchi_key": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+          "full_molformula": "C17H20N4O6",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1534/"
+        }
+      ]
+    },
+    "fmn": {
+      "compound_name": "FMN",
+      "query_inchikey": "FVTCRASFADXXNN-SCRDCRAPSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1201794",
+          "pref_name": "RIBOFLAVIN 5'-PHOSPHATE",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O)c2cc1C",
+          "standard_inchi_key": "FVTCRASFADXXNN-SCRDCRAPSA-N",
+          "full_molformula": "C17H21N4O9P",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1201794/"
+        }
+      ]
+    },
+    "fad": {
+      "compound_name": "FAD",
+      "query_inchikey": "VWWQXMAJTJZDQX-UYBVJOGSSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL1232653",
+          "pref_name": "FLAVIN ADENIN DINUCLEOTIDE",
+          "molecule_type": "Small molecule",
+          "max_phase": "-1.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C",
+          "standard_inchi_key": "VWWQXMAJTJZDQX-UYBVJOGSSA-N",
+          "full_molformula": "C27H33N9O15P2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1232653/"
+        }
+      ]
+    },
+    "pyocyanin": {
+      "compound_name": "Pyocyanin",
+      "query_inchikey": "YNCMLFHHXWETLD-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL2289232",
+          "pref_name": "PYOCYANIN",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Cn1c2cccc(=O)c-2nc2ccccc21",
+          "standard_inchi_key": "YNCMLFHHXWETLD-UHFFFAOYSA-N",
+          "full_molformula": "C13H10N2O",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL2289232/"
+        }
+      ]
+    },
+    "menadione": {
+      "compound_name": "Menadione",
+      "query_inchikey": "MJVAVZPDRWSRRC-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL590",
+          "pref_name": "MENADIONE",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O",
+          "standard_inchi_key": "MJVAVZPDRWSRRC-UHFFFAOYSA-N",
+          "full_molformula": "C11H8O2",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL590/"
+        }
+      ]
+    },
+    "methylene_blue": {
+      "compound_name": "Methylene blue",
+      "query_inchikey": "RBTBFTRPCNLSDE-UHFFFAOYSA-N",
+      "match_mode": "exact_inchikey",
+      "matches": [
+        {
+          "molecule_chembl_id": "CHEMBL191083",
+          "pref_name": "METHYLENE BLUE CATION",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1",
+          "standard_inchi_key": "RBTBFTRPCNLSDE-UHFFFAOYSA-N",
+          "full_molformula": "C16H18N3S+",
+          "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL191083/"
+        }
+      ]
+    }
+  },
+  "known_molecules_batch": [
+    {
+      "molecule_chembl_id": "CHEMBL448805",
+      "pref_name": null,
+      "molecule_type": "Small molecule",
+      "max_phase": null,
+      "canonical_smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+      "standard_inchi_key": "GZCGUPFRVQAUEE-SLPGGIOYSA-N",
+      "molecule_properties": {
+        "alogp": "-3.38",
+        "aromatic_rings": 0,
+        "full_molformula": "C6H12O6",
+        "full_mwt": "180.16",
+        "hba": 6,
+        "hbd": 5,
+        "heavy_atoms": 12,
+        "mw_freebase": "180.16",
+        "np_likeness_score": "2.27",
+        "num_ro5_violations": 0,
+        "psa": "118.22",
+        "qed_weighted": "0.28",
+        "ro3_pass": "N",
+        "rtb": 5
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL448805/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL1354",
+      "pref_name": "SODIUM ACETATE",
+      "molecule_type": "Small molecule",
+      "max_phase": "4.0",
+      "canonical_smiles": "CC(=O)[O-].[Na+]",
+      "standard_inchi_key": "VMHLLURERBWHNL-UHFFFAOYSA-M",
+      "molecule_properties": {
+        "alogp": null,
+        "aromatic_rings": null,
+        "full_molformula": "C2H3NaO2",
+        "full_mwt": "82.03",
+        "hba": null,
+        "hbd": null,
+        "heavy_atoms": null,
+        "mw_freebase": "82.03",
+        "np_likeness_score": null,
+        "num_ro5_violations": null,
+        "psa": null,
+        "qed_weighted": null,
+        "ro3_pass": null,
+        "rtb": null
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1354/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL14021",
+      "pref_name": "PROPIONIC ACID",
+      "molecule_type": "Small molecule",
+      "max_phase": "2.0",
+      "canonical_smiles": "CCC(=O)O",
+      "standard_inchi_key": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+      "molecule_properties": {
+        "alogp": "0.48",
+        "aromatic_rings": 0,
+        "full_molformula": "C3H6O2",
+        "full_mwt": "74.08",
+        "hba": 1,
+        "hbd": 1,
+        "heavy_atoms": 5,
+        "mw_freebase": "74.08",
+        "np_likeness_score": "0.28",
+        "num_ro5_violations": 0,
+        "psa": "37.30",
+        "qed_weighted": "0.49",
+        "ro3_pass": "Y",
+        "rtb": 1
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14021/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL14227",
+      "pref_name": "BUTYRIC ACID",
+      "molecule_type": "Small molecule",
+      "max_phase": "2.0",
+      "canonical_smiles": "CCCC(=O)O",
+      "standard_inchi_key": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+      "molecule_properties": {
+        "alogp": "0.87",
+        "aromatic_rings": 0,
+        "full_molformula": "C4H8O2",
+        "full_mwt": "88.11",
+        "hba": 1,
+        "hbd": 1,
+        "heavy_atoms": 6,
+        "mw_freebase": "88.11",
+        "np_likeness_score": "0.48",
+        "num_ro5_violations": 0,
+        "psa": "37.30",
+        "qed_weighted": "0.54",
+        "ro3_pass": "Y",
+        "rtb": 2
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL14227/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL1534",
+      "pref_name": "RIBOFLAVIN",
+      "molecule_type": "Small molecule",
+      "max_phase": "4.0",
+      "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+      "standard_inchi_key": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+      "molecule_properties": {
+        "alogp": "-1.72",
+        "aromatic_rings": 1,
+        "full_molformula": "C17H20N4O6",
+        "full_mwt": "376.37",
+        "hba": 9,
+        "hbd": 5,
+        "heavy_atoms": 27,
+        "mw_freebase": "376.37",
+        "np_likeness_score": "0.07",
+        "num_ro5_violations": 0,
+        "psa": "161.56",
+        "qed_weighted": "0.33",
+        "ro3_pass": "N",
+        "rtb": 5
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1534/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL405110",
+      "pref_name": "METHYLENE BLUE ANHYDROUS",
+      "molecule_type": "Small molecule",
+      "max_phase": "4.0",
+      "canonical_smiles": "CN(C)c1ccc2nc3ccc(N(C)C)cc3[s+]c2c1.[Cl-]",
+      "standard_inchi_key": "CXKWCBBOMKCUKX-UHFFFAOYSA-M",
+      "molecule_properties": {
+        "alogp": "2.50",
+        "aromatic_rings": 1,
+        "full_molformula": "C16H18ClN3S",
+        "full_mwt": "319.86",
+        "hba": 3,
+        "hbd": 0,
+        "heavy_atoms": 20,
+        "mw_freebase": "284.41",
+        "np_likeness_score": "-1.55",
+        "num_ro5_violations": 0,
+        "psa": "19.14",
+        "qed_weighted": "0.51",
+        "ro3_pass": "Y",
+        "rtb": 1
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL405110/"
+    },
+    {
+      "molecule_chembl_id": "CHEMBL550495",
+      "pref_name": "METHYLENE BLUE",
+      "molecule_type": "Small molecule",
+      "max_phase": "4.0",
+      "canonical_smiles": "CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1.O.O.O.[Cl-]",
+      "standard_inchi_key": "XQAXGZLFSSPBMK-UHFFFAOYSA-M",
+      "molecule_properties": {
+        "alogp": "2.50",
+        "aromatic_rings": 1,
+        "full_molformula": "C16H24ClN3O3S",
+        "full_mwt": "373.91",
+        "hba": 3,
+        "hbd": 0,
+        "heavy_atoms": 20,
+        "mw_freebase": "284.41",
+        "np_likeness_score": "-1.55",
+        "num_ro5_violations": 0,
+        "psa": "19.14",
+        "qed_weighted": "0.51",
+        "ro3_pass": "Y",
+        "rtb": 1
+      },
+      "chembl_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL550495/"
+    }
+  ],
+  "molecule_searches": {
+    "l_lactic_acid": {
+      "query": "(S)-2-hydroxypropanoic acid",
+      "total_count": 10000,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL438330",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CC(C)(C)OC(=O)N[C@@H](CO)C(=O)O",
+          "standard_inchi_key": "FHOAKXBXYSJBGX-YFKPBYRVSA-N",
+          "full_molformula": "C8H15NO5"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1221992",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)O",
+          "standard_inchi_key": "CUWUTXJWNAGRTL-YUMQZZPRSA-N",
+          "full_molformula": "C11H21N5O5"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3298859",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "O=C(N[C@@H](CO)C(=O)O)[C@@H](CS)Cc1ccccc1",
+          "standard_inchi_key": "NTTZRQZDCPHUPP-MNOVXSKESA-N",
+          "full_molformula": "C13H17NO4S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3596378",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "O=C(N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CO)C(=O)O)OCc1ccccc1",
+          "standard_inchi_key": "CXVNVEDASVJQHE-IRXDYDNUSA-N",
+          "full_molformula": "C20H22N2O6"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL216165",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "O=C(CCCCCNC(=O)NC1CCCCC1)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CO)C(=O)O",
+          "standard_inchi_key": "HFLKRFCKVJBUPD-SFTDATJTSA-N",
+          "full_molformula": "C25H38N4O6"
+        }
+      ]
+    },
+    "urea": {
+      "query": "urea",
+      "total_count": 10000,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL985",
+          "pref_name": "UREA",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "NC(N)=O",
+          "standard_inchi_key": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+          "full_molformula": "CH4N2O"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2096635",
+          "pref_name": "UREA C 14",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "N[14C](N)=O",
+          "standard_inchi_key": "XSQUKJJJFZCRTK-NJFSPNSNSA-N",
+          "full_molformula": "CH4N2O"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1331",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "O=C(NCCCl)NCCCl",
+          "standard_inchi_key": "VBWBRZHAGLZNST-UHFFFAOYSA-N",
+          "full_molformula": "C5H10Cl2N2O"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2096648",
+          "pref_name": "UREA C 13",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "N[13C](N)=O",
+          "standard_inchi_key": "XSQUKJJJFZCRTK-OUBTZVSYSA-N",
+          "full_molformula": "CH4N2O"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL5505842",
+          "pref_name": null,
+          "molecule_type": null,
+          "max_phase": null,
+          "canonical_smiles": "[N-]=[N+]=NCCCCCCCCN(CCCCCCCCNC(c1ccccc1)(c1ccccc1)c1ccccc1)C(=O)N(CCCCCCCCN=[N+]=[N-])CCCCCCCCNC(c1ccccc1)(c1ccccc1)c1ccccc1",
+          "standard_inchi_key": "SRZHWBBJWKYFEB-UHFFFAOYSA-N",
+          "full_molformula": "C71H96N10O"
+        }
+      ]
+    },
+    "nadh": {
+      "query": "NADH",
+      "total_count": 3,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL3350400",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O.NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+          "standard_inchi_key": "VVKDGIKZYIURRE-LKEALPQKSA-N",
+          "full_molformula": "C39H53N7O16P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1161866",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)C1=CN(C2OC(COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@H](O)[C@@H]2O)C=CC1",
+          "standard_inchi_key": "BOPGDPNILDQYTO-CGXMUHRRSA-N",
+          "full_molformula": "C21H29N7O14P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1234616",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+          "standard_inchi_key": "BOPGDPNILDQYTO-NNYOXOHSSA-N",
+          "full_molformula": "C21H29N7O14P2"
+        }
+      ]
+    },
+    "nad_plus": {
+      "query": "nadide",
+      "total_count": 2,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL3039307",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+          "standard_inchi_key": "BAWFJGJZGIEFAR-NNYOXOHSSA-O",
+          "full_molformula": "C21H28N7O14P2+"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1234613",
+          "pref_name": "NADIDE",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+          "standard_inchi_key": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+          "full_molformula": "C21H27N7O14P2"
+        }
+      ]
+    },
+    "atp": {
+      "query": "adenosine triphosphate",
+      "total_count": 1337,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL2106579",
+          "pref_name": "ADENOSINE TRIPHOSPHATE DISODIUM",
+          "molecule_type": "Small molecule",
+          "max_phase": "-1.0",
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)([O-])OP(=O)([O-])O)[C@@H](O)[C@H]1O.[Na+].[Na+]",
+          "standard_inchi_key": "TTWYZDPBDWHJOR-IDIVVRGQSA-L",
+          "full_molformula": "C10H14N5Na2O13P3"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL218845",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@H]1O[C@@H](COP(=O)(O)O)[C@H](OP(=O)(O)O)[C@@H]1OP(=O)(O)O",
+          "standard_inchi_key": "JRIZSBGDMDSKRF-DEGSGYPDSA-N",
+          "full_molformula": "C10H16N5O13P3"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1160357",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CCSc1nc(N)c2ncn([C@@H]3O[C@H](COP(=O)(O)OP(=O)(O)C(Cl)(Cl)P(=O)(O)O)[C@@H](O)[C@H]3O)c2n1",
+          "standard_inchi_key": "UBXXKYMRKZHVPR-IOSLPCCCSA-N",
+          "full_molformula": "C13H20Cl2N5O12P3S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1160359",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CCCSc1nc(N)c2ncn([C@@H]3O[C@H](COP(=O)(O)OP(=O)(O)C(F)(F)P(=O)(O)O)[C@@H](O)[C@H]3O)c2n1",
+          "standard_inchi_key": "ZQXUQOHLHUWLSA-WOUKDFQISA-N",
+          "full_molformula": "C14H22F2N5O12P3S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1160360",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CCCSc1nc(NCC(F)(F)F)c2ncn([C@@H]3O[C@H](COP(=O)(O)OP(=O)(O)C(Cl)(Cl)P(=O)(O)O)[C@@H](O)[C@H]3O)c2n1",
+          "standard_inchi_key": "NTOLHRVIZNIJCW-QYVSTXNMSA-N",
+          "full_molformula": "C16H23Cl2F3N5O12P3S"
+        }
+      ]
+    },
+    "adp": {
+      "query": "adenosine diphosphate",
+      "total_count": 1326,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL1230692",
+          "pref_name": "ADENOSINE DIPHOSPHATE (HYDROXYMETHYL)PYRROLIDINEDIOL",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]2NC[C@H](O)[C@@H]2O)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "NDQDTBCXPOIQGT-UHNJQBFTSA-N",
+          "full_molformula": "C15H24N6O12P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL5665462",
+          "pref_name": null,
+          "molecule_type": null,
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)([O-])[O-])[C@@H](O)[C@H]1O.[Na+].[Na+]",
+          "standard_inchi_key": "ORKSTPSQHZNDSC-IDIVVRGQSA-L",
+          "full_molformula": "C10H13N5Na2O10P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL611853",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1nc(S)n2C1O[C@@H](COP(=O)(O)OP(=O)(O)O)[C@H](O)[C@@H]1O",
+          "standard_inchi_key": "MAHPTVZRWCYPQY-DSKATIKOSA-N",
+          "full_molformula": "C10H15N5O10P2S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL608371",
+          "pref_name": "ADENOSINE DIPHOSPHATE (HYDROXYMETHYL)PYRROLIDINE",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2C1O[C@H](COP(=O)(O)OP(=O)(O)OCC2CCCN2)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "ZSVYJJBQUMLTKA-ATJVVDHWSA-N",
+          "full_molformula": "C15H24N6O10P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL608370",
+          "pref_name": "ADENOSINE DIPHOSPHATE (HYDROXYMETHYL)PYRROLIDINE MONOALCOHOL",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2C1O[C@H](COP(=O)(O)OP(=O)(O)OCC2C[C@@H](O)CN2)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "PHEYQOBMMIEFLO-LCPDURQRSA-N",
+          "full_molformula": "C15H24N6O11P2"
+        }
+      ]
+    },
+    "fmn": {
+      "query": "riboflavin 5'-monophosphate",
+      "total_count": 10000,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL1534",
+          "pref_name": "RIBOFLAVIN",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+          "standard_inchi_key": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+          "full_molformula": "C17H20N4O6"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL3989697",
+          "pref_name": "RIBOFLAVIN 5'-PHOSPHATE SODIUM",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)([O-])O)c2cc1C.O.O.[Na+]",
+          "standard_inchi_key": "LQVGUKOCMOKKJU-QPVGXXQTSA-M",
+          "full_molformula": "C17H24N4NaO11P"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL5267279",
+          "pref_name": null,
+          "molecule_type": null,
+          "max_phase": null,
+          "canonical_smiles": "Cc1cc2c(cc1C)N(C[C@H](O)C[C@H](O)CO)C1NC(=O)NC(=O)C1=N2",
+          "standard_inchi_key": "GXRWNHLEZDFMTQ-SPJRPDJQSA-N",
+          "full_molformula": "C17H22N4O5"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL283501",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@@H](O)[C@@H](O)[C@@H](O)COP(=O)(O)O)c2cc1C",
+          "standard_inchi_key": "FVTCRASFADXXNN-MBNYWOFBSA-N",
+          "full_molformula": "C17H21N4O9P"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL603764",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2C1O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]1O",
+          "standard_inchi_key": "UDMBCSSLTHHNCD-VTHZCTBJSA-N",
+          "full_molformula": "C10H14N5O7P"
+        }
+      ]
+    },
+    "fad": {
+      "query": "flavin adenine dinucleotide",
+      "total_count": 714,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL1232653",
+          "pref_name": "FLAVIN ADENIN DINUCLEOTIDE",
+          "molecule_type": "Small molecule",
+          "max_phase": "-1.0",
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C",
+          "standard_inchi_key": "VWWQXMAJTJZDQX-UYBVJOGSSA-N",
+          "full_molformula": "C27H33N9O15P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL394276",
+          "pref_name": "TIAZOFURIN ADENINE DINUCLEOTIDE",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)c1csc([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)n1",
+          "standard_inchi_key": "INQLNSVYIFCUML-QZTLEVGFSA-N",
+          "full_molformula": "C19H25N7O14P2S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2356834",
+          "pref_name": null,
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C.[Na+].[Na+]",
+          "standard_inchi_key": "XLRHXNIVIZZOON-WFUPGROFSA-L",
+          "full_molformula": "C27H31N9Na2O15P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL5178304",
+          "pref_name": null,
+          "molecule_type": null,
+          "max_phase": null,
+          "canonical_smiles": "NC(=O)c1cccc([C@H]2C[C@H](O)[C@@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)O2)c1",
+          "standard_inchi_key": "LFQALMZTRPBUMF-QJNOEOSXSA-N",
+          "full_molformula": "C22H28N6O13P2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1276158",
+          "pref_name": "NICOTINIC ACID ADENINE DINUCLEOTIDE PHOSPHATE",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OC[C@@H]2O[C@H]([n+]3cccc(C(=O)[O-])c3)[C@@H](O)[C@H]2O)[C@@H](O)[C@H]1OP(=O)(O)O",
+          "standard_inchi_key": "QOTXBMGJKFVZRD-CYMISQMKSA-N",
+          "full_molformula": "C21H27N6O18P3"
+        }
+      ]
+    },
+    "pyocyanin": {
+      "query": "pyocyanin",
+      "total_count": 1,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL2289232",
+          "pref_name": "PYOCYANIN",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "Cn1c2cccc(=O)c-2nc2ccccc21",
+          "standard_inchi_key": "YNCMLFHHXWETLD-UHFFFAOYSA-N",
+          "full_molformula": "C13H10N2O"
+        }
+      ]
+    },
+    "menadione": {
+      "query": "menadione",
+      "total_count": 4,
+      "hits": [
+        {
+          "molecule_chembl_id": "CHEMBL590",
+          "pref_name": "MENADIONE",
+          "molecule_type": "Small molecule",
+          "max_phase": "4.0",
+          "canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O",
+          "standard_inchi_key": "MJVAVZPDRWSRRC-UHFFFAOYSA-N",
+          "full_molformula": "C11H8O2"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2358118",
+          "pref_name": "MENADIONE SODIUM BISULPHITE",
+          "molecule_type": "Small molecule",
+          "max_phase": null,
+          "canonical_smiles": "CC1(S(=O)(=O)[O-])CC(=O)c2ccccc2C1=O.[Na+]",
+          "standard_inchi_key": "XDPFHGWVCTXHDX-UHFFFAOYSA-M",
+          "full_molformula": "C11H9NaO5S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL2107211",
+          "pref_name": "MENADIONE SODIUM BISULFITE",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "CC1(S(=O)(=O)[O-])CC(=O)c2ccccc2C1=O.O.O.O.[Na+]",
+          "standard_inchi_key": "SRPZAZGARCFWTO-UHFFFAOYSA-M",
+          "full_molformula": "C11H15NaO8S"
+        },
+        {
+          "molecule_chembl_id": "CHEMBL1159684",
+          "pref_name": "MENADIONE SULFUROUS ACID",
+          "molecule_type": "Small molecule",
+          "max_phase": "2.0",
+          "canonical_smiles": "CC1(S(=O)(=O)O)CC(=O)c2ccccc2C1=O",
+          "standard_inchi_key": "WIXFIQKTHUVFDI-UHFFFAOYSA-N",
+          "full_molformula": "C11H10O5S"
+        }
+      ]
+    }
+  },
+  "mechanisms": {
+    "CHEMBL550495": [
+      {
+        "action_type": null,
+        "binding_site_comment": null,
+        "direct_interaction": 1,
+        "disease_efficacy": 1,
+        "max_phase": 4,
+        "mec_id": 7488,
+        "mechanism_comment": "Non-enyzmatic (oxidation-reduction agent): methylene blue is first metabolised to leucomethylene blue via NADPH reductase which then reduces the ferric iron of metHb to the ferrous state of normal hemoglobin. ",
+        "mechanism_of_action": "Reducing agent",
+        "mechanism_refs": [
+          {
+            "ref_id": "label/2016/204630s000lbl.pdf",
+            "ref_type": "FDA",
+            "ref_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/204630s000lbl.pdf"
+          }
+        ],
+        "molecular_mechanism": 1,
+        "molecule_chembl_id": "CHEMBL550495",
+        "parent_molecule_chembl_id": "CHEMBL191083",
+        "record_id": 2792517,
+        "selectivity_comment": null,
+        "site_id": null,
+        "target_chembl_id": null,
+        "variant_sequence": null
+      }
+    ]
+  },
+  "targets": {
+    "salivary_alpha_amylase_AMY1A": {
+      "organ": "Organ 1 (Mouth Saliva)",
+      "target_chembl_id": "CHEMBL2478",
+      "pref_name": "Alpha-amylase 1A",
+      "organism": "Homo sapiens",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "P0DUB6",
+          "component_description": "Alpha-amylase 1A",
+          "gene_synonyms": [
+            "AMY1A"
+          ]
+        }
+      ],
+      "activity_total_count": 57,
+      "activities_sample": [
+        {
+          "activity_id": 2347277,
+          "molecule_chembl_id": "CHEMBL404271",
+          "molecule_pref_name": "ACARBOSE",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "996.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 996.0,
+          "pchembl_value": "6.00",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347279,
+          "molecule_chembl_id": "CHEMBL150",
+          "molecule_pref_name": "KAEMPFEROL",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347281,
+          "molecule_chembl_id": "CHEMBL8145",
+          "molecule_pref_name": "DAIDZEIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347283,
+          "molecule_chembl_id": "CHEMBL44",
+          "molecule_pref_name": "GENISTEIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347285,
+          "molecule_chembl_id": "CHEMBL9352",
+          "molecule_pref_name": "NARINGENIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347287,
+          "molecule_chembl_id": "CHEMBL399121",
+          "molecule_pref_name": "HESPERETIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347289,
+          "molecule_chembl_id": "CHEMBL583912",
+          "molecule_pref_name": "(-)-EPICATECHIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347291,
+          "molecule_chembl_id": "CHEMBL206452",
+          "molecule_pref_name": "CATECHIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347293,
+          "molecule_chembl_id": "CHEMBL243664",
+          "molecule_pref_name": "ACACETIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347295,
+          "molecule_chembl_id": "CHEMBL90568",
+          "molecule_pref_name": "DIOSMETIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347297,
+          "molecule_chembl_id": "CHEMBL210635",
+          "molecule_pref_name": "GENKWANIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347299,
+          "molecule_chembl_id": "CHEMBL312163",
+          "molecule_pref_name": "RHAMNETIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347301,
+          "molecule_chembl_id": "CHEMBL379064",
+          "molecule_pref_name": "ISORHAMNETIN",
+          "standard_type": "IC50",
+          "standard_relation": null,
+          "standard_value": null,
+          "standard_units": null,
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347303,
+          "molecule_chembl_id": "CHEMBL172350",
+          "molecule_pref_name": "EUPAFOLIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "48000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 48000.0,
+          "pchembl_value": "4.32",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347305,
+          "molecule_chembl_id": "CHEMBL151",
+          "molecule_pref_name": "LUTEOLIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "18400.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 18400.0,
+          "pchembl_value": "4.74",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347307,
+          "molecule_chembl_id": "CHEMBL55415",
+          "molecule_pref_name": "SCUTELLAREIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "9640.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 9640.0,
+          "pchembl_value": "5.02",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347309,
+          "molecule_chembl_id": "CHEMBL164",
+          "molecule_pref_name": "MYRICETIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "30200.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 30200.0,
+          "pchembl_value": "4.52",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347311,
+          "molecule_chembl_id": "CHEMBL413552",
+          "molecule_pref_name": "QUERCETAGETIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "10200.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 10200.0,
+          "pchembl_value": "4.99",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347937,
+          "molecule_chembl_id": "CHEMBL31574",
+          "molecule_pref_name": "FISETIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "19600.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 19600.0,
+          "pchembl_value": "4.71",
+          "document_chembl_id": "CHEMBL1150430"
+        },
+        {
+          "activity_id": 2347939,
+          "molecule_chembl_id": "CHEMBL50",
+          "molecule_pref_name": "QUERCETIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "21400.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 21400.0,
+          "pchembl_value": "4.67",
+          "document_chembl_id": "CHEMBL1150430"
+        }
+      ],
+      "mechanisms": [],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL2478/"
+    },
+    "gastric_pepsin_A": {
+      "organ": "Organ 3 (Stomach)",
+      "target_chembl_id": "CHEMBL3295",
+      "pref_name": "Pepsin A",
+      "organism": "Homo sapiens",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "P0DJD9",
+          "component_description": "Pepsin A-5",
+          "gene_synonyms": [
+            "PGA5"
+          ]
+        }
+      ],
+      "activity_total_count": 27,
+      "activities_sample": [
+        {
+          "activity_id": 413473,
+          "molecule_chembl_id": "CHEMBL326831",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "4000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 4000.0,
+          "pchembl_value": "5.40",
+          "document_chembl_id": "CHEMBL1126254"
+        },
+        {
+          "activity_id": 593705,
+          "molecule_chembl_id": "CHEMBL3142354",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "910.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 910.0,
+          "pchembl_value": "6.04",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 596080,
+          "molecule_chembl_id": "CHEMBL3142356",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "27000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 27000.0,
+          "pchembl_value": "4.57",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 602284,
+          "molecule_chembl_id": "CHEMBL3142364",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "700.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 700.0,
+          "pchembl_value": "6.16",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 604988,
+          "molecule_chembl_id": "CHEMBL63831",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "830.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 830.0,
+          "pchembl_value": "6.08",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 607268,
+          "molecule_chembl_id": "CHEMBL296588",
+          "molecule_pref_name": "PEPSTATIN",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "59.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 59.0,
+          "pchembl_value": "7.23",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 610910,
+          "molecule_chembl_id": "CHEMBL3142353",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "1070.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 1070.0,
+          "pchembl_value": "5.97",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 623640,
+          "molecule_chembl_id": "CHEMBL3142251",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "33000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 33000.0,
+          "pchembl_value": "4.48",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 624781,
+          "molecule_chembl_id": "CHEMBL3142367",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "1240.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 1240.0,
+          "pchembl_value": "5.91",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 628734,
+          "molecule_chembl_id": "CHEMBL3142349",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "790.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 790.0,
+          "pchembl_value": "6.10",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 630079,
+          "molecule_chembl_id": "CHEMBL3142355",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "15000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 15000.0,
+          "pchembl_value": "4.82",
+          "document_chembl_id": "CHEMBL1131577"
+        },
+        {
+          "activity_id": 828621,
+          "molecule_chembl_id": "CHEMBL34894",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "202000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 202000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1125476"
+        },
+        {
+          "activity_id": 1062977,
+          "molecule_chembl_id": "CHEMBL154795",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "6.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 6.0,
+          "pchembl_value": "8.22",
+          "document_chembl_id": "CHEMBL1124219"
+        },
+        {
+          "activity_id": 1062980,
+          "molecule_chembl_id": "CHEMBL154795",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "4.2",
+          "standard_units": "nM",
+          "normalized_value_nM": 4.2,
+          "pchembl_value": "8.38",
+          "document_chembl_id": "CHEMBL1124219"
+        },
+        {
+          "activity_id": 1295508,
+          "molecule_chembl_id": "CHEMBL94762",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "100000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 100000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1127052"
+        },
+        {
+          "activity_id": 1307293,
+          "molecule_chembl_id": "CHEMBL357253",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "1000000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 1000000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1126155"
+        },
+        {
+          "activity_id": 1425104,
+          "molecule_chembl_id": "CHEMBL359756",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "5400.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 5400.0,
+          "pchembl_value": "5.27",
+          "document_chembl_id": "CHEMBL1142025"
+        },
+        {
+          "activity_id": 1425628,
+          "molecule_chembl_id": "CHEMBL178421",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "4100.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 4100.0,
+          "pchembl_value": "5.39",
+          "document_chembl_id": "CHEMBL1142025"
+        },
+        {
+          "activity_id": 1776124,
+          "molecule_chembl_id": "CHEMBL217068",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "50000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 50000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1137408"
+        },
+        {
+          "activity_id": 1776138,
+          "molecule_chembl_id": "CHEMBL401587",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "50000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 50000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1137408"
+        }
+      ],
+      "mechanisms": [
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 4,
+          "mec_id": 941,
+          "mechanism_comment": null,
+          "mechanism_of_action": "Pepsin A inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "setid=0fb67b1c-b4c0-46f2-8a81-df1510e006aa#nlm34090-1",
+              "ref_type": "DailyMed",
+              "ref_url": "http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fb67b1c-b4c0-46f2-8a81-df1510e006aa#nlm34090-1"
+            },
+            {
+              "ref_id": "0443-059748 PP. 376",
+              "ref_type": "ISBN",
+              "ref_url": "http://www.isbnsearch.org/isbn/0443059748"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL6067980",
+          "parent_molecule_chembl_id": "CHEMBL6067980",
+          "record_id": 1343954,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL3295",
+          "variant_sequence": null
+        }
+      ],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL3295/"
+    },
+    "gastric_lipase_LIPF": {
+      "organ": "Organ 3 (Stomach)",
+      "target_chembl_id": "CHEMBL1796",
+      "pref_name": "Gastric triacylglycerol lipase",
+      "organism": "Homo sapiens",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "P07098",
+          "component_description": "Gastric triacylglycerol lipase",
+          "gene_synonyms": [
+            "LIPF"
+          ]
+        }
+      ],
+      "activity_total_count": 3,
+      "activities_sample": [
+        {
+          "activity_id": 560273,
+          "molecule_chembl_id": "CHEMBL410986",
+          "molecule_pref_name": null,
+          "standard_type": "Alpha 50",
+          "standard_relation": "=",
+          "standard_value": "0.104",
+          "standard_units": "molar fraction",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1149186"
+        },
+        {
+          "activity_id": 564795,
+          "molecule_chembl_id": "CHEMBL275805",
+          "molecule_pref_name": null,
+          "standard_type": "Alpha 50",
+          "standard_relation": "=",
+          "standard_value": "0.15",
+          "standard_units": "molar fraction",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1149186"
+        },
+        {
+          "activity_id": 564796,
+          "molecule_chembl_id": "CHEMBL275805",
+          "molecule_pref_name": null,
+          "standard_type": "Alpha 50",
+          "standard_relation": "=",
+          "standard_value": "0.057",
+          "standard_units": "molar fraction",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1149186"
+        }
+      ],
+      "mechanisms": [
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 4,
+          "mec_id": 70,
+          "mechanism_comment": null,
+          "mechanism_of_action": "Gastric lipase inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "setid=5bbdc95b-82a1-4ba5-8185-6504ff68cc06#nlm34090-1",
+              "ref_type": "DailyMed",
+              "ref_url": "http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5bbdc95b-82a1-4ba5-8185-6504ff68cc06#nlm34090-1"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL175247",
+          "parent_molecule_chembl_id": "CHEMBL175247",
+          "record_id": 1344246,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL1796",
+          "variant_sequence": null
+        },
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 2,
+          "mec_id": 8558,
+          "mechanism_comment": null,
+          "mechanism_of_action": "Gastric lipase inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "16953261",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/16953261"
+            },
+            {
+              "ref_id": "19220279",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/19220279"
+            },
+            {
+              "ref_id": "19461584",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/19461584"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL2103825",
+          "parent_molecule_chembl_id": "CHEMBL2103825",
+          "record_id": 1699800,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL1796",
+          "variant_sequence": null
+        }
+      ],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL1796/"
+    },
+    "pancreatic_lipase_PNLIP": {
+      "organ": "Organ 4 (Small Intestine)",
+      "target_chembl_id": "CHEMBL1812",
+      "pref_name": "Pancreatic triacylglycerol lipase",
+      "organism": "Homo sapiens",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "P16233",
+          "component_description": "Pancreatic triacylglycerol lipase",
+          "gene_synonyms": [
+            "PNLIP"
+          ]
+        }
+      ],
+      "activity_total_count": 83,
+      "activities_sample": [
+        {
+          "activity_id": 33970,
+          "molecule_chembl_id": "CHEMBL133897",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "10000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 10000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1148382"
+        },
+        {
+          "activity_id": 37567,
+          "molecule_chembl_id": "CHEMBL131588",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "50000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 50000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1148382"
+        },
+        {
+          "activity_id": 45912,
+          "molecule_chembl_id": "CHEMBL131051",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "50000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 50000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1148382"
+        },
+        {
+          "activity_id": 52423,
+          "molecule_chembl_id": "CHEMBL106126",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "50000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 50000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1148382"
+        },
+        {
+          "activity_id": 66565,
+          "molecule_chembl_id": "CHEMBL339297",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": ">",
+          "standard_value": "10000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 10000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1148382"
+        },
+        {
+          "activity_id": 262557,
+          "molecule_chembl_id": "CHEMBL175247",
+          "molecule_pref_name": "ORLISTAT",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "0.4",
+          "standard_units": "ug.mL-1",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1130797"
+        },
+        {
+          "activity_id": 263947,
+          "molecule_chembl_id": "CHEMBL360443",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "1.7",
+          "standard_units": "ug.mL-1",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1130797"
+        },
+        {
+          "activity_id": 2056957,
+          "molecule_chembl_id": "CHEMBL484853",
+          "molecule_pref_name": "CARNOSIC ACID",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "36000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 36000.0,
+          "pchembl_value": "4.44",
+          "document_chembl_id": "CHEMBL1140634"
+        },
+        {
+          "activity_id": 2056958,
+          "molecule_chembl_id": "CHEMBL218693",
+          "molecule_pref_name": "CARNOSOL",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "13000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 13000.0,
+          "pchembl_value": "4.89",
+          "document_chembl_id": "CHEMBL1140634"
+        },
+        {
+          "activity_id": 2056965,
+          "molecule_chembl_id": "CHEMBL263831",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "120000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 120000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1140634"
+        },
+        {
+          "activity_id": 2056966,
+          "molecule_chembl_id": "CHEMBL254196",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "27000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 27000.0,
+          "pchembl_value": "4.57",
+          "document_chembl_id": "CHEMBL1140634"
+        },
+        {
+          "activity_id": 2056969,
+          "molecule_chembl_id": "CHEMBL253780",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "270000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 270000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1140634"
+        },
+        {
+          "activity_id": 2539013,
+          "molecule_chembl_id": "CHEMBL175247",
+          "molecule_pref_name": "ORLISTAT",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "0.04",
+          "standard_units": "ug.mL-1",
+          "normalized_value_nM": null,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL1158102"
+        },
+        {
+          "activity_id": 3446482,
+          "molecule_chembl_id": "CHEMBL1240685",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "16000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 16000.0,
+          "pchembl_value": "4.80",
+          "document_chembl_id": "CHEMBL1240344"
+        },
+        {
+          "activity_id": 16825153,
+          "molecule_chembl_id": "CHEMBL3893262",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "428600.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 428600.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL3872244"
+        },
+        {
+          "activity_id": 16825154,
+          "molecule_chembl_id": "CHEMBL2323768",
+          "molecule_pref_name": "KOENIMBINE",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "168600.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 168600.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL3872244"
+        },
+        {
+          "activity_id": 16825155,
+          "molecule_chembl_id": "CHEMBL495873",
+          "molecule_pref_name": "MAHANIMBINE",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "17900.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 17900.0,
+          "pchembl_value": "4.75",
+          "document_chembl_id": "CHEMBL3872244"
+        },
+        {
+          "activity_id": 17967968,
+          "molecule_chembl_id": "CHEMBL4077903",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "9000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 9000.0,
+          "pchembl_value": "5.05",
+          "document_chembl_id": "CHEMBL3994604"
+        },
+        {
+          "activity_id": 17967969,
+          "molecule_chembl_id": "CHEMBL4102155",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "3200.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 3200.0,
+          "pchembl_value": "5.50",
+          "document_chembl_id": "CHEMBL3994604"
+        },
+        {
+          "activity_id": 18407182,
+          "molecule_chembl_id": "CHEMBL175247",
+          "molecule_pref_name": "ORLISTAT",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "190.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 190.0,
+          "pchembl_value": "6.72",
+          "document_chembl_id": "CHEMBL4145664"
+        }
+      ],
+      "mechanisms": [
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 4,
+          "mec_id": 122,
+          "mechanism_comment": null,
+          "mechanism_of_action": "Pancreatic lipase inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "setid=5bbdc95b-82a1-4ba5-8185-6504ff68cc06#nlm34090-1",
+              "ref_type": "DailyMed",
+              "ref_url": "http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5bbdc95b-82a1-4ba5-8185-6504ff68cc06#nlm34090-1"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL175247",
+          "parent_molecule_chembl_id": "CHEMBL175247",
+          "record_id": 1344246,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL1812",
+          "variant_sequence": null
+        },
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 2,
+          "mec_id": 8162,
+          "mechanism_comment": null,
+          "mechanism_of_action": "Pancreatic lipase inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "16953261",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/16953261"
+            },
+            {
+              "ref_id": "19220279",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/19220279"
+            },
+            {
+              "ref_id": "19461584",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/19461584"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL2103825",
+          "parent_molecule_chembl_id": "CHEMBL2103825",
+          "record_id": 1699800,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL1812",
+          "variant_sequence": null
+        }
+      ],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL1812/"
+    },
+    "urease_1_CHEMBL4161": {
+      "organ": "Organ 3/6 (Urea Hydrolysis / Neat Urine)",
+      "target_chembl_id": "CHEMBL4161",
+      "pref_name": "Urease",
+      "organism": "Canavalia ensiformis",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "P07374",
+          "component_description": "Urease",
+          "gene_synonyms": []
+        }
+      ],
+      "activity_total_count": 424,
+      "activities_sample": [
+        {
+          "activity_id": 2142577,
+          "molecule_chembl_id": "CHEMBL1466",
+          "molecule_pref_name": "DICUMAROL",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "15135.61",
+          "standard_units": "nM",
+          "normalized_value_nM": 15135.61,
+          "pchembl_value": "4.82",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142578,
+          "molecule_chembl_id": "CHEMBL260998",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "46773.51",
+          "standard_units": "nM",
+          "normalized_value_nM": 46773.51,
+          "pchembl_value": "4.33",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142579,
+          "molecule_chembl_id": "CHEMBL260997",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "91201.08",
+          "standard_units": "nM",
+          "normalized_value_nM": 91201.08,
+          "pchembl_value": "4.04",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142580,
+          "molecule_chembl_id": "CHEMBL258733",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "61659.5",
+          "standard_units": "nM",
+          "normalized_value_nM": 61659.5,
+          "pchembl_value": "4.21",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142581,
+          "molecule_chembl_id": "CHEMBL81935",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "70794.58",
+          "standard_units": "nM",
+          "normalized_value_nM": 70794.58,
+          "pchembl_value": "4.15",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142582,
+          "molecule_chembl_id": "CHEMBL409739",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "81283.05",
+          "standard_units": "nM",
+          "normalized_value_nM": 81283.05,
+          "pchembl_value": "4.09",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142583,
+          "molecule_chembl_id": "CHEMBL430228",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "75857.76",
+          "standard_units": "nM",
+          "normalized_value_nM": 75857.76,
+          "pchembl_value": "4.12",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142584,
+          "molecule_chembl_id": "CHEMBL409439",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "72443.6",
+          "standard_units": "nM",
+          "normalized_value_nM": 72443.6,
+          "pchembl_value": "4.14",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142585,
+          "molecule_chembl_id": "CHEMBL259477",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "35481.34",
+          "standard_units": "nM",
+          "normalized_value_nM": 35481.34,
+          "pchembl_value": "4.45",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142586,
+          "molecule_chembl_id": "CHEMBL259153",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "58884.37",
+          "standard_units": "nM",
+          "normalized_value_nM": 58884.37,
+          "pchembl_value": "4.23",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142587,
+          "molecule_chembl_id": "CHEMBL259154",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "60255.96",
+          "standard_units": "nM",
+          "normalized_value_nM": 60255.96,
+          "pchembl_value": "4.22",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142588,
+          "molecule_chembl_id": "CHEMBL409740",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "43651.58",
+          "standard_units": "nM",
+          "normalized_value_nM": 43651.58,
+          "pchembl_value": "4.36",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142589,
+          "molecule_chembl_id": "CHEMBL261558",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "64565.42",
+          "standard_units": "nM",
+          "normalized_value_nM": 64565.42,
+          "pchembl_value": "4.19",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142590,
+          "molecule_chembl_id": "CHEMBL261789",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "67608.3",
+          "standard_units": "nM",
+          "normalized_value_nM": 67608.3,
+          "pchembl_value": "4.17",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142591,
+          "molecule_chembl_id": "CHEMBL1904453",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "83176.38",
+          "standard_units": "nM",
+          "normalized_value_nM": 83176.38,
+          "pchembl_value": "4.08",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142592,
+          "molecule_chembl_id": "CHEMBL410266",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "74131.02",
+          "standard_units": "nM",
+          "normalized_value_nM": 74131.02,
+          "pchembl_value": "4.13",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142593,
+          "molecule_chembl_id": "CHEMBL412094",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "74131.02",
+          "standard_units": "nM",
+          "normalized_value_nM": 74131.02,
+          "pchembl_value": "4.13",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142594,
+          "molecule_chembl_id": "CHEMBL258768",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "87096.36",
+          "standard_units": "nM",
+          "normalized_value_nM": 87096.36,
+          "pchembl_value": "4.06",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142595,
+          "molecule_chembl_id": "CHEMBL238294",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "60255.96",
+          "standard_units": "nM",
+          "normalized_value_nM": 60255.96,
+          "pchembl_value": "4.22",
+          "document_chembl_id": "CHEMBL1144858"
+        },
+        {
+          "activity_id": 2142596,
+          "molecule_chembl_id": "CHEMBL264936",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "56234.13",
+          "standard_units": "nM",
+          "normalized_value_nM": 56234.13,
+          "pchembl_value": "4.25",
+          "document_chembl_id": "CHEMBL1144858"
+        }
+      ],
+      "mechanisms": [],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL4161/"
+    },
+    "urease_2_CHEMBL5325": {
+      "organ": "Organ 3/6 (Urea Hydrolysis / Neat Urine)",
+      "target_chembl_id": "CHEMBL5325",
+      "pref_name": "Urease",
+      "organism": "Helicobacter pylori",
+      "target_type": "SINGLE PROTEIN",
+      "target_components": [
+        {
+          "accession": "Q0PXQ5",
+          "component_description": "Urease subunit beta",
+          "gene_synonyms": [
+            "ureB"
+          ]
+        }
+      ],
+      "activity_total_count": 35,
+      "activities_sample": [
+        {
+          "activity_id": 2379887,
+          "molecule_chembl_id": "CHEMBL462481",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "790.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 790.0,
+          "pchembl_value": "6.10",
+          "document_chembl_id": "CHEMBL1140057"
+        },
+        {
+          "activity_id": 18304008,
+          "molecule_chembl_id": "CHEMBL4130000",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "2950.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 2950.0,
+          "pchembl_value": "5.53",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304009,
+          "molecule_chembl_id": "CHEMBL4129736",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "7470.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 7470.0,
+          "pchembl_value": "5.13",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304010,
+          "molecule_chembl_id": "CHEMBL4126448",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "12230.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 12230.0,
+          "pchembl_value": "4.91",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304011,
+          "molecule_chembl_id": "CHEMBL4126307",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "29180.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 29180.0,
+          "pchembl_value": "4.54",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304012,
+          "molecule_chembl_id": "CHEMBL4127682",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "48160.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 48160.0,
+          "pchembl_value": "4.32",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304013,
+          "molecule_chembl_id": "CHEMBL4127272",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "15250.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 15250.0,
+          "pchembl_value": "4.82",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304014,
+          "molecule_chembl_id": "CHEMBL4128654",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "2790.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 2790.0,
+          "pchembl_value": "5.55",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304015,
+          "molecule_chembl_id": "CHEMBL4128510",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "34190.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 34190.0,
+          "pchembl_value": "4.47",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304016,
+          "molecule_chembl_id": "CHEMBL4129880",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "52120.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 52120.0,
+          "pchembl_value": "4.28",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304017,
+          "molecule_chembl_id": "CHEMBL4129997",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "2580.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 2580.0,
+          "pchembl_value": "5.59",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304018,
+          "molecule_chembl_id": "CHEMBL4126727",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "43180.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 43180.0,
+          "pchembl_value": "4.37",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304019,
+          "molecule_chembl_id": "CHEMBL4127102",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "23240.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 23240.0,
+          "pchembl_value": "4.63",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18304020,
+          "molecule_chembl_id": "CHEMBL260876",
+          "molecule_pref_name": "THIOUREA",
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "21110.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 21110.0,
+          "pchembl_value": "4.68",
+          "document_chembl_id": "CHEMBL4118270"
+        },
+        {
+          "activity_id": 18763620,
+          "molecule_chembl_id": "CHEMBL4291305",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "129000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 129000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL4265894"
+        },
+        {
+          "activity_id": 18763621,
+          "molecule_chembl_id": "CHEMBL4286810",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "154000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 154000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL4265894"
+        },
+        {
+          "activity_id": 18763622,
+          "molecule_chembl_id": "CHEMBL4294712",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "143000.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 143000.0,
+          "pchembl_value": null,
+          "document_chembl_id": "CHEMBL4265894"
+        },
+        {
+          "activity_id": 18763623,
+          "molecule_chembl_id": "CHEMBL4281503",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "83900.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 83900.0,
+          "pchembl_value": "4.08",
+          "document_chembl_id": "CHEMBL4265894"
+        },
+        {
+          "activity_id": 18763624,
+          "molecule_chembl_id": "CHEMBL4289384",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "29900.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 29900.0,
+          "pchembl_value": "4.52",
+          "document_chembl_id": "CHEMBL4265894"
+        },
+        {
+          "activity_id": 18763625,
+          "molecule_chembl_id": "CHEMBL4287490",
+          "molecule_pref_name": null,
+          "standard_type": "IC50",
+          "standard_relation": "=",
+          "standard_value": "6990.0",
+          "standard_units": "nM",
+          "normalized_value_nM": 6990.0,
+          "pchembl_value": "5.16",
+          "document_chembl_id": "CHEMBL4265894"
+        }
+      ],
+      "mechanisms": [
+        {
+          "action_type": "INHIBITOR",
+          "binding_site_comment": null,
+          "direct_interaction": 1,
+          "disease_efficacy": 1,
+          "max_phase": 4,
+          "mec_id": 6863,
+          "mechanism_comment": "Ebrotidine is the first of a new generation of H2 receptor antagonists with gastroprotective activity. It stimulates epithelial cell proliferative activity and produces beneficial physicochemical changes in the gastric mucus that contribute to its gastro-protective action against ethanol-, aspirin- or stress-induced gastric mucosal damage. The antisecretory properties of ebrotidine are similar to those of ranitidine and approximately 10-fold greater than those of cimetidine. This drug exhibits anti-Helicobacter pylori activity that is synergistic with a number of antibacterial agents; it inhibits the urease enzyme and the proteolytic and mucolytic activities of H. pylori, and counteracts the inhibitory effects of H. pylori lipo-polysaccharide.",
+          "mechanism_of_action": "Urease inhibitor",
+          "mechanism_refs": [
+            {
+              "ref_id": "10551387",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/10551387"
+            },
+            {
+              "ref_id": "10574469",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/10574469"
+            },
+            {
+              "ref_id": "8736619",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/8736619"
+            },
+            {
+              "ref_id": "9688464",
+              "ref_type": "PubMed",
+              "ref_url": "http://europepmc.org/abstract/MED/9688464"
+            }
+          ],
+          "molecular_mechanism": 1,
+          "molecule_chembl_id": "CHEMBL1742471",
+          "parent_molecule_chembl_id": "CHEMBL1742471",
+          "record_id": 2583221,
+          "selectivity_comment": null,
+          "site_id": null,
+          "target_chembl_id": "CHEMBL5325",
+          "variant_sequence": null
+        }
+      ],
+      "chembl_url": "https://www.ebi.ac.uk/chembl/target_report_card/CHEMBL5325/"
+    }
+  },
+  "target_discovery_raw": {
+    "gastric_lipase_hits": [
+      {
+        "target_chembl_id": "CHEMBL1796",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2169727",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Canis lupus familiaris"
+      },
+      {
+        "target_chembl_id": "CHEMBL4802004",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Rattus norvegicus"
+      },
+      {
+        "target_chembl_id": "CHEMBL2021756",
+        "pref_name": "Lipase",
+        "organism": "Thermomyces lanuginosus"
+      },
+      {
+        "target_chembl_id": "CHEMBL1812",
+        "pref_name": "Pancreatic triacylglycerol lipase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL1687677",
+        "pref_name": "Pancreatic triacylglycerol lipase",
+        "organism": "Sus scrofa"
+      },
+      {
+        "target_chembl_id": "CHEMBL4184",
+        "pref_name": "Lysosomal acid lipase/cholesteryl ester hydrolase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2352",
+        "pref_name": "Lysosomal acid lipase/cholesteryl ester hydrolase",
+        "organism": "Rattus norvegicus"
+      },
+      {
+        "target_chembl_id": "CHEMBL2127",
+        "pref_name": "Hepatic triacylglycerol lipase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2169728",
+        "pref_name": "Pancreatic lipase-related protein 2",
+        "organism": "Homo sapiens"
+      }
+    ],
+    "pancreatic_lipase_hits": [
+      {
+        "target_chembl_id": "CHEMBL1812",
+        "pref_name": "Pancreatic triacylglycerol lipase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL1687677",
+        "pref_name": "Pancreatic triacylglycerol lipase",
+        "organism": "Sus scrofa"
+      },
+      {
+        "target_chembl_id": "CHEMBL2169729",
+        "pref_name": "Pancreatic lipase-related protein 2",
+        "organism": "Cavia porcellus"
+      },
+      {
+        "target_chembl_id": "CHEMBL2169728",
+        "pref_name": "Pancreatic lipase-related protein 2",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2021756",
+        "pref_name": "Lipase",
+        "organism": "Thermomyces lanuginosus"
+      },
+      {
+        "target_chembl_id": "CHEMBL1796",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2169727",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Canis lupus familiaris"
+      },
+      {
+        "target_chembl_id": "CHEMBL4802004",
+        "pref_name": "Gastric triacylglycerol lipase",
+        "organism": "Rattus norvegicus"
+      },
+      {
+        "target_chembl_id": "CHEMBL4184",
+        "pref_name": "Lysosomal acid lipase/cholesteryl ester hydrolase",
+        "organism": "Homo sapiens"
+      },
+      {
+        "target_chembl_id": "CHEMBL2352",
+        "pref_name": "Lysosomal acid lipase/cholesteryl ester hydrolase",
+        "organism": "Rattus norvegicus"
+      }
+    ],
+    "urease_hits": [
+      {
+        "target_chembl_id": "CHEMBL4161",
+        "pref_name": "Urease",
+        "organism": "Canavalia ensiformis",
+        "target_type": "SINGLE PROTEIN"
+      },
+      {
+        "target_chembl_id": "CHEMBL2364683",
+        "pref_name": "Bacterial urease",
+        "organism": "Bacteria",
+        "target_type": "PROTEIN COMPLEX"
+      },
+      {
+        "target_chembl_id": "CHEMBL5325",
+        "pref_name": "Urease",
+        "organism": "Helicobacter pylori",
+        "target_type": "SINGLE PROTEIN"
+      },
+      {
+        "target_chembl_id": "CHEMBL3885651",
+        "pref_name": "Urease subunit alpha/Urease subunit beta",
+        "organism": "Helicobacter pylori (strain ATCC 700392 / 26695) (Campylobacterpylori)",
+        "target_type": "PROTEIN COMPLEX"
+      }
+    ]
+  }
+}

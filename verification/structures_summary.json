@@ -1,0 +1,370 @@
+{
+  "generated_at_utc": "2026-12-03T14:52:50Z",
+  "tools": {
+    "pdb_database": "C:\\Users\\Gathu\\.gemini\\config\\plugins\\structural-biology\\skills\\pdb_database\\scripts",
+    "alphafold_database_fetch_and_analyze": "C:\\Users\\Gathu\\.gemini\\config\\plugins\\structural-biology\\skills\\alphafold_database_fetch_and_analyze\\scripts"
+  },
+  "license_notices": [
+    "RCSB PDB (https://www.rcsb.org/pages/usage-policy)",
+    "AlphaFold DB (https://alphafold.ebi.ac.uk/)"
+  ],
+  "uniprot_search_attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession",
+  "alphafold_structures": {
+    "AMY1A_P0DUB6": {
+      "source": "AlphaFold_DB",
+      "label": "Human Salivary Alpha-Amylase 1A (AMY1A)",
+      "organ_mapping": "Organ 1 (Mouth / Salivary Gland)",
+      "uniprot_id": "P0DUB6",
+      "afdb_entry_id": "AF-P0DUB6-F1",
+      "model_version": 6,
+      "sequence_length": 511,
+      "cif_path": "verification/structures/afdb_P0DUB6/AF-P0DUB6-F1-model_v6.cif",
+      "metadata_path": "verification/structures/afdb_P0DUB6/AF-P0DUB6-F1-metadata.json",
+      "pae_path": "verification/structures/afdb_P0DUB6/AF-P0DUB6-F1-predicted_aligned_error_v6.json",
+      "cif_stats": {
+        "data_block": "data_AF-P0DUB6-F1",
+        "atom_records": 4079,
+        "hetatm_records": 0,
+        "file_size_bytes": 482433
+      },
+      "plddt_analysis": {
+        "uniprot_id": "P0DUB6",
+        "global_plddt": 96.69,
+        "fractions": {
+          "very_low": 0.025,
+          "low": 0.004,
+          "confident": 0.008,
+          "very_high": 0.963
+        },
+        "conclusion": "Protein is confidently predicted and likely fully ordered/structured."
+      },
+      "pae_analysis": {
+        "pae_file": "AF-P0DUB6-F1-predicted_aligned_error_v6.json",
+        "matrix_shape": "511x511",
+        "mean_pae": 3.61,
+        "max_pae": 31,
+        "min_pae": 0,
+        "confident_pairs_pct": 89.3,
+        "domains": [
+          {
+            "start": 16,
+            "end": 511,
+            "length": 496
+          }
+        ],
+        "conclusion": "The protein consists of a single well-folded, rigid composite domain."
+      },
+      "afdb_url": "https://alphafold.ebi.ac.uk/entry/P0DUB6"
+    },
+    "PGA5_P0DJD9": {
+      "source": "AlphaFold_DB",
+      "label": "Human Pepsin A-5 (PGA5 / CHEMBL3295)",
+      "organ_mapping": "Organ 3 (Stomach)",
+      "uniprot_id": "P0DJD9",
+      "afdb_entry_id": "AF-P0DJD9-F1",
+      "model_version": 6,
+      "sequence_length": 388,
+      "cif_path": "verification/structures/afdb_P0DJD9/AF-P0DJD9-F1-model_v6.cif",
+      "metadata_path": "verification/structures/afdb_P0DJD9/AF-P0DJD9-F1-metadata.json",
+      "pae_path": "verification/structures/afdb_P0DJD9/AF-P0DJD9-F1-predicted_aligned_error_v6.json",
+      "cif_stats": {
+        "data_block": "data_AF-P0DJD9-F1",
+        "atom_records": 2957,
+        "hetatm_records": 0,
+        "file_size_bytes": 354548
+      },
+      "plddt_analysis": {
+        "uniprot_id": "P0DJD9",
+        "global_plddt": 91.25,
+        "fractions": {
+          "very_low": 0.018,
+          "low": 0.057,
+          "confident": 0.178,
+          "very_high": 0.747
+        },
+        "conclusion": "Protein is confidently predicted and likely fully ordered/structured."
+      },
+      "pae_analysis": {
+        "pae_file": "AF-P0DJD9-F1-predicted_aligned_error_v6.json",
+        "matrix_shape": "388x388",
+        "mean_pae": 5.73,
+        "max_pae": 31,
+        "min_pae": 0,
+        "confident_pairs_pct": 65.1,
+        "domains": [
+          {
+            "start": 17,
+            "end": 355,
+            "length": 339
+          }
+        ],
+        "conclusion": "The protein consists of a single well-folded, rigid composite domain."
+      },
+      "afdb_url": "https://alphafold.ebi.ac.uk/entry/P0DJD9"
+    },
+    "LIPF_P07098": {
+      "source": "AlphaFold_DB",
+      "label": "Human Gastric Triacylglycerol Lipase (LIPF / CHEMBL1796)",
+      "organ_mapping": "Organ 3 (Stomach)",
+      "uniprot_id": "P07098",
+      "afdb_entry_id": "AF-P07098-F1",
+      "model_version": 6,
+      "sequence_length": 398,
+      "cif_path": "verification/structures/afdb_P07098/AF-P07098-F1-model_v6.cif",
+      "metadata_path": "verification/structures/afdb_P07098/AF-P07098-F1-metadata.json",
+      "pae_path": "verification/structures/afdb_P07098/AF-P07098-F1-predicted_aligned_error_v6.json",
+      "cif_stats": {
+        "data_block": "data_AF-P07098-F1",
+        "atom_records": 3201,
+        "hetatm_records": 0,
+        "file_size_bytes": 380145
+      },
+      "plddt_analysis": {
+        "uniprot_id": "P07098",
+        "global_plddt": 89.75,
+        "fractions": {
+          "very_low": 0.058,
+          "low": 0.075,
+          "confident": 0.111,
+          "very_high": 0.756
+        },
+        "conclusion": "Protein is confidently predicted and likely fully ordered/structured."
+      },
+      "pae_analysis": {
+        "pae_file": "AF-P07098-F1-predicted_aligned_error_v6.json",
+        "matrix_shape": "398x398",
+        "mean_pae": 7.17,
+        "max_pae": 31,
+        "min_pae": 0,
+        "confident_pairs_pct": 66.2,
+        "domains": [
+          {
+            "start": 23,
+            "end": 396,
+            "length": 374
+          }
+        ],
+        "conclusion": "The protein consists of a single well-folded, rigid composite domain."
+      },
+      "afdb_url": "https://alphafold.ebi.ac.uk/entry/P07098"
+    }
+  },
+  "pdb_structures": {
+    "AMY1A_crystal": {
+      "source": "RCSB_PDB",
+      "label": "Human Salivary Alpha-Amylase (AMY1A)",
+      "organ_mapping": "Organ 1 (Mouth / Salivary Gland)",
+      "candidate_count": 13,
+      "candidate_ids_sample": [
+        "1C8Q",
+        "1JXJ",
+        "1JXK",
+        "1MFU",
+        "1MFV",
+        "1NM9",
+        "1Q4N",
+        "1SMD",
+        "1XV8",
+        "1Z32"
+      ],
+      "selected": {
+        "pdb_id": "3DHP",
+        "title": "Probing the role of aromatic residues at the secondary saccharide binding sites of human salivary alpha-amylase in substrate hydrolysis and bacterial binding",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": 1.5,
+        "chains": [
+          "A"
+        ],
+        "organisms": [
+          "Homo sapiens"
+        ],
+        "uniprot_accessions": [
+          "P0DUB6"
+        ],
+        "polymer_descriptions": [
+          "Alpha-amylase 1"
+        ],
+        "nonpolymer_ligands": [
+          {
+            "comp_id": "GLC",
+            "name": "alpha-D-glucopyranose"
+          },
+          {
+            "comp_id": "CA",
+            "name": "CALCIUM ION"
+          },
+          {
+            "comp_id": "CL",
+            "name": "CHLORIDE ION"
+          },
+          {
+            "comp_id": "HMC",
+            "name": "5-HYDROXYMETHYL-CHONDURITOL"
+          }
+        ],
+        "rcsb_url": "https://www.rcsb.org/structure/3DHP"
+      },
+      "cif_path": "verification/structures/pdb_3DHP/pdb_00003dhp.cif",
+      "cif_stats": {
+        "data_block": "data_pdb_00003dhp",
+        "atom_records": 3924,
+        "hetatm_records": 498,
+        "file_size_bytes": 514975
+      }
+    },
+    "gastric_LIPF_crystal": {
+      "source": "RCSB_PDB",
+      "label": "Human Gastric Lipase (LIPF)",
+      "organ_mapping": "Organ 3 (Stomach)",
+      "candidate_count": 1,
+      "candidate_ids_sample": [
+        "1HLG"
+      ],
+      "selected": {
+        "pdb_id": "1HLG",
+        "title": "CRYSTAL STRUCTURE OF HUMAN GASTRIC LIPASE",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": 3.0,
+        "chains": [
+          "A",
+          "B"
+        ],
+        "organisms": [
+          "Homo sapiens"
+        ],
+        "uniprot_accessions": [
+          "P07098"
+        ],
+        "polymer_descriptions": [
+          "LIPASE, GASTRIC"
+        ],
+        "nonpolymer_ligands": [
+          {
+            "comp_id": "NAG",
+            "name": "2-acetamido-2-deoxy-beta-D-glucopyranose"
+          }
+        ],
+        "rcsb_url": "https://www.rcsb.org/structure/1HLG"
+      },
+      "cif_path": "verification/structures/pdb_1HLG/pdb_00001hlg.cif",
+      "cif_stats": {
+        "data_block": "data_pdb_00001hlg",
+        "atom_records": 5960,
+        "hetatm_records": 232,
+        "file_size_bytes": 653136
+      }
+    },
+    "gastric_PGA_crystal": {
+      "source": "RCSB_PDB",
+      "label": "Human Gastric Pepsin A (PGA5 / PGA3)",
+      "organ_mapping": "Organ 3 (Stomach)",
+      "candidate_count": 5,
+      "candidate_ids_sample": [
+        "1FLH",
+        "1PSN",
+        "1PSO",
+        "1QRP",
+        "3UTL"
+      ],
+      "selected": {
+        "pdb_id": "1QRP",
+        "title": "Human pepsin 3A in complex with a phosphonate inhibitor IVA-VAL-VAL-LEU(P)-(O)PHE-ALA-ALA-OME",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": 1.96,
+        "chains": [
+          "E"
+        ],
+        "organisms": [
+          "Homo sapiens"
+        ],
+        "uniprot_accessions": [
+          "P0DJD7"
+        ],
+        "polymer_descriptions": [
+          "PEPSIN 3A"
+        ],
+        "nonpolymer_ligands": [
+          {
+            "comp_id": "HH0",
+            "name": "methyl N-[(2S)-2-({(S)-hydroxy[(1R)-3-methyl-1-{[N-(3-methylbutanoyl)-L-valyl-L-valyl]amino}butyl]phosphoryl}oxy)-3-phenylpropanoyl]-L-alanyl-L-alaninate"
+          }
+        ],
+        "rcsb_url": "https://www.rcsb.org/structure/1QRP"
+      },
+      "cif_path": "verification/structures/pdb_1QRP/pdb_00001qrp.cif",
+      "cif_stats": {
+        "data_block": "data_pdb_00001qrp",
+        "atom_records": 2438,
+        "hetatm_records": 187,
+        "file_size_bytes": 312248
+      }
+    },
+    "exoelectrogen_MtrC": {
+      "source": "RCSB_PDB",
+      "label": "Exoelectrogenic decaheme cytochrome MtrC (Shewanella oneidensis)",
+      "organ_mapping": "Organ 6 (MFC Extracellular Electron Transfer)",
+      "candidate_count": 7,
+      "candidate_ids_sample": [
+        "4LM8",
+        "7O7G",
+        "7QTH",
+        "8QBQ",
+        "8QBZ",
+        "8QC9",
+        "9EOV"
+      ],
+      "selected": {
+        "pdb_id": "7O7G",
+        "title": "Crystal structure of the Shewanella oneidensis MR1 MtrC mutant H561M",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": 1.6,
+        "chains": [
+          "A"
+        ],
+        "organisms": [
+          "Shewanella oneidensis MR-1"
+        ],
+        "uniprot_accessions": [
+          "Q8EG34"
+        ],
+        "polymer_descriptions": [
+          "Extracellular iron oxide respiratory system surface decaheme cytochrome c component MtrC"
+        ],
+        "nonpolymer_ligands": [
+          {
+            "comp_id": "HEC",
+            "name": "HEME C"
+          },
+          {
+            "comp_id": "CA",
+            "name": "CALCIUM ION"
+          },
+          {
+            "comp_id": "ACT",
+            "name": "ACETATE ION"
+          },
+          {
+            "comp_id": "EDO",
+            "name": "1,2-ETHANEDIOL"
+          }
+        ],
+        "rcsb_url": "https://www.rcsb.org/structure/7O7G"
+      },
+      "cif_path": "verification/structures/pdb_7O7G/pdb_00007o7g.cif",
+      "cif_stats": {
+        "data_block": "data_pdb_00007o7g",
+        "atom_records": 4787,
+        "hetatm_records": 1278,
+        "file_size_bytes": 754979
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+profile,n_seeds,raw_rmse_mean_mv,raw_rmse_std_mv,filt_rmse_mean_mv,filt_rmse_std_mv,rmse_reduction_pct,post_transient_raw_rmse_mean_mv,post_transient_filt_rmse_mean_mv,post_transient_reduction_pct,raw_false_trig_pct,filt_false_trig_pct,step_lag_s,step_lag_steps
+steady_24mv,20,0.260733,0.008575,0.100197,0.00588,61.571,0.260497,0.100326,61.4866,28.7629,12.9553,,
+ramp_0p2mvs,20,0.260814,0.008465,0.10855,0.006546,58.3801,0.260436,0.11285,56.6687,33.7778,23.8889,,
+thermal_tau12s,20,0.260469,0.008256,0.13885,0.009462,46.6921,0.260227,0.147421,43.3492,33.7778,23.8889,,
+step_24_to_30mv,20,0.260733,0.008575,0.389444,0.012484,-49.3649,0.260497,0.100353,61.4762,33.7778,23.8889,0.19,1.9

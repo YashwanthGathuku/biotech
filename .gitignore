@@ -1,0 +1,51 @@
+# Lean 4 / Lake build cache
+lean_proofs/.lake/
+.lake/
+
+# Python caches & virtual environments
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+uv_env/
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.secret
+
+# LaTeX build intermediates (retain paper/main.pdf and paper/main.log)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.bcf
+paper/*.run.xml
+paper/*.out
+paper/*.toc
+paper/*.lof
+paper/*.lot
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.xdv
+!paper/main.pdf
+!paper/main.log
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Explicitly retained verified deliverables (never ignore)
+!paper/figures/
+!experiments/results/
+!lean_proofs/BioRobot/
+!verification/
+!.licenses/
+!tests_e2e/

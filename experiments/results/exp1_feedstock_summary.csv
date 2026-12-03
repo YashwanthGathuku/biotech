@@ -1,0 +1,7 @@
+feedstock_key,name,category,is_solid,cod_g_per_l,t_swallow_s,t_stomach_s,total_digested_mg_cod,marginal_digested_mg_cod,total_energy_mj,marginal_energy_mj,stack_power_max_mw,stack_power_mean_mw,stack_power_end_mw,stomach_ph_min,stomach_ph_max,water_recycled_ml,colon_waste_ml_end
+control_nofeed,No-Feed Basal Control,Control,False,0.0,,,386.184769,0.0,1370.911479,0.0,2.468255,1.142426,0.000365,6.69877,6.891742,8.0,2.4015
+food_apple,Apple Chunks,Real Food,True,19.0,5.3,7.6,639.305951,253.121182,1517.061157,146.149678,2.441708,1.264218,0.001803,6.658574,6.877697,8.945,2.402624
+food_bread,Bread / Starch,Real Food,True,25.0,5.9,8.2,698.174488,311.989719,1657.786429,286.87495,2.453858,1.381489,0.005788,6.637969,6.874733,8.945,2.402773
+waste_food,Food Waste Slurry,Waste Material,True,22.0,3.2,5.5,665.879383,279.694614,1628.701516,257.790037,2.558629,1.357251,0.003004,6.658616,6.885978,8.81,2.403089
+waste_sludge,Anaerobic Sludge,Waste Material,False,15.0,0.1,2.4,597.204399,211.01963,1461.470722,90.559243,2.678188,1.217892,0.000673,6.686391,6.890408,8.045,2.40191
+waste_urine,Neat Urine,Waste Material,False,11.5,0.1,2.4,564.61086,178.426091,1448.43226,77.520781,2.650014,1.207027,0.000387,6.710011,6.907365,8.045,2.401087

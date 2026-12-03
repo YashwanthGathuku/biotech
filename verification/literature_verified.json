@@ -1,0 +1,1047 @@
+{
+  "generated_at_utc": "2026-12-01T19:40:06Z",
+  "tools": [
+    "pubmed_api.py",
+    "openalex_cli.py"
+  ],
+  "total_references": 18,
+  "pmid_41271317_author_fix_note": "PubMed XML for PMID 41271317 inverted given name and surname for all 7 authors (e.g., 'Alejandro AS', 'Jerome B'). OpenAlex W4415769195 preserved true author order (\u00c1vila-Sierra, Alejandro; Bussi\u00e8re, J\u00e9r\u00f4me; Mathieu, Vincent; Saint-Eve, Anne; Peyron, Marie-Agn\u00e8s; Kobayashi, Yoshikazu; Ramaioli, Marco). BibTeX key AvilaSierra2025 is used.",
+  "references": [
+    {
+      "bibtex_key": "Greenman2021",
+      "entry_type": "article",
+      "role": "Primary quantitative reference (MFCTS)",
+      "title": "Microbial Fuel Cell Based Thermosensor for Robotic Applications",
+      "year": 2021,
+      "journal_or_venue": "Frontiers in Robotics and AI",
+      "volume": "8",
+      "issue": null,
+      "first_page": "558953",
+      "last_page": "558953",
+      "pages": "558953",
+      "doi": "10.3389/frobt.2021.558953",
+      "pmid": "34722640",
+      "pmcid": "PMC8555662",
+      "openalex_id": "W3203481761",
+      "openalex_url": "https://openalex.org/W3203481761",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34722640/",
+      "landing_url": "https://doi.org/10.3389/frobt.2021.558953",
+      "cited_by_count": 16,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "John Greenman",
+          "raw_author_name": "John Greenman",
+          "author_id": "https://openalex.org/A5017413865"
+        },
+        {
+          "display_name": "Arjuna Mendis",
+          "raw_author_name": "Arjuna Mendis",
+          "author_id": "https://openalex.org/A5057369181"
+        },
+        {
+          "display_name": "Jiseon You",
+          "raw_author_name": "Jiseon You",
+          "author_id": "https://openalex.org/A5103282354"
+        },
+        {
+          "display_name": "Iwona Gajda",
+          "raw_author_name": "Iwona Gajda",
+          "author_id": "https://openalex.org/A5031540214"
+        },
+        {
+          "display_name": "Ian Horsfield",
+          "raw_author_name": "Ian Horsfield",
+          "author_id": "https://openalex.org/A5039795501"
+        },
+        {
+          "display_name": "Ioannis Andrea Ieropoulos",
+          "raw_author_name": "Ioannis Ieropoulos",
+          "author_id": "https://openalex.org/A5034768232"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "34722640",
+        "title": "Microbial Fuel Cell Based Thermosensor for Robotic Applications.",
+        "authors": [
+          "Greenman J",
+          "Mendis A",
+          "You J",
+          "Gajda I",
+          "Horsfield I",
+          "Ieropoulos I"
+        ],
+        "journal": "Frontiers in robotics and AI",
+        "pubdate": "2021",
+        "doi": "10.3389/frobt.2021.558953",
+        "abstract": "On the roadmap to building completely autonomous artificial bio-robots, all major aspects of robotic functions, namely, energy generation, processing, sensing, and actuation, need to be self-sustainable and function in the biological realm. Microbial Fuel Cells (MFCs) provide a platform technology for achieving this goal. In a series of experiments, we demonstrate that MFCs can be used as living, autonomous sensors in robotics. In this work, we focus on thermal sensing that is akin to thermoreceptors in mammalian entities. We therefore designed and tested an MFC-based thermosensor system for utilization within artificial bio-robots such as EcoBots. In open-loop sensor characterization, with a controlled load resistance and feed rate, the MFC thermoreceptor was able to detect stimuli of 1\u00a0min directed from a distance of 10\u00a0cm causing a temperature rise of \u223c1\u00b0C at the thermoreceptor. The thermoreceptor responded to continuous stimuli with a minimum interval of 384\u00a0s. In a practical demonstration, a mobile robot was fitted with two artificial thermosensors, as environmental thermal detectors for thermotactic application, mimicking thermotaxis in biology. In closed-loop applications, continuous thermal stimuli were detected at a minimum time interval of 160\u00a0s, without the need for complete thermoreceptor recovery. This enabled the robot to detect thermal stimuli and steer away from a warmer thermal source within the rise of 1\u00b0C. We envision that the thermosensor can be used for future applications in robotics, including as a potential sensor mechanism for maintaining thermal homeostasis."
+      }
+    },
+    {
+      "bibtex_key": "Wilkinson2000",
+      "entry_type": "article",
+      "role": "Gastrobot foundational concept",
+      "title": "\u201cGastrobots\u201d\u2014Benefits and Challenges of Microbial Fuel Cells in FoodPowered Robot Applications",
+      "year": 2000,
+      "journal_or_venue": "Autonomous Robots",
+      "volume": "9",
+      "issue": "2",
+      "first_page": "99",
+      "last_page": "111",
+      "pages": "99--111",
+      "doi": "10.1023/a:1008984516499",
+      "pmid": null,
+      "pmcid": null,
+      "openalex_id": "W1586294446",
+      "openalex_url": "https://openalex.org/W1586294446",
+      "pubmed_url": null,
+      "landing_url": "https://doi.org/10.1023/a:1008984516499",
+      "cited_by_count": 245,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Stuart Wilkinson",
+          "raw_author_name": "Stuart Wilkinson",
+          "author_id": "https://openalex.org/A5012123383"
+        }
+      ],
+      "pubmed_record": null
+    },
+    {
+      "bibtex_key": "Ieropoulos2005",
+      "entry_type": "article",
+      "role": "EcoBot-II artificial metabolism",
+      "title": "EcoBot-II: An Artificial Agent with a Natural Metabolism",
+      "year": 2005,
+      "journal_or_venue": "International Journal of Advanced Robotic Systems",
+      "volume": "2",
+      "issue": "4",
+      "first_page": "295",
+      "last_page": "300",
+      "pages": "295--300",
+      "doi": "10.5772/5777",
+      "pmid": null,
+      "pmcid": null,
+      "openalex_id": "W2142292432",
+      "openalex_url": "https://openalex.org/W2142292432",
+      "pubmed_url": null,
+      "landing_url": "https://doi.org/10.5772/5777",
+      "cited_by_count": 95,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Ioannis Andrea Ieropoulos",
+          "raw_author_name": "Ioannis Ieropoulos",
+          "author_id": "https://openalex.org/A5034768232"
+        },
+        {
+          "display_name": "Chris Melhuish",
+          "raw_author_name": "Chris Melhuish",
+          "author_id": "https://openalex.org/A5109874865"
+        },
+        {
+          "display_name": "John Greenman",
+          "raw_author_name": "John Greenman",
+          "author_id": "https://openalex.org/A5017413865"
+        },
+        {
+          "display_name": "Ian Horsfield",
+          "raw_author_name": "Ian Horsfield",
+          "author_id": "https://openalex.org/A5039795501"
+        }
+      ],
+      "pubmed_record": null
+    },
+    {
+      "bibtex_key": "Ieropoulos2010",
+      "entry_type": "inproceedings",
+      "role": "EcoBot-III robot with guts",
+      "title": "EcoBot-III: A robot with guts",
+      "year": 2010,
+      "journal_or_venue": "ePrints Soton (University of Southampton)",
+      "volume": null,
+      "issue": null,
+      "first_page": "733",
+      "last_page": "740",
+      "pages": "733--740",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "openalex_id": "W2134277060",
+      "openalex_url": "https://openalex.org/W2134277060",
+      "pubmed_url": null,
+      "landing_url": "https://eprints.soton.ac.uk/id/eprint/454623/",
+      "cited_by_count": 108,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Ioannis Andrea Ieropoulos",
+          "raw_author_name": "Ioannis Ieropoulos",
+          "author_id": "https://openalex.org/A5034768232"
+        },
+        {
+          "display_name": "John Greenman",
+          "raw_author_name": "John Greenman",
+          "author_id": "https://openalex.org/A5017413865"
+        },
+        {
+          "display_name": "Chris Melhuish",
+          "raw_author_name": "Chris Melhuish",
+          "author_id": "https://openalex.org/A5109874865"
+        },
+        {
+          "display_name": "Ian Horsfield",
+          "raw_author_name": "Ian Horsfield",
+          "author_id": "https://openalex.org/A5039795501"
+        }
+      ],
+      "pubmed_record": null
+    },
+    {
+      "bibtex_key": "Ieropoulos2012",
+      "entry_type": "article",
+      "role": "MFCs for robotics / artificial symbiosis",
+      "title": "Microbial Fuel Cells for Robotics: Energy Autonomy through Artificial Symbiosis",
+      "year": 2012,
+      "journal_or_venue": "ChemSusChem",
+      "volume": "5",
+      "issue": "6",
+      "first_page": "1020",
+      "last_page": "1026",
+      "pages": "1020--1026",
+      "doi": "10.1002/cssc.201200283",
+      "pmid": "22674692",
+      "pmcid": null,
+      "openalex_id": "W2140944023",
+      "openalex_url": "https://openalex.org/W2140944023",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22674692/",
+      "landing_url": "https://doi.org/10.1002/cssc.201200283",
+      "cited_by_count": 70,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Ioannis Andrea Ieropoulos",
+          "raw_author_name": "Ioannis A. Ieropoulos",
+          "author_id": "https://openalex.org/A5034768232"
+        },
+        {
+          "display_name": "John Greenman",
+          "raw_author_name": "John Greenman",
+          "author_id": "https://openalex.org/A5017413865"
+        },
+        {
+          "display_name": "Chris Melhuish",
+          "raw_author_name": "Chris Melhuish",
+          "author_id": "https://openalex.org/A5109874865"
+        },
+        {
+          "display_name": "Ian Horsfield",
+          "raw_author_name": "Ian Horsfield",
+          "author_id": "https://openalex.org/A5039795501"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "22674692",
+        "title": "Microbial fuel cells for robotics: energy autonomy through artificial symbiosis.",
+        "authors": [
+          "Ieropoulos IA",
+          "Greenman J",
+          "Melhuish C",
+          "Horsfield I"
+        ],
+        "journal": "ChemSusChem",
+        "pubdate": "2012 Jun",
+        "doi": "10.1002/cssc.201200283",
+        "abstract": "The development of the microbial fuel cell (MFC) technology has seen an enormous growth over the last hundred years since its inception by Potter in 1911. The technology has reached a level of maturity that it is now considered to be a field in its own right with a growing scientific community. The highest level of activity has been recorded over the last decade and it is perhaps considered commonplace that MFCs are primarily suitable for stationary, passive wastewater treatment applications. Sceptics have certainly not considered MFCs as serious contenders in the race for developing renewable energy technologies. Yet this is the only type of alternative system that can convert organic waste-widely distributed around the globe-directly into electricity, and therefore, the only technology that will allow artificial agents to autonomously operate in a plethora of environments. This Minireview describes the history and current state-of-the-art regarding MFCs in robotics and their vital role in artificial symbiosis and autonomy. Furthermore, the article demonstrates how pursuing practical robotic applications can provide insights of the core MFC technology in general."
+      }
+    },
+    {
+      "bibtex_key": "Ieropoulos2025",
+      "entry_type": "article",
+      "role": "MFCs powering robots historical perspective",
+      "title": "Microbial fuel cells powering robots and beyond; historical perspective and future directions",
+      "year": 2025,
+      "journal_or_venue": "Bioelectrochemistry",
+      "volume": "166",
+      "issue": null,
+      "first_page": "109010",
+      "last_page": "109010",
+      "pages": "109010",
+      "doi": "10.1016/j.bioelechem.2025.109010",
+      "pmid": "40460712",
+      "pmcid": null,
+      "openalex_id": "W4410774869",
+      "openalex_url": "https://openalex.org/W4410774869",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40460712/",
+      "landing_url": "https://doi.org/10.1016/j.bioelechem.2025.109010",
+      "cited_by_count": 9,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Ioannis Andrea Ieropoulos",
+          "raw_author_name": "Ioannis A. Ieropoulos",
+          "author_id": "https://openalex.org/A5034768232"
+        },
+        {
+          "display_name": "Daniela Zertuche Moreno",
+          "raw_author_name": "Daniela Zertuche Moreno",
+          "author_id": "https://openalex.org/A5098761058"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "40460712",
+        "title": "Microbial fuel cells powering robots and beyond; historical perspective and future directions.",
+        "authors": [
+          "Ieropoulos IA",
+          "Moreno DZ"
+        ],
+        "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
+        "pubdate": "2025 Dec",
+        "doi": "10.1016/j.bioelechem.2025.109010",
+        "abstract": "This position paper presents part of the history of Microbial Fuel Cells (MFCs) development for practical applications. Studies that shaped the MFC concept in the 20th century are highlighted along with the first robotic developments involving MFCs. The paper also gives examples of real-world implementation, learnings from field trials and how these have contributed to the fundamental advancement of the technology. Given the status of global affairs and the significance of energy security, the paper also provides a perspective on the future of the technology and where it may offer a valuable utility."
+      }
+    },
+    {
+      "bibtex_key": "Witte2004",
+      "entry_type": "article",
+      "role": "Functional morphology for biomimetic robotics",
+      "title": "Biomimetic robotics should be based on functional morphology",
+      "year": 2004,
+      "journal_or_venue": "Journal of Anatomy",
+      "volume": "204",
+      "issue": "5",
+      "first_page": "331",
+      "last_page": "342",
+      "pages": "331--342",
+      "doi": "10.1111/j.0021-8782.2004.00297.x",
+      "pmid": "15198698",
+      "pmcid": "PMC1571305",
+      "openalex_id": "W2040093198",
+      "openalex_url": "https://openalex.org/W2040093198",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15198698/",
+      "landing_url": "https://doi.org/10.1111/j.0021-8782.2004.00297.x",
+      "cited_by_count": 40,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Hartmut Witte",
+          "raw_author_name": "Hartmut Witte",
+          "author_id": "https://openalex.org/A5002294207"
+        },
+        {
+          "display_name": "Helge Hoffmann",
+          "raw_author_name": "Helge Hoffmann",
+          "author_id": "https://openalex.org/A5085954881"
+        },
+        {
+          "display_name": "R\u00e9mi Hackert",
+          "raw_author_name": "R\u00e9mi Hackert",
+          "author_id": "https://openalex.org/A5053223581"
+        },
+        {
+          "display_name": "Cornelius Schilling",
+          "raw_author_name": "Cornelius Schilling",
+          "author_id": "https://openalex.org/A5000709387"
+        },
+        {
+          "display_name": "Martin S. Fischer",
+          "raw_author_name": "Martin S. Fischer",
+          "author_id": "https://openalex.org/A5000262233"
+        },
+        {
+          "display_name": "Holger Preuschoft",
+          "raw_author_name": "Holger Preuschoft",
+          "author_id": "https://openalex.org/A5044730310"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "15198698",
+        "title": "Biomimetic robotics should be based on functional morphology.",
+        "authors": [
+          "Witte H",
+          "Hoffmann H",
+          "Hackert R",
+          "Schilling C",
+          "Fischer MS",
+          "Preuschoft H"
+        ],
+        "journal": "Journal of anatomy",
+        "pubdate": "2004 May",
+        "doi": null,
+        "abstract": "Due to technological improvements made during the last decade, bipedal robots today present a surprisingly high level of humanoid skill. Autonomy, with respect to the processing of information, is realized to a relatively high degree. What is mainly lacking in robotics, moving from purely anthropomorphic robots to 'anthropofunctional' machines, is energetic autonomy. In a previously published analysis, we showed that closer attention to the functional morphology of human walking could give robotic engineers the experiences of an at least 6 Myr beta test period on minimization of power requirements for biped locomotion. From our point of view, there are two main features that facilitate sustained walking in modern humans. The first main feature is the existence of 'energetically optimal velocities' provided by the systematic use of various resonance mechanisms: (a). suspended pendula (involving arms as well as legs in the swing phase of the gait cycle) and matching of the pendular length of the upper and lower limbs; (b). inverted pendula (involving the legs in the stance phase), driven by torsional springs around the ankle joints; and (c). torsional springs in the trunk. The second main feature is compensation for undesirable torques induced by the inertial properties of the swinging extremities: (a). mass distribution in the trunk characterized by maximized mass moments of inertia; (b). lever arms of joint forces at the hip and shoulder, which are inversely proportional to their amplitude; and (c). twisting of the trunk, especially torsion. Our qualitative conclusions are three-fold. (1). Human walking is an interplay between masses, gravity and elasticity, which is modulated by musculature. Rigid body mechanics is insufficient to describe human walking. Thus anthropomorphic robots completely following the rules of rigid body mechanics cannot be functionally humanoid. (2). Humans are vertebrates. Thus, anthropomorphic robots that do not use the trunk for purposes of motion are not truly humanoid. (3). The occurrence of a waist, especially characteristic of humans, implies the existence of rotations between the upper trunk (head, neck, pectoral girdle and thorax) and the lower trunk (pelvic girdle) via an elastic joint (spine, paravertebral and abdominal musculature). A torsional twist around longitudinal axes seems to be the most important."
+      }
+    },
+    {
+      "bibtex_key": "Rossiter2021",
+      "entry_type": "article",
+      "role": "Soft robotics route to robotic organisms",
+      "title": "Soft robotics: the route to true robotic organisms",
+      "year": 2021,
+      "journal_or_venue": "Artificial Life and Robotics",
+      "volume": "26",
+      "issue": "3",
+      "first_page": "269",
+      "last_page": "274",
+      "pages": "269--274",
+      "doi": "10.1007/s10015-021-00688-w",
+      "pmid": null,
+      "pmcid": null,
+      "openalex_id": "W3175143761",
+      "openalex_url": "https://openalex.org/W3175143761",
+      "pubmed_url": null,
+      "landing_url": "https://doi.org/10.1007/s10015-021-00688-w",
+      "cited_by_count": 16,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Jonathan Michael Rossiter",
+          "raw_author_name": "Jonathan Rossiter",
+          "author_id": "https://openalex.org/A5061139675"
+        }
+      ],
+      "pubmed_record": null
+    },
+    {
+      "bibtex_key": "Dang2021",
+      "entry_type": "article",
+      "role": "SoGut soft robotic gastric simulator",
+      "title": "SoGut: A Soft Robotic Gastric Simulator",
+      "year": 2021,
+      "journal_or_venue": "Soft Robotics",
+      "volume": "8",
+      "issue": "3",
+      "first_page": "273",
+      "last_page": "283",
+      "pages": "273--283",
+      "doi": "10.1089/soro.2019.0136",
+      "pmid": "32559391",
+      "pmcid": null,
+      "openalex_id": "W3036992147",
+      "openalex_url": "https://openalex.org/W3036992147",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32559391/",
+      "landing_url": "https://doi.org/10.1089/soro.2019.0136",
+      "cited_by_count": 56,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Yu Dang",
+          "raw_author_name": "Yu Dang",
+          "author_id": "https://openalex.org/A5084941903"
+        },
+        {
+          "display_name": "Yuanxiang Liu",
+          "raw_author_name": "Yuanxiang Liu",
+          "author_id": "https://openalex.org/A5103280841"
+        },
+        {
+          "display_name": "Ryman Hashem",
+          "raw_author_name": "Ryman Hashem",
+          "author_id": "https://openalex.org/A5026716577"
+        },
+        {
+          "display_name": "Dipankar Bhattacharya",
+          "raw_author_name": "Dipankar Bhattacharya",
+          "author_id": "https://openalex.org/A5036096239"
+        },
+        {
+          "display_name": "Jacqueline E. Allen",
+          "raw_author_name": "Jacqueline Allen",
+          "author_id": "https://openalex.org/A5103084310"
+        },
+        {
+          "display_name": "Martin Stommel",
+          "raw_author_name": "Martin Stommel",
+          "author_id": "https://openalex.org/A5086040899"
+        },
+        {
+          "display_name": "Leo K. Cheng",
+          "raw_author_name": "Leo K. Cheng",
+          "author_id": "https://openalex.org/A5036297582"
+        },
+        {
+          "display_name": "Wei Xu",
+          "raw_author_name": "Weiliang Xu",
+          "author_id": "https://openalex.org/A5100407852"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "32559391",
+        "title": "SoGut: A Soft Robotic Gastric Simulator.",
+        "authors": [
+          "Dang Y",
+          "Liu Y",
+          "Hashem R",
+          "Bhattacharya D",
+          "Allen J",
+          "Stommel M",
+          "Cheng LK",
+          "Xu W"
+        ],
+        "journal": "Soft robotics",
+        "pubdate": "2021 Jun",
+        "doi": "10.1089/soro.2019.0136",
+        "abstract": "The human stomach breaks down and transports food by coordinated radial contractions of the gastric walls. The radial contractions periodically propagate through the stomach and constitute the peristaltic contractions, also called the gastric motility. The force, amplitude, and frequency of peristaltic contractions are relevant to massaging and transporting the food contents in the gastric lumen. However, existing gastric simulators have not faithfully replicated gastric motility. Herein, we report a soft robotic gastric simulator (SoGut) that emulates peristaltic contractions in an anatomically realistic way. SoGut incorporates an array of circular air chambers that generate radial contractions. The design and fabrication of SoGut leverages principles from the soft robotics field, which features compliance and adaptability. We studied the force and amplitude of the contractions when the lumen of SoGut was empty or filled with contents of different viscosity. We examined the contracting force using manometry. SoGut exhibited a similar range of contracting force as the human stomach reported in the literature. Besides, we investigated the amplitude of the contractions through videofluoroscopy where the contraction ratio was derived. The contraction ratio as a function of inflation pressure is found to match the observations of in vivo situations. We demonstrated that SoGut can achieve in vitro peristaltic contractions by coordinating the inflation sequence of multiple air chambers. It exhibited the functions to massage and transport the food contents. SoGut can simulate the physiological motions of the human stomach to advance research of digestion."
+      }
+    },
+    {
+      "bibtex_key": "ZhouYu2022",
+      "entry_type": "article",
+      "role": "Chewing robot for oral processing & bolus",
+      "title": "Development and validation of a chewing robot for mimicking human food oral processing and producing food bolus",
+      "year": 2022,
+      "journal_or_venue": "Journal of Texture Studies",
+      "volume": "53",
+      "issue": "4",
+      "first_page": "419",
+      "last_page": "429",
+      "pages": "419--429",
+      "doi": "10.1111/jtxs.12700",
+      "pmid": "35615886",
+      "pmcid": null,
+      "openalex_id": "W4281560080",
+      "openalex_url": "https://openalex.org/W4281560080",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35615886/",
+      "landing_url": "https://doi.org/10.1111/jtxs.12700",
+      "cited_by_count": 37,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Xingyu Zhou",
+          "raw_author_name": "Xingyu Zhou",
+          "author_id": "https://openalex.org/A5059888964"
+        },
+        {
+          "display_name": "Jinghu Yu",
+          "raw_author_name": "Jinghu Yu",
+          "author_id": "https://openalex.org/A5054542502"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "35615886",
+        "title": "Development and validation of a chewing robot for mimicking human food oral processing and producing food bolus.",
+        "authors": [
+          "Zhou X",
+          "Yu J"
+        ],
+        "journal": "Journal of texture studies",
+        "pubdate": "2022 Aug",
+        "doi": "10.1111/jtxs.12700",
+        "abstract": "More and more studies have being done on the deformation process of food and the formation of food bolus during chewing. However, it is hard to observe the food oral processing (FOP) of subjects and obtain related data directly. A bionic chewing robot based on a six-axis parallel mechanism was proposed in this paper. The robot can not only simulate the movement of the lower jaw but also set a variety of oral processing parameters, such as the number and shape of teeth, oral temperature, saliva volume, chewing cycles, speed and force. Meanwhile, dental wax and peanuts were taken as food samples, and the chewing experiments were carried out by the bionic chewing robot and subjects, respectively. The results showed that the bionic chewing robot could be used to mimic human FOP and produce food bolus. Especially when the chewing cycles met the requirement of swallowing, the median particle size of the peanut bolus and the mixing effect index of the dental wax bolus in the two different experiments were highly consistent. In addition, the robot was proved to have the same food texture detection function as the texture analyzer."
+      }
+    },
+    {
+      "bibtex_key": "Xu2024",
+      "entry_type": "article",
+      "role": "Origami bionic soft robot stomach",
+      "title": "Origami\u2010Inspired Bionic Soft Robot Stomach with Self\u2010Powered Sensing",
+      "year": 2024,
+      "journal_or_venue": "Advanced Healthcare Materials",
+      "volume": "13",
+      "issue": "22",
+      "first_page": "e2302761",
+      "last_page": "e2302761",
+      "pages": "e2302761",
+      "doi": "10.1002/adhm.202302761",
+      "pmid": "38018459",
+      "pmcid": null,
+      "openalex_id": "W4389143691",
+      "openalex_url": "https://openalex.org/W4389143691",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38018459/",
+      "landing_url": "https://doi.org/10.1002/adhm.202302761",
+      "cited_by_count": 19,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Jinsui Xu",
+          "raw_author_name": "Jinsui Xu",
+          "author_id": "https://openalex.org/A5013869477"
+        },
+        {
+          "display_name": "Boyi Xu",
+          "raw_author_name": "Boyi Xu",
+          "author_id": "https://openalex.org/A5101448143"
+        },
+        {
+          "display_name": "Honghao Yue",
+          "raw_author_name": "Honghao Yue",
+          "author_id": "https://openalex.org/A5101940131"
+        },
+        {
+          "display_name": "Zhijie Xie",
+          "raw_author_name": "Zhijie Xie",
+          "author_id": "https://openalex.org/A5108955519"
+        },
+        {
+          "display_name": "Ye Tian",
+          "raw_author_name": "Ye Tian",
+          "author_id": "https://openalex.org/A5018530834"
+        },
+        {
+          "display_name": "Fei Yang",
+          "raw_author_name": "Fei Yang",
+          "author_id": null
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "38018459",
+        "title": "Origami-Inspired Bionic Soft Robot Stomach with Self-Powered Sensing.",
+        "authors": [
+          "Xu J",
+          "Xu B",
+          "Yue H",
+          "Xie Z",
+          "Tian Y",
+          "Yang F"
+        ],
+        "journal": "Advanced healthcare materials",
+        "pubdate": "2024 Sep",
+        "doi": "10.1002/adhm.202302761",
+        "abstract": "The stomach is a vital organ in the human digestive system, and its digestive condition is critical to human health. The physical movement of the stomach during digestion is controlled by the circular and oblique muscles. Existing stomach simulators are unable to realistically reproduce the physical movement of the stomach. Due to the complexity of gastric motility, it is challenging to simulate and sense gastric motility. This study proposes for the first time a bionic soft robotic stomach (BSRS) with an integrated drive and sensing structure inspired by origami and self-powered sensing technology. This soft stomach (SS) can realistically simulate and sense the movements of various parts of the human stomach in real-time. The contraction force and contraction rate of the BSRS are investigated with different viscosity contents, and the experimental values are similar to the physiological range (maximum contraction force is 3.2 N, and maximum contraction rate is 0.8). This paper provides an experimental basis for the study of gastric digestive medicine and food science by simulating the peristaltic motion of the BSRS according to the human stomach and by combining the triboelectric nanogenerator (TENG) sensing technology to monitor the motion of the BSRS in real-time."
+      }
+    },
+    {
+      "bibtex_key": "Feng2024",
+      "entry_type": "article",
+      "role": "NERDT dynamic in vitro gastric digestion",
+      "title": "Dynamic in vitro gastric digestion of skimmed milk using the NERDT, an advanced human biomimetic digestion system",
+      "year": 2024,
+      "journal_or_venue": "Food Research International",
+      "volume": "195",
+      "issue": null,
+      "first_page": "114898",
+      "last_page": "114898",
+      "pages": "114898",
+      "doi": "10.1016/j.foodres.2024.114898",
+      "pmid": "39277214",
+      "pmcid": null,
+      "openalex_id": "W4401477341",
+      "openalex_url": "https://openalex.org/W4401477341",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39277214/",
+      "landing_url": "https://doi.org/10.1016/j.foodres.2024.114898",
+      "cited_by_count": 14,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Jiajun Feng",
+          "raw_author_name": "Jiajun Feng",
+          "author_id": "https://openalex.org/A5068120148"
+        },
+        {
+          "display_name": "Ines Greco",
+          "raw_author_name": "Ines Greco",
+          "author_id": "https://openalex.org/A5079509189"
+        },
+        {
+          "display_name": "Olivia M\u00e9nard",
+          "raw_author_name": "Olivia M\u00e9nard",
+          "author_id": "https://openalex.org/A5003437588"
+        },
+        {
+          "display_name": "Jeehyun Lee",
+          "raw_author_name": "Jeehyun Lee",
+          "author_id": "https://openalex.org/A5100646591"
+        },
+        {
+          "display_name": "Romain Jeantet",
+          "raw_author_name": "Romain Jeantet",
+          "author_id": "https://openalex.org/A5043673785"
+        },
+        {
+          "display_name": "Didier Dupont",
+          "raw_author_name": "Didier Dupont",
+          "author_id": "https://openalex.org/A5066313382"
+        },
+        {
+          "display_name": "Steven Le Feunteun",
+          "raw_author_name": "Steven Le Feunteun",
+          "author_id": "https://openalex.org/A5035426520"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "39277214",
+        "title": "Dynamic in vitro gastric digestion of skimmed milk using the NERDT, an advanced human biomimetic digestion system.",
+        "authors": [
+          "Feng J",
+          "Greco I",
+          "M\u00e9nard O",
+          "Lee J",
+          "Jeantet R",
+          "Dupont D",
+          "Le Feunteun S"
+        ],
+        "journal": "Food research international (Ottawa, Ont.)",
+        "pubdate": "2024 Nov",
+        "doi": "10.1016/j.foodres.2024.114898",
+        "abstract": "The main objective of this study was to assess the ability of the NEar Real Digestive Tract (NERDT), a computer-controlled biomimetic in vitro digestion system that considers the biomechanics of the stomach, to reproduce physiologically relevant features of skimmed milk gastric digestion. A second objective was to evaluate the influence of pepsin on the gastric coagulation and emptying of milk proteins from experiments performed with and without pepsin. A mass balance model over the stomach, assuming a perfectly stirred reactor behaviour, has been developed. The results show that the NERDT can adequately reproduce the targeted kinetics of gastric acidification and emptying, with a sieving effect that naturally leads to a delayed emptying of caseins. Milk coagulated earlier and more chyme was emptied towards the end of the experiments in the presence of pepsin than without, hence illustrating the key influence of pepsin on the gastric coagulation of caseins and subsequent hydrolysis and emptying of dairy particles. Overall, this study shows that the NERDT can be adequately controlled to achieve desired gastric digestion conditions, and appears to be a very useful tool to further improve the knowledge of the gastric digestion behaviour of complex foods such as milk."
+      }
+    },
+    {
+      "bibtex_key": "Akarawita2025",
+      "entry_type": "article",
+      "role": "ChewNet multimodal oral bolus dataset",
+      "title": "ChewNet: A multimodal dataset for invivo and invitro beef and plant-based burger patty boluses with images, texture, and force profiles",
+      "year": 2025,
+      "journal_or_venue": "Data in Brief",
+      "volume": "62",
+      "issue": null,
+      "first_page": "111890",
+      "last_page": "111890",
+      "pages": "111890",
+      "doi": "10.1016/j.dib.2025.111890",
+      "pmid": "40778379",
+      "pmcid": "PMC12329220",
+      "openalex_id": "W4413049863",
+      "openalex_url": "https://openalex.org/W4413049863",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40778379/",
+      "landing_url": "https://doi.org/10.1016/j.dib.2025.111890",
+      "cited_by_count": 3,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Isurie Akarawita",
+          "raw_author_name": "Isurie Akarawita",
+          "author_id": "https://openalex.org/A5099871926"
+        },
+        {
+          "display_name": "Bangxiang Chen",
+          "raw_author_name": "Bangxiang Chen",
+          "author_id": "https://openalex.org/A5076841088"
+        },
+        {
+          "display_name": "Jaspreet Singh Dhupia",
+          "raw_author_name": "Jaspreet Singh Dhupia",
+          "author_id": "https://openalex.org/A5010342778"
+        },
+        {
+          "display_name": "Martin Stommel",
+          "raw_author_name": "Martin Stommel",
+          "author_id": "https://openalex.org/A5086040899"
+        },
+        {
+          "display_name": "Wei Xu",
+          "raw_author_name": "Weiliang Xu",
+          "author_id": "https://openalex.org/A5100407852"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "40778379",
+        "title": "ChewNet: A multimodal dataset for invivo and invitro beef and plant-based burger patty boluses with images, texture, and force profiles.",
+        "authors": [
+          "Akarawita I",
+          "Chen B",
+          "Dhupia JS",
+          "Stommel M",
+          "Xu W"
+        ],
+        "journal": "Data in brief",
+        "pubdate": "2025 Oct",
+        "doi": "10.1016/j.dib.2025.111890",
+        "abstract": "This dataset presents a comprehensive multimodal collection of data acquired from the chewing of beef and plant-based burger patties using both human participants (Invivo) and a biomimicking robotic chewing device (Invitro). The primary objective of the data collection was to discover relationships regarding the change in food bolus properties with the number of robotic chewing cycles as the human swallowing threshold is achieved, which will facilitate the development of deep learning models capable of predicting mechanical and textural properties of chewed food boluses from images. In the in-vivo experiments, expectorated bolus samples were collected from three healthy adult male participants, who chewed food samples until just before swallowing. The chewed boluses were then imaged using a 12MP camera and a flatbed scanner, followed by Texture Profile Analysis (TPA) to measure texture parameters. The dataset comprises two main folders Invivo and Invitro. The Invivo data thus comprises high-resolution images and corresponding TPA metrics at the near-swallowing stage. In the Invitro experiments, a 3 degree of freedom linkage chewing robot (ChewBot) with a soft robotic oral cavity was used to simulate human mastication. The robot performed controlled mastication using different molar trajectories that varied in lateral shearing effect. Food samples were chewed for up to 40 chewing cycles, with artificial saliva introduced at 10 % of the food's weight. For each experimental condition, the dataset includes real-time images captured immediately after each the robotic chewing cycle, force profiles recorded at 100 ms intervals during the chewing, and TPA metrics of the resulting bolus after every 5 chewing cycles. This dataset has significant reuse potential in various fields. In food science, it can support studies on the mechanical breakdown of meat and meat alternatives, aiding in the reformulation of plant-based foods to better mimic desirable animal-based food textures. This dataset supports rehabilitation in health sciences by aiding personalized diet design for individuals with jaw disorders or dysphagia and guiding texture-appropriate menu options for patients. In robotics and artificial mastication, it informs the development of chewing systems. It also enables machine learning applications for predicting food texture from images, allowing automated, non-invasive analysis."
+      }
+    },
+    {
+      "bibtex_key": "AvilaSierra2025",
+      "entry_type": "article",
+      "role": "Biomimetic hybrid robotic masticator (Alejandro et al. 2025 in request; surname \u00c1vila-Sierra)",
+      "title": "A biomimetic hybrid soft/rigid robotic masticator simulating Oral processing of solid foods",
+      "year": 2025,
+      "journal_or_venue": "Food Research International",
+      "volume": "222",
+      "issue": "Pt 2",
+      "first_page": "117801",
+      "last_page": "117801",
+      "pages": "117801",
+      "doi": "10.1016/j.foodres.2025.117801",
+      "pmid": "41271317",
+      "pmcid": null,
+      "openalex_id": "W4415769195",
+      "openalex_url": "https://openalex.org/W4415769195",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41271317/",
+      "landing_url": "https://doi.org/10.1016/j.foodres.2025.117801",
+      "cited_by_count": 4,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Alejandro \u00c1vila-Sierra",
+          "raw_author_name": "Avila-Sierra Alejandro",
+          "author_id": "https://openalex.org/A5027210671"
+        },
+        {
+          "display_name": "Bussiere J\u00e9r\u00f4me",
+          "raw_author_name": "Bussiere J\u00e9r\u00f4me",
+          "author_id": null
+        },
+        {
+          "display_name": "Vincent Mathieu",
+          "raw_author_name": "Mathieu Vincent",
+          "author_id": "https://openalex.org/A5026331800"
+        },
+        {
+          "display_name": "Anne Saint\u2010Eve",
+          "raw_author_name": "Saint-Eve Anne",
+          "author_id": "https://openalex.org/A5038373255"
+        },
+        {
+          "display_name": "Marie\u2010Agn\u00e8s Peyron",
+          "raw_author_name": "Peyron Marie-Agn\u00e8s",
+          "author_id": "https://openalex.org/A5020401514"
+        },
+        {
+          "display_name": "Yoshikazu Kobayashi",
+          "raw_author_name": "Kobayashi Yoshikazu",
+          "author_id": "https://openalex.org/A5009487036"
+        },
+        {
+          "display_name": "Marco Ramaioli",
+          "raw_author_name": "Ramaioli Marco",
+          "author_id": "https://openalex.org/A5010234766"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "41271317",
+        "title": "A biomimetic hybrid soft/rigid robotic masticator simulating Oral processing of solid foods.",
+        "authors": [
+          "Alejandro AS",
+          "J\u00e9r\u00f4me B",
+          "Vincent M",
+          "Anne SE",
+          "Marie-Agn\u00e8s P",
+          "Yoshikazu K",
+          "Marco R"
+        ],
+        "journal": "Food research international (Ottawa, Ont.)",
+        "pubdate": "2025 Dec",
+        "doi": "10.1016/j.foodres.2025.117801",
+        "abstract": "Promoting healthy ageing becomes increasingly crucial with the growth in both the size and the proportion of older people in the worldwide population. In vitro models are advancing dietary solutions for older adults by enhancing food development and understanding the effect of masticatory impairments in food oral processing. However, current masticatory simulators lack replication of tongue biomechanics, critical for food manipulation and bolus formation. This study introduces a novel Biomimetic Hybrid Soft/Rigid Robotic Masticator (BioSRM), combining soft and rigid-bodied robotics to simulate intra-oral events during solid food consumption, including Stage I Transport, oral processing, and Stage II Transport, reproducing in vitro the bolus formation process with unparalleled realism. Food intra-oral transformation was studied by characterising food properties from ingestion to swallowing, validating in vitro results against in vivo data of healthy adults. The effects of oral lubrication on bolus formation, including dry mouth and the use of a salivary substitute for relief, were evaluated. The BioSRM marks a significant advancement in robotics for food science applications, paving the way for the development of healthier, safer, and tastier foods for older adults with compromised oral functions."
+      }
+    },
+    {
+      "bibtex_key": "Kilroy2026",
+      "entry_type": "article",
+      "role": "Soft-robotic biomimetic esophageal motility model",
+      "title": "A Soft-Robotic Biomimetic Benchtop Model for Esophageal Motility Simulation",
+      "year": 2026,
+      "journal_or_venue": "Nature Communications",
+      "volume": "17",
+      "issue": "1",
+      "first_page": "4854",
+      "last_page": null,
+      "pages": "4854",
+      "doi": "10.1038/s41467-026-70260-2",
+      "pmid": "41820339",
+      "pmcid": "PMC13223306",
+      "openalex_id": "W7135098743",
+      "openalex_url": "https://openalex.org/W7135098743",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41820339/",
+      "landing_url": "https://doi.org/10.1038/s41467-026-70260-2",
+      "cited_by_count": 2,
+      "is_oa": true,
+      "openalex_authors": [
+        {
+          "display_name": "Sean Kilroy",
+          "raw_author_name": "Se\u00e1n Kilroy",
+          "author_id": "https://openalex.org/A5099774801"
+        },
+        {
+          "display_name": "Neelesh A. Patankar",
+          "raw_author_name": "Neelesh A. Patankar",
+          "author_id": "https://openalex.org/A5049052304"
+        },
+        {
+          "display_name": "Walter W. Chan",
+          "raw_author_name": "Walter W. Chan",
+          "author_id": "https://openalex.org/A5043462014"
+        },
+        {
+          "display_name": "Giovanni Traverso",
+          "raw_author_name": "Giovanni Traverso",
+          "author_id": "https://openalex.org/A5028026814"
+        },
+        {
+          "display_name": "Eoin D. O\u2019Cearbhaill",
+          "raw_author_name": "Eoin D. O\u2019Cearbhaill",
+          "author_id": "https://openalex.org/A5051545990"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "41820339",
+        "title": "A Soft-Robotic Biomimetic Benchtop Model for Esophageal Motility Simulation.",
+        "authors": [
+          "Kilroy S",
+          "Patankar NA",
+          "Chan WW",
+          "Traverso G",
+          "O'Cearbhaill ED"
+        ],
+        "journal": "Nature communications",
+        "pubdate": "2026 Mar 12",
+        "doi": "10.1038/s41467-026-70260-2",
+        "abstract": "Large animal models, while valuable, are expensive, time-consuming, and limited to discrete interventional or terminal timepoints, while existing benchtop models do not offer an accurate representation of the esophageal environment. Moreover, current pre-clinical models cannot effectively simulate swallowing dysfunction (dysphagia), restricting progress in understanding motility disorders like achalasia and hindering evidence-based dietary recommendations. In response, we present RoboGullet, a biomimetic soft-robotic model with independent localized longitudinal and circumferential muscle actuation, enabling, for the first time, simulation of both normal and diseased esophageal motility. We further enhance realism with a biohybrid variant, RoboGullet\u2009+\u2009, incorporating porcine esophageal mucosa/submucosa. We demonstrate this platform's versatility through three key applications: assessing stent migration, simulating achalasia I-III within clinical diagnostic criteria, and analyzing bolus swallowing. Our findings reveal that: (1) stent migration increases over fivefold when incorporating longitudinal muscle movement versus isolated circumferential; (2) using a viscous non-Newtonian bolus improves high-resolution manometry diagnostic sensitivity of Achalasia III through increasing the Distal Latency diagnostic metric by 20.83%; and (3) stirring Greek-style yoghurt (common non-Newtonian dietary recommendation) significantly improves bolus transit versus unstirred for Achalasia Types I-II patients. This establishes RoboGullet+ as a powerful translational tool, advancing our understanding of esophageal motility and its therapeutic interventions."
+      }
+    },
+    {
+      "bibtex_key": "Kalman1960",
+      "entry_type": "article",
+      "role": "Supplementary: linear filtering (1D Kalman filter)",
+      "title": "A New Approach to Linear Filtering and Prediction Problems",
+      "year": 1960,
+      "journal_or_venue": "Journal of Basic Engineering",
+      "volume": "82",
+      "issue": "1",
+      "first_page": "35",
+      "last_page": "45",
+      "pages": "35--45",
+      "doi": "10.1115/1.3662552",
+      "pmid": null,
+      "pmcid": null,
+      "openalex_id": "W2105934661",
+      "openalex_url": "https://openalex.org/W2105934661",
+      "pubmed_url": null,
+      "landing_url": "https://doi.org/10.1115/1.3662552",
+      "cited_by_count": 40216,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Rudolf E. Kalman",
+          "raw_author_name": "R. E. Kalman",
+          "author_id": "https://openalex.org/A5011466656"
+        }
+      ],
+      "pubmed_record": null
+    },
+    {
+      "bibtex_key": "Logan2006",
+      "entry_type": "article",
+      "role": "Supplementary: MFC methodology and technology",
+      "title": "Microbial Fuel Cells: Methodology and Technology",
+      "year": 2006,
+      "journal_or_venue": "Environmental Science & Technology",
+      "volume": "40",
+      "issue": "17",
+      "first_page": "5181",
+      "last_page": "5192",
+      "pages": "5181--5192",
+      "doi": "10.1021/es0605016",
+      "pmid": "16999087",
+      "pmcid": null,
+      "openalex_id": "W1970377394",
+      "openalex_url": "https://openalex.org/W1970377394",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/16999087/",
+      "landing_url": "https://doi.org/10.1021/es0605016",
+      "cited_by_count": 6763,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Bruce E. Logan",
+          "raw_author_name": "Bruce E. Logan",
+          "author_id": "https://openalex.org/A5006144504"
+        },
+        {
+          "display_name": "Hubertus V. M. Hamelers",
+          "raw_author_name": "Bert Hamelers",
+          "author_id": "https://openalex.org/A5005953829"
+        },
+        {
+          "display_name": "Ren\u00e9 A. Rozendal",
+          "raw_author_name": "Ren\u00e9 Rozendal",
+          "author_id": "https://openalex.org/A5110567634"
+        },
+        {
+          "display_name": "Uwe Schr\u00f6der",
+          "raw_author_name": "Uwe Schr\u00f6der",
+          "author_id": "https://openalex.org/A5030126925"
+        },
+        {
+          "display_name": "J. Keller",
+          "raw_author_name": "J\u00fcrg Keller",
+          "author_id": "https://openalex.org/A5113459700"
+        },
+        {
+          "display_name": "Stefano Freguia",
+          "raw_author_name": "Stefano Freguia",
+          "author_id": "https://openalex.org/A5091212731"
+        },
+        {
+          "display_name": "Peter Aelterman",
+          "raw_author_name": "Peter Aelterman",
+          "author_id": "https://openalex.org/A5048213847"
+        },
+        {
+          "display_name": "Willy Verstraete",
+          "raw_author_name": "Willy Verstraete",
+          "author_id": "https://openalex.org/A5090222404"
+        },
+        {
+          "display_name": "Korneel Rabaey",
+          "raw_author_name": "Korneel Rabaey",
+          "author_id": "https://openalex.org/A5016604523"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "16999087",
+        "title": "Microbial fuel cells: methodology and technology.",
+        "authors": [
+          "Logan BE",
+          "Hamelers B",
+          "Rozendal R",
+          "Schr\u00f6der U",
+          "Keller J",
+          "Freguia S",
+          "Aelterman P",
+          "Verstraete W",
+          "Rabaey K"
+        ],
+        "journal": "Environmental science & technology",
+        "pubdate": "2006 Sep 01",
+        "doi": null,
+        "abstract": "Microbial fuel cell (MFC) research is a rapidly evolving field that lacks established terminology and methods for the analysis of system performance. This makes it difficult for researchers to compare devices on an equivalent basis. The construction and analysis of MFCs requires knowledge of different scientific and engineering fields, ranging from microbiology and electrochemistry to materials and environmental engineering. Describing MFC systems therefore involves an understanding of these different scientific and engineering principles. In this paper, we provide a review of the different materials and methods used to construct MFCs, techniques used to analyze system performance, and recommendations on what information to include in MFC studies and the most useful ways to present results."
+      }
+    },
+    {
+      "bibtex_key": "Rabaey2005",
+      "entry_type": "article",
+      "role": "Supplementary: MFC novel biotechnology",
+      "title": "Microbial fuel cells: novel biotechnology for energy generation",
+      "year": 2005,
+      "journal_or_venue": "Trends in biotechnology",
+      "volume": "23",
+      "issue": "6",
+      "first_page": "291",
+      "last_page": "298",
+      "pages": "291--298",
+      "doi": "10.1016/j.tibtech.2005.04.008",
+      "pmid": "15922081",
+      "pmcid": null,
+      "openalex_id": "W2018853294",
+      "openalex_url": "https://openalex.org/W2018853294",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15922081/",
+      "landing_url": "https://doi.org/10.1016/j.tibtech.2005.04.008",
+      "cited_by_count": 2551,
+      "is_oa": false,
+      "openalex_authors": [
+        {
+          "display_name": "Korneel Rabaey",
+          "raw_author_name": "Korneel Rabaey",
+          "author_id": "https://openalex.org/A5016604523"
+        },
+        {
+          "display_name": "Willy Verstraete",
+          "raw_author_name": "Willy Verstraete",
+          "author_id": "https://openalex.org/A5090222404"
+        }
+      ],
+      "pubmed_record": {
+        "pmid": "15922081",
+        "title": "Microbial fuel cells: novel biotechnology for energy generation.",
+        "authors": [
+          "Rabaey K",
+          "Verstraete W"
+        ],
+        "journal": "Trends in biotechnology",
+        "pubdate": "2005 Jun",
+        "doi": null,
+        "abstract": "Microbial fuel cells (MFCs) provide new opportunities for the sustainable production of energy from biodegradable, reduced compounds. MFCs function on different carbohydrates but also on complex substrates present in wastewaters. As yet there is limited information available about the energy metabolism and nature of the bacteria using the anode as electron acceptor; few electron transfer mechanisms have been established unequivocally. To optimize and develop energy production by MFCs fully this knowledge is essential. Depending on the operational parameters of the MFC, different metabolic pathways are used by the bacteria. This determines the selection and performance of specific organisms. Here we discuss how bacteria use an anode as an electron acceptor and to what extent they generate electrical output. The MFC technology is evaluated relative to current alternatives for energy generation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Notified user on 2026-12-01T14:30:00-05:00 to check ChEMBL / EMBL-EBI terms (CC BY-SA 3.0) at https://chembl.gitbook.io/chembl-interface-documentation/about and https://www.ebi.ac.uk/chembl/ before using or redistributing retrieved ChEMBL data.

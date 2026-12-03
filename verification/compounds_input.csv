@@ -1,0 +1,20 @@
+key,compound_name,group,pubchem_cid,CanonicalSMILES,InChIKey,MW,cLogP,TPSA
+d_glucose,D-Glucose,A_Substrate_VFA,5793,OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O,WQZGKKKJIJFFOK-GASJEMHNSA-N,180.156,-3.22,110.4
+acetic_acid,Acetic acid,A_Substrate_VFA,176,CC(=O)O,QTBSBXVTEAMEQO-UHFFFAOYSA-N,60.052,0.09,37.3
+acetate,Acetate,A_Substrate_VFA,175,CC(=O)[O-],QTBSBXVTEAMEQO-UHFFFAOYSA-M,59.044,-1.24,40.1
+propionic_acid,Propionic acid,A_Substrate_VFA,1032,CCC(=O)O,XBDQKXXYIPTUBI-UHFFFAOYSA-N,74.079,0.48,37.3
+butyric_acid,Butyric acid,A_Substrate_VFA,264,CCCC(=O)O,FERIUCNNQQJTOY-UHFFFAOYSA-N,88.106,0.87,37.3
+l_lactic_acid,L-Lactic acid,A_Substrate_VFA,107689,C[C@H](O)C(=O)O,JVTAAEKCZFNVCJ-REOHCLBHSA-N,90.078,-0.55,57.5
+urea,Urea,A_Substrate_VFA,1176,NC(N)=O,XSQUKJJJFZCRTK-UHFFFAOYSA-N,60.056,-0.98,69.1
+ammonia,Ammonia,A_Substrate_VFA,222,N,QGZKDVFQNNGYKY-UHFFFAOYSA-N,17.031,0.16,35.0
+methane,Methane,A_Substrate_VFA,297,C,VNWKTOKETHGBQD-UHFFFAOYSA-N,16.043,0.64,0.0
+nadh,NADH,B_Cofactor,439153,NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1,BOPGDPNILDQYTO-NNYOXOHSSA-N,665.446,-2.69,317.6
+nad_plus,NAD+,B_Cofactor,5892,NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1,BAWFJGJZGIEFAR-NNYOXOHSSA-N,663.43,-3.65,321.1
+atp,ATP,B_Cofactor,5957,Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O,ZKHQWZAMYRWXGA-KQYNXXCUSA-N,507.182,-1.63,279.1
+adp,ADP,B_Cofactor,6022,Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O,XTWYTFMLZFPYCI-KQYNXXCUSA-N,427.203,-1.75,232.6
+riboflavin,Riboflavin,C_Mediator,493570,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C,AUNGANRZJHBGPY-SCRDCRAPSA-N,376.369,-1.72,161.6
+fmn,FMN,C_Mediator,643976,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O)c2cc1C,FVTCRASFADXXNN-SCRDCRAPSA-N,456.348,-1.61,208.1
+fad,FAD,C_Mediator,643975,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C,VWWQXMAJTJZDQX-UYBVJOGSSA-N,785.557,-2.42,362.9
+pyocyanin,Pyocyanin,C_Mediator,6817,Cn1c2cccc(=O)c-2nc2ccccc21,YNCMLFHHXWETLD-UHFFFAOYSA-N,210.236,2.04,34.9
+menadione,Menadione,C_Mediator,4055,CC1=CC(=O)c2ccccc2C1=O,MJVAVZPDRWSRRC-UHFFFAOYSA-N,172.183,2.01,34.1
+methylene_blue,Methylene blue,C_Mediator,6099,CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1,RBTBFTRPCNLSDE-UHFFFAOYSA-N,284.408,2.5,19.1

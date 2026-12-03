@@ -1,0 +1,771 @@
+{
+  "metadata": {
+    "seed": 42,
+    "seeds_exp3": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "python_version": "3.13.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "physics_file": "ecobot_sim/physics.py",
+    "generated_at_utc": "2026-12-01T19:26:45Z"
+  },
+  "unit_tests": {
+    "command": "python.exe ecobot_sim/test_physics.py",
+    "exit_code": 0,
+    "tests_run": 4,
+    "ok": true
+  },
+  "exp1_feedstocks": {
+    "control_nofeed": {
+      "t_swallow_s": null,
+      "t_stomach_s": null,
+      "total_digested_mg_cod": 386.184769,
+      "total_energy_mj": 1370.911479,
+      "stack_power_mw": {
+        "mean": 1.142426,
+        "std": 0.915685,
+        "min": 0.000365,
+        "max": 2.468255,
+        "end": 0.000365
+      },
+      "stack_voltage_v": {
+        "mean": 1.436993,
+        "std": 0.896139,
+        "min": 0.030252,
+        "max": 2.489268,
+        "end": 0.030252
+      },
+      "stomach_ph": {
+        "mean": 6.827374,
+        "std": 0.065231,
+        "min": 6.69877,
+        "max": 6.891742,
+        "end": 6.891742
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.208344,
+        "max": 2.332509
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.064812
+      },
+      "colon_waste_ml_end": 2.4015,
+      "water_tank_ml": {
+        "min": 22.0,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.0,
+      "marginal_digested_mg_cod": 0.0,
+      "marginal_energy_mj": 0.0
+    },
+    "food_apple": {
+      "t_swallow_s": 5.3,
+      "t_stomach_s": 7.6,
+      "total_digested_mg_cod": 639.305951,
+      "total_energy_mj": 1517.061157,
+      "stack_power_mw": {
+        "mean": 1.264218,
+        "std": 0.876512,
+        "min": 0.001803,
+        "max": 2.441708,
+        "end": 0.001803
+      },
+      "stack_voltage_v": {
+        "mean": 1.613437,
+        "std": 0.844048,
+        "min": 0.068772,
+        "max": 2.531053,
+        "end": 0.068772
+      },
+      "stomach_ph": {
+        "mean": 6.797784,
+        "std": 0.07374,
+        "min": 6.658574,
+        "max": 6.877697,
+        "end": 6.877697
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.363031,
+        "max": 4.206895
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.16164
+      },
+      "colon_waste_ml_end": 2.402624,
+      "water_tank_ml": {
+        "min": 21.359,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.945,
+      "marginal_digested_mg_cod": 253.121182,
+      "marginal_energy_mj": 146.149678
+    },
+    "food_bread": {
+      "t_swallow_s": 5.9,
+      "t_stomach_s": 8.2,
+      "total_digested_mg_cod": 698.174488,
+      "total_energy_mj": 1657.786429,
+      "stack_power_mw": {
+        "mean": 1.381489,
+        "std": 0.847865,
+        "min": 0.005788,
+        "max": 2.453858,
+        "end": 0.005788
+      },
+      "stack_voltage_v": {
+        "mean": 1.744038,
+        "std": 0.781791,
+        "min": 0.123737,
+        "max": 2.547809,
+        "end": 0.123737
+      },
+      "stomach_ph": {
+        "mean": 6.78204,
+        "std": 0.079676,
+        "min": 6.637969,
+        "max": 6.874733,
+        "end": 6.874733
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.412203,
+        "max": 5.108611
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.229735
+      },
+      "colon_waste_ml_end": 2.402773,
+      "water_tank_ml": {
+        "min": 21.359,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.945,
+      "marginal_digested_mg_cod": 311.989719,
+      "marginal_energy_mj": 286.87495
+    },
+    "waste_food": {
+      "t_swallow_s": 3.2,
+      "t_stomach_s": 5.5,
+      "total_digested_mg_cod": 665.879383,
+      "total_energy_mj": 1628.701516,
+      "stack_power_mw": {
+        "mean": 1.357251,
+        "std": 0.897391,
+        "min": 0.003004,
+        "max": 2.558629,
+        "end": 0.003004
+      },
+      "stack_voltage_v": {
+        "mean": 1.66986,
+        "std": 0.822383,
+        "min": 0.087575,
+        "max": 2.555824,
+        "end": 0.087575
+      },
+      "stomach_ph": {
+        "mean": 6.800658,
+        "std": 0.07654,
+        "min": 6.658616,
+        "max": 6.885978,
+        "end": 6.885978
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.386747,
+        "max": 4.879618
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.190595
+      },
+      "colon_waste_ml_end": 2.403089,
+      "water_tank_ml": {
+        "min": 21.422,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.81,
+      "marginal_digested_mg_cod": 279.694614,
+      "marginal_energy_mj": 257.790037
+    },
+    "waste_sludge": {
+      "t_swallow_s": 0.1,
+      "t_stomach_s": 2.4,
+      "total_digested_mg_cod": 597.204399,
+      "total_energy_mj": 1461.470722,
+      "stack_power_mw": {
+        "mean": 1.217892,
+        "std": 0.931777,
+        "min": 0.000673,
+        "max": 2.678188,
+        "end": 0.000673
+      },
+      "stack_voltage_v": {
+        "mean": 1.510557,
+        "std": 0.887521,
+        "min": 0.041186,
+        "max": 2.598069,
+        "end": 0.041186
+      },
+      "stomach_ph": {
+        "mean": 6.820082,
+        "std": 0.069002,
+        "min": 6.686391,
+        "max": 6.890408,
+        "end": 6.890408
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.331317,
+        "max": 13.747701
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.101845
+      },
+      "colon_waste_ml_end": 2.40191,
+      "water_tank_ml": {
+        "min": 21.963,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.045,
+      "marginal_digested_mg_cod": 211.01963,
+      "marginal_energy_mj": 90.559243
+    },
+    "waste_urine": {
+      "t_swallow_s": 0.1,
+      "t_stomach_s": 2.4,
+      "total_digested_mg_cod": 564.61086,
+      "total_energy_mj": 1448.43226,
+      "stack_power_mw": {
+        "mean": 1.207027,
+        "std": 0.968907,
+        "min": 0.000387,
+        "max": 2.650014,
+        "end": 0.000387
+      },
+      "stack_voltage_v": {
+        "mean": 1.442124,
+        "std": 0.899579,
+        "min": 0.03045,
+        "max": 2.518293,
+        "end": 0.03045
+      },
+      "stomach_ph": {
+        "mean": 6.842528,
+        "std": 0.065949,
+        "min": 6.710011,
+        "max": 6.907365,
+        "end": 6.907365
+      },
+      "intestine_flux_mg_s": {
+        "mean": 0.304068,
+        "max": 7.637614
+      },
+      "biofilm_activity": {
+        "start": 0.92,
+        "max": 1.35,
+        "end": 1.065611
+      },
+      "colon_waste_ml_end": 2.401087,
+      "water_tank_ml": {
+        "min": 21.963,
+        "end": 30.0
+      },
+      "water_recycled_ml": 8.045,
+      "marginal_digested_mg_cod": 178.426091,
+      "marginal_energy_mj": 77.520781
+    }
+  },
+  "exp2_mfcts_thermotaxis": {
+    "pump_sweep": {
+      "closed_loop": {
+        "73": {
+          "ambient_filtered_mv_mean": 22.632626,
+          "ambient_filtered_mv_std": 0.101174,
+          "ambient_load_ohm_mean": 17973.828,
+          "heat_peak_filtered_mv": 35.191599,
+          "heat_end_filtered_mv": 23.962564,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 3249.091,
+          "heat_trigger_latency_s": 0.3
+        },
+        "120": {
+          "ambient_filtered_mv_mean": 23.212869,
+          "ambient_filtered_mv_std": 0.107993,
+          "ambient_load_ohm_mean": 15775.386,
+          "heat_peak_filtered_mv": 34.469684,
+          "heat_end_filtered_mv": 23.961973,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 3105.7069,
+          "heat_trigger_latency_s": 0.1
+        },
+        "200": {
+          "ambient_filtered_mv_mean": 23.735279,
+          "ambient_filtered_mv_std": 0.106617,
+          "ambient_load_ohm_mean": 12672.7222,
+          "heat_peak_filtered_mv": 32.795204,
+          "heat_end_filtered_mv": 23.96197,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 2910.7041,
+          "heat_trigger_latency_s": 0.1
+        },
+        "300": {
+          "ambient_filtered_mv_mean": 23.965188,
+          "ambient_filtered_mv_std": 0.105695,
+          "ambient_load_ohm_mean": 10502.8704,
+          "heat_peak_filtered_mv": 31.503752,
+          "heat_end_filtered_mv": 23.961567,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 2756.6333,
+          "heat_trigger_latency_s": 0.3
+        },
+        "400": {
+          "ambient_filtered_mv_mean": 24.027544,
+          "ambient_filtered_mv_std": 0.10533,
+          "ambient_load_ohm_mean": 9494.0463,
+          "heat_peak_filtered_mv": 30.833878,
+          "heat_end_filtered_mv": 23.960128,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 2675.8963,
+          "heat_trigger_latency_s": 0.3
+        },
+        "500": {
+          "ambient_filtered_mv_mean": 24.046073,
+          "ambient_filtered_mv_std": 0.10625,
+          "ambient_load_ohm_mean": 9040.3949,
+          "heat_peak_filtered_mv": 30.543565,
+          "heat_end_filtered_mv": 23.953564,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 2636.8448,
+          "heat_trigger_latency_s": 0.3
+        }
+      },
+      "open_loop": {
+        "73": {
+          "ambient_filtered_mv_mean": 19.482086,
+          "ambient_filtered_mv_std": 0.103094,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 39.845781,
+          "heat_end_filtered_mv": 39.647332,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        },
+        "120": {
+          "ambient_filtered_mv_mean": 20.546292,
+          "ambient_filtered_mv_std": 0.103231,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 40.908283,
+          "heat_end_filtered_mv": 40.709832,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        },
+        "200": {
+          "ambient_filtered_mv_mean": 22.164524,
+          "ambient_filtered_mv_std": 0.103037,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 42.526717,
+          "heat_end_filtered_mv": 42.33384,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        },
+        "300": {
+          "ambient_filtered_mv_mean": 23.608336,
+          "ambient_filtered_mv_std": 0.103192,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 43.970781,
+          "heat_end_filtered_mv": 43.772332,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        },
+        "400": {
+          "ambient_filtered_mv_mean": 24.428943,
+          "ambient_filtered_mv_std": 0.107217,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 44.793006,
+          "heat_end_filtered_mv": 44.586744,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        },
+        "500": {
+          "ambient_filtered_mv_mean": 24.843699,
+          "ambient_filtered_mv_std": 0.104376,
+          "ambient_load_ohm_mean": 10000.0,
+          "heat_peak_filtered_mv": 45.213828,
+          "heat_end_filtered_mv": 45.014427,
+          "heat_end_temp_c": 42.881231,
+          "heat_end_load_ohm": 10000.0,
+          "heat_trigger_latency_s": 0.3
+        }
+      }
+    },
+    "stepped_stabilizer": {
+      "closed_loop": {
+        "ambient_filtered_mv_mean": 23.828941,
+        "ambient_filtered_mv_std": 2.19667,
+        "ambient_filtered_mv_span": 6.765193,
+        "heat_filtered_mv_max": 31.950299,
+        "heat_filtered_mv_end": 24.052,
+        "end_load_ohm": 2709.894
+      },
+      "open_loop": {
+        "ambient_filtered_mv_mean": 22.403103,
+        "ambient_filtered_mv_std": 2.078668,
+        "ambient_filtered_mv_span": 5.795117,
+        "heat_filtered_mv_max": 44.557747,
+        "heat_filtered_mv_end": 44.398877,
+        "end_load_ohm": 10000.0
+      }
+    },
+    "gradual_approach": {
+      "closed_loop": {
+        "t_slope_trigger_s": 2.0,
+        "delta_t_at_slope_trigger_c": 0.464694,
+        "t_deltat_trigger_s": 3.4,
+        "t_first_trigger_s": 2.0,
+        "early_warning_lead_s": 1.4,
+        "min_dist_to_heat_m": 0.620041,
+        "end_x": 0.727107,
+        "end_y": 0.569529,
+        "end_heading_rad": 5.538503,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      },
+      "open_loop": {
+        "t_slope_trigger_s": 2.7,
+        "delta_t_at_slope_trigger_c": 0.685857,
+        "t_deltat_trigger_s": 3.5,
+        "t_first_trigger_s": 2.7,
+        "early_warning_lead_s": 0.8,
+        "min_dist_to_heat_m": 0.653909,
+        "end_x": 0.703189,
+        "end_y": 0.653524,
+        "end_heading_rad": 1.119085,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      }
+    },
+    "asymmetric_avoidance": {
+      "closed_loop": {
+        "t_slope_trigger_s": 0.8,
+        "delta_t_at_slope_trigger_c": 1.165577,
+        "t_deltat_trigger_s": 0.8,
+        "t_first_trigger_s": 0.8,
+        "early_warning_lead_s": 0.0,
+        "min_dist_to_heat_m": 0.118721,
+        "end_x": 0.313382,
+        "end_y": 0.266886,
+        "end_heading_rad": 5.473936,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      },
+      "open_loop": {
+        "t_slope_trigger_s": 0.8,
+        "delta_t_at_slope_trigger_c": 1.165577,
+        "t_deltat_trigger_s": 0.8,
+        "t_first_trigger_s": 0.8,
+        "early_warning_lead_s": 0.0,
+        "min_dist_to_heat_m": 0.118721,
+        "end_x": 0.313382,
+        "end_y": 0.266886,
+        "end_heading_rad": 5.473936,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      }
+    },
+    "asymmetric_avoidance_dt04": {
+      "closed_loop": {
+        "t_slope_trigger_s": 3.2,
+        "delta_t_at_slope_trigger_c": 2.704269,
+        "t_deltat_trigger_s": 0.8,
+        "t_first_trigger_s": 0.8,
+        "early_warning_lead_s": -2.4,
+        "min_dist_to_heat_m": 0.135405,
+        "end_x": 0.643668,
+        "end_y": 0.485124,
+        "end_heading_rad": 5.495955,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      },
+      "open_loop": {
+        "t_slope_trigger_s": 3.2,
+        "delta_t_at_slope_trigger_c": 2.704269,
+        "t_deltat_trigger_s": 0.8,
+        "t_first_trigger_s": 0.8,
+        "early_warning_lead_s": -2.4,
+        "min_dist_to_heat_m": 0.135405,
+        "end_x": 0.643668,
+        "end_y": 0.485124,
+        "end_heading_rad": 5.495955,
+        "end_behavior_state": "THERMOTAXIS AVOIDANCE"
+      }
+    }
+  },
+  "exp3_kalman_benchmark": {
+    "steady_24mv": {
+      "q": 0.01,
+      "r": 0.1,
+      "adc_step_mv": 0.0625,
+      "noise_sigma_mv": 0.26,
+      "n_seeds": 20,
+      "raw_rmse_mv": {
+        "mean": 0.260733,
+        "std": 0.008575
+      },
+      "filtered_rmse_mv": {
+        "mean": 0.100197,
+        "std": 0.00588
+      },
+      "rmse_reduction_pct": 61.571,
+      "post_transient_raw_rmse_mv": {
+        "mean": 0.260497,
+        "std": 0.011562
+      },
+      "post_transient_filtered_rmse_mv": {
+        "mean": 0.100326,
+        "std": 0.006982
+      },
+      "post_transient_reduction_pct": 61.4866,
+      "raw_false_trigger_rate_pct": 28.7629,
+      "filtered_false_trigger_rate_pct": 12.9553,
+      "step_50pct_lag_s": null,
+      "step_50pct_lag_steps": null
+    },
+    "ramp_0p2mvs": {
+      "q": 0.01,
+      "r": 0.1,
+      "adc_step_mv": 0.0625,
+      "noise_sigma_mv": 0.26,
+      "n_seeds": 20,
+      "raw_rmse_mv": {
+        "mean": 0.260814,
+        "std": 0.008465
+      },
+      "filtered_rmse_mv": {
+        "mean": 0.10855,
+        "std": 0.006546
+      },
+      "rmse_reduction_pct": 58.3801,
+      "post_transient_raw_rmse_mv": {
+        "mean": 0.260436,
+        "std": 0.011856
+      },
+      "post_transient_filtered_rmse_mv": {
+        "mean": 0.11285,
+        "std": 0.007898
+      },
+      "post_transient_reduction_pct": 56.6687,
+      "raw_false_trigger_rate_pct": 33.7778,
+      "filtered_false_trigger_rate_pct": 23.8889,
+      "step_50pct_lag_s": null,
+      "step_50pct_lag_steps": null
+    },
+    "thermal_tau12s": {
+      "q": 0.01,
+      "r": 0.1,
+      "adc_step_mv": 0.0625,
+      "noise_sigma_mv": 0.26,
+      "n_seeds": 20,
+      "raw_rmse_mv": {
+        "mean": 0.260469,
+        "std": 0.008256
+      },
+      "filtered_rmse_mv": {
+        "mean": 0.13885,
+        "std": 0.009462
+      },
+      "rmse_reduction_pct": 46.6921,
+      "post_transient_raw_rmse_mv": {
+        "mean": 0.260227,
+        "std": 0.011329
+      },
+      "post_transient_filtered_rmse_mv": {
+        "mean": 0.147421,
+        "std": 0.01227
+      },
+      "post_transient_reduction_pct": 43.3492,
+      "raw_false_trigger_rate_pct": 33.7778,
+      "filtered_false_trigger_rate_pct": 23.8889,
+      "step_50pct_lag_s": null,
+      "step_50pct_lag_steps": null
+    },
+    "step_24_to_30mv": {
+      "q": 0.01,
+      "r": 0.1,
+      "adc_step_mv": 0.0625,
+      "noise_sigma_mv": 0.26,
+      "n_seeds": 20,
+      "raw_rmse_mv": {
+        "mean": 0.260733,
+        "std": 0.008575
+      },
+      "filtered_rmse_mv": {
+        "mean": 0.389444,
+        "std": 0.012484
+      },
+      "rmse_reduction_pct": -49.3649,
+      "post_transient_raw_rmse_mv": {
+        "mean": 0.260497,
+        "std": 0.011562
+      },
+      "post_transient_filtered_rmse_mv": {
+        "mean": 0.100353,
+        "std": 0.006982
+      },
+      "post_transient_reduction_pct": 61.4762,
+      "raw_false_trigger_rate_pct": 33.7778,
+      "filtered_false_trigger_rate_pct": 23.8889,
+      "step_50pct_lag_s": 0.19,
+      "step_50pct_lag_steps": 1.9
+    }
+  },
+  "exp4_energy_tendon": {
+    "endurance": {
+      "tendon_36pct": {
+        "tendon_elastic_return_pct": 36.0,
+        "drive_power_active_mw": 1.184,
+        "tier3_assist_start_s": 725.8,
+        "brownout_events_s": [
+          1278.8
+        ],
+        "recovery_events_s": [],
+        "first_brownout_s": 1278.8,
+        "motor_off_time_s": 221.3,
+        "active_walking_s": 1278.7,
+        "autonomous_uptime_pct": 85.2467,
+        "min_cap_voltage_v": 1.088057,
+        "max_cap_voltage_v": 1.850034,
+        "min_buffer_soc_pct": 4.999082,
+        "end_buffer_soc_pct": 4.999754,
+        "total_distance_m": 92.4995,
+        "total_energy_mj": 736.460554,
+        "mean_total_draw_mw": 1.197417
+      },
+      "tendon_0pct": {
+        "tendon_elastic_return_pct": 0.0,
+        "drive_power_active_mw": 1.85,
+        "tier3_assist_start_s": 140.8,
+        "brownout_events_s": [
+          538.7,
+          1244.1
+        ],
+        "recovery_events_s": [
+          963.4
+        ],
+        "first_brownout_s": 538.7,
+        "motor_off_time_s": 680.7,
+        "active_walking_s": 819.3,
+        "autonomous_uptime_pct": 54.62,
+        "min_cap_voltage_v": 1.085074,
+        "max_cap_voltage_v": 1.850034,
+        "min_buffer_soc_pct": 4.995609,
+        "end_buffer_soc_pct": 4.995609,
+        "total_distance_m": 58.0405,
+        "total_energy_mj": 736.460554,
+        "mean_total_draw_mw": 1.198566
+      }
+    },
+    "organ_power_mw": {
+      "tendon_36pct": {
+        "mean_by_organ": {
+          "drive": 1.009321,
+          "mouth": 0.00088,
+          "esophagus": 9.2e-05,
+          "stomach": 0.021714,
+          "circulatory": 0.07541,
+          "brain": 0.09
+        },
+        "active_by_organ": {
+          "drive": 1.184,
+          "mouth": 0.22,
+          "esophagus": 0.06,
+          "stomach": 0.05,
+          "circulatory": 0.07541,
+          "brain": 0.09
+        }
+      },
+      "tendon_0pct": {
+        "mean_by_organ": {
+          "drive": 1.01047,
+          "mouth": 0.00088,
+          "esophagus": 9.2e-05,
+          "stomach": 0.021714,
+          "circulatory": 0.07541,
+          "brain": 0.09
+        },
+        "active_by_organ": {
+          "drive": 1.85,
+          "mouth": 0.22,
+          "esophagus": 0.06,
+          "stomach": 0.05,
+          "circulatory": 0.07541,
+          "brain": 0.09
+        }
+      }
+    }
+  },
+  "exp5_homeostasis": {
+    "horizon_s": 18000.0,
+    "dt_effective_s": 2.5,
+    "total_feeds": 360,
+    "purge_events": [
+      {
+        "sim_time_s": 7890.0,
+        "phase": "phase1_waste_food",
+        "pre_purge_colon_ml": 16.555662,
+        "post_purge_colon_ml": 0.4
+      }
+    ],
+    "water_recycled_ml": 229.625,
+    "water_tank_ml": {
+      "min": 21.075,
+      "max": 30.0,
+      "mean": 29.895635,
+      "end": 30.0
+    },
+    "biofilm_activity": {
+      "min": 0.65,
+      "max": 1.35,
+      "end_phase1": 1.35,
+      "end_phase2": 0.65,
+      "end_phase3": 1.35
+    },
+    "reservoir_ml": {
+      "min": 37.0,
+      "max": 40.0,
+      "end": 40.0
+    },
+    "cap_voltage_v": {
+      "min": 1.612472,
+      "max": 3.298485,
+      "end": 3.298485
+    },
+    "total_energy_mj": 38089.914667,
+    "total_digested_mg_cod": 18439.977922,
+    "autonomous_uptime_pct": 100.0,
+    "total_distance_m": 1080.3875
+  }
+}

@@ -1,0 +1,1 @@
+Notified user on 2026-12-02T22:45:00Z to check AlphaFold Protein Structure Database (AFDB) terms of use (CC BY 4.0) at https://alphafold.ebi.ac.uk/ before using or redistributing retrieved AlphaFold predicted structures and PAE data.

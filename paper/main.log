@@ -1,0 +1,1288 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.1)  3 DEC 2026 10:03
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+(c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
+(c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/11/24 v6.3a Page Geometry
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+\Gm@cnth=\count284
+\Gm@cntv=\count285
+\c@Gm@tempcnt=\count286
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks20
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen159
+)) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen160
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count287
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count288
+\leftroot@=\count289
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count290
+\DOTSCASE@=\count291
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen161
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count292
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count293
+\dotsspace@=\muskip17
+\c@parentequation=\count294
+\dspbrk@lvl=\count295
+\tag@help=\toks22
+\row@=\count296
+\column@=\count297
+\maxfields@=\count298
+\andhelp@=\toks23
+\eqnshift@=\dimen162
+\alignsep@=\dimen163
+\tagshift@=\dimen164
+\tagwidth@=\dimen165
+\totwidth@=\dimen166
+\lineht@=\dimen167
+\@envbody=\toks24
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks26
+\thm@bodyfont=\toks27
+\thm@headfont=\toks28
+\thm@notefont=\toks29
+\thm@headpunct=\toks30
+\thm@preskip=\skip54
+\thm@postskip=\skip55
+\thm@headsep=\skip56
+\dth@everypar=\toks31
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen168
+\Gin@req@width=\dimen169
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen170
+\lightrulewidth=\dimen171
+\cmidrulewidth=\dimen172
+\belowrulesep=\dimen173
+\belowbottomsep=\dimen174
+\aboverulesep=\dimen175
+\abovetopsep=\dimen176
+\cmidrulesep=\dimen177
+\cmidrulekern=\dimen178
+\defaultaddspace=\dimen179
+\@cmidla=\count299
+\@cmidlb=\count300
+\@aboverulesep=\dimen180
+\@belowrulesep=\dimen181
+\@thisruleclass=\count301
+\@lastruleclass=\count302
+\@thisrulewidth=\dimen182
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen183
+\ar@mcellbox=\box55
+\extrarowheight=\dimen184
+\NC@list=\toks32
+\extratabsurround=\skip57
+\backup@length=\skip58
+\ar@cellbox=\box56
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2026-06-01 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen185
+\TX@old@table=\dimen186
+\TX@old@col=\dimen187
+\TX@target=\dimen188
+\TX@delta=\dimen189
+\TX@cols=\count303
+\TX@ftn=\toks33
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count304
+)
+\MT@toks=\toks34
+\MT@tempbox=\box57
+\MT@count=\count305
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks35
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen190
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count306
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+LaTeX Info: Redefining \lsstyle on input line 944.
+LaTeX Info: Redefining \lslig on input line 944.
+\MT@outer@space=\skip59
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/nameref/nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
+))
+\c@section@level=\count307
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen191
+\Hy@linkcounter=\count308
+\Hy@pagecounter=\count309
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count310
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count311
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen192
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count312
+\Field@Width=\dimen193
+\Fld@charsize=\dimen194
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count313
+\c@Item=\count314
+\c@Hfootnote=\count315
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
+\Fld@listcount=\count316
+\c@bookmark@seq@number=\count317
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip60
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/cite/cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count318
+\float@exts=\toks36
+\float@box=\box58
+\@float@everytoks=\toks37
+\@floatcapt=\box59
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/sttools/stfloats.sty
+Package: stfloats 2025/06/18 v3.4 Improve float mechanism and baselineskip settings
+\@dblbotnum=\count319
+\c@dblbotnumber=\count320
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen195
+\captionmargin=\dimen196
+\caption@leftmargin=\dimen197
+\caption@rightmargin=\dimen198
+\caption@width=\dimen199
+\caption@indent=\dimen256
+\caption@parindent=\dimen257
+\caption@hangindent=\dimen258
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count321
+\c@continuedfloat=\count322
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+)
+\c@theorem=\count323
+\c@proposition=\count324
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 49.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/t1lmr.fd
+File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-11-16 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count325
+) (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(49.14307pt, 516.00887pt, 49.14307pt)
+* v-part:(T,H,B)=(49.14307pt, 696.68385pt, 49.14307pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=516.00887pt
+* \textheight=696.68385pt
+* \oddsidemargin=-23.12692pt
+* \evensidemargin=-23.12692pt
+* \topmargin=-60.12692pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=4.0pt
+* \marginparsep=10.0pt
+* \columnsep=15.89948pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumntrue
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+LaTeX Info: Redefining \microtypecontext on input line 49.
+Package microtype Info: Applying patch `item' on input line 49.
+Package microtype Info: Applying patch `toc' on input line 49.
+Package microtype Info: Applying patch `eqnum' on input line 49.
+Package microtype Info: Applying patch `footnote' on input line 49.
+Package microtype Info: Applying patch `verbatim' on input line 49.
+LaTeX Info: Redefining \microtypesetup on input line 49.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+)
+Package hyperref Info: Link coloring OFF on input line 49.
+ (./main.out) (./main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 51.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+Overfull \hbox (3.37538pt too wide) in paragraph at lines 51--51
+ [][] 
+ []
+
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 53.
+(c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 53.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 53.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 53.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/lm/omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 53.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 53.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 53.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 53.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 53.
+ (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/tex/latex/microtype/mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+) [1{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}
+
+
+{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
+Underfull \hbox (badness 1859) in paragraph at lines 71--72
+\OT1/lmr/m/n/10 (+20) 14\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 949 []$\T1/lmr/m/n/10 (+20) ), cu-rate $\OT1/lmr/m/n/10 (+20) 19$ \T1/lmr/m/n/10 (+20) Pub-Chem/RDKit
+ []
+
+
+Underfull \hbox (badness 7064) in paragraph at lines 77--78
+\T1/lmr/m/n/10 (+20) Wilkinson for-mal-ized the con-cept of \T1/lmr/m/it/10 (+20) gas-trobots\T1/lmr/m/n/10 (+20) ---
+ []
+
+
+Underfull \hbox (badness 4266) in paragraph at lines 77--78
+\T1/lmr/m/n/10 (+20) autonomous robots pow-ered en-tirely by mi-cro-bial
+ []
+
+
+Underfull \hbox (badness 1983) in paragraph at lines 77--78
+\T1/lmr/m/n/10 (+20) cell stack-ing, and uri-nary feed-stock har-vest-ing for
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 77--78
+\T1/lmr/m/n/10 (+20) losses, and Monod-type sub-strate sat-u-ra-tion curves
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 79--79
+[]\T1/lmr/bx/n/12 (+20) Robotic Mas-ti-ca-tion, Esophageal
+ []
+
+
+Underfull \hbox (badness 3568) in paragraph at lines 82--82
+[]\T1/lmr/bx/n/12 (+20) Bio-Sensor Sta-bi-liza-tion, Ther-mo-
+ []
+
+
+Underfull \vbox (badness 3547) has occurred while \output is active []
+
+ [2]
+<figures/fig1_architecture.pdf, id=175, 523.23483pt x 381.5856pt>
+File: figures/fig1_architecture.pdf Graphic file (type pdf)
+<use figures/fig1_architecture.pdf>
+Package pdftex.def Info: figures/fig1_architecture.pdf  used on input line 89.
+(pdftex.def)             Requested size: 516.00887pt x 376.34438pt.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 90.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 90.
+
+Underfull \hbox (badness 2173) in paragraph at lines 97--98
+ []\T1/lmr/bx/n/10 (+20) Feedstocks.[] \T1/lmr/m/n/10 (+20) Five bench-mark sub-strates span real
+ []
+
+
+Underfull \hbox (badness 1552) in paragraph at lines 97--98
+\T1/lmr/m/n/10 (+20) solid foods and bio-genic wastes (Ta-ble []1[]): Ap-ple
+ []
+
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 105.
+
+Underfull \hbox (badness 1824) in paragraph at lines 127--128
+\T1/lmr/m/n/10 (+20) bo-lus ar-rival ($\OML/lmm/m/it/10 V[]$\T1/lmr/m/n/10 (+20) ), added vol-ume is capped by
+ []
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 127--128
+\OML/lmm/m/it/10 V[] \OT1/lmr/m/n/10 (+20) = [](40\OML/lmm/m/it/10 ; V[] \OT1/lmr/m/n/10 (+20) + \OML/lmm/m/it/10 V[]\OT1/lmr/m/n/10 (+20) )$ \T1/lmr/m/n/10 (+20) and blend ra-tio $\OML/lmm/m/it/10 ^^L \OT1/lmr/m/n/10 (+20) =
+ []
+
+
+Overfull \hbox (3.13882pt too wide) detected at line 134
+[][][]\OML/lmm/m/it/10 ^^\[]\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 T\OT1/lmr/m/n/10 ) = []
+ []
+
+[3{c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}]
+Underfull \hbox (badness 3492) in paragraph at lines 143--144
+\T1/lmr/m/n/10 (+20) dons re-turn $\OML/lmm/m/it/10 r[] \OT1/lmr/m/n/10 (+20) = 36%$ \T1/lmr/m/n/10 (+20) of me-chan-i-cal work
+ []
+
+[4 <./figures/fig1_architecture.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 155--161
+\T1/lmr/m/n/10 (+20) All ex-per-i-ments ex-e-cuted de-ter-min-is-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--161
+\T1/lmr/m/n/10 (+20) cally against \T1/lmtt/m/n/10 ecobot_sim/physics.py \T1/lmr/m/n/10 (+20) via
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--161
+\T1/lmtt/m/n/10 experiments/run_experiments.py \T1/lmr/m/n/10 (+20) ($\OML/lmm/m/it/10 s[] \OT1/lmr/m/n/10 (+20) = 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 0$\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 5490) in paragraph at lines 155--161
+\T1/lmr/m/n/10 (+20) with $\OT1/lmr/m/n/10 (+20) 85 []C$ \T1/lmr/m/n/10 (+20) ther-mal stim-u-lus over $\OT1/lmr/m/n/10 (+20) 60$\T1/lmr/m/n/10 (+20) --$\OT1/lmr/m/n/10 (+20) 120 s$\T1/lmr/m/n/10 (+20) ) plus
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--161
+\T1/lmr/m/n/10 (+20) the con-tin-u-ous $\OT1/lmr/m/n/10 (+20) 100 s$ \T1/lmtt/m/n/10 stepped_stabilizer \T1/lmr/m/n/10 (+20) sweep
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 155--161
+\T1/lmr/bx/n/10 (+20) Home-osta-sis, $\OT1/lmr/m/n/10 (+20) 18[]000 s$\T1/lmr/bx/n/10 (+20) ): $\OT1/lmr/m/n/10 (+20) 360$ \T1/lmr/m/n/10 (+20) arena for-ag-ing feeds
+ []
+
+
+Underfull \hbox (badness 2103) in paragraph at lines 164--165
+\T1/lmr/m/n/10 (+20) plus a ded-i-cated \T1/lmtt/m/n/10 AxiomCheck \T1/lmr/m/n/10 (+20) har-ness. Com-pil-ing
+ []
+
+
+Underfull \hbox (badness 1028) in paragraph at lines 164--165
+\T1/lmtt/m/n/10 lake env lean BioRobot/AxiomCheck.lean \T1/lmr/m/n/10 (+20) both suc-
+ []
+
+
+Underfull \hbox (badness 1888) in paragraph at lines 164--165
+\T1/lmtt/m/n/10 axioms \T1/lmr/m/n/10 (+20) checks de-pend ex-clu-sively on the stan-dard
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) Using Eqs. []--[], mod-ule \T1/lmtt/m/n/10 Kalman.lean \T1/lmr/m/n/10 (+20) es-
+ []
+
+
+Underfull \hbox (badness 3895) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) tab-lishes strictly bounded gain $\OT1/lmr/m/n/10 (+20) 0 \OML/lmm/m/it/10 < K[] < \OT1/lmr/m/n/10 (+20) 1$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Kalman.kalmanGain_bounds\T1/lmr/m/n/10 (+20) ) and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) bounded pos-te-rior vari-ance $\OT1/lmr/m/n/10 (+20) 0 \OML/lmm/m/it/10 < P[] < R$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Kalman.kalmanPNext_bounds\T1/lmr/m/n/10 (+20) ) from ar-bi-
+ []
+
+
+Underfull \hbox (badness 2409) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) trary pos-i-tive pri-ors, guar-an-tee-ing strictly pos-i-tive
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+\T1/lmtt/m/n/10 BioRobot.Kalman.kalmanXNext_convex_hull \T1/lmr/m/n/10 (+20) proves
+ []
+
+
+Underfull \hbox (badness 1052) in paragraph at lines 167--168
+\T1/lmr/m/n/10 (+20) we for-mal-ize the ex-act al-ge-braic Ric-cati fixed-point
+ []
+
+
+Underfull \hbox (badness 6641) in paragraph at lines 169--170
+[][]\T1/lmr/bx/n/10 (+20) Theorem 1 \T1/lmr/m/n/10 (+20) (Kalman Ric-cati Con-trac-tion)\T1/lmr/bx/n/10 (+20) . []\T1/lmr/m/it/10 (+20) For
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--170
+\T1/lmr/m/it/10 (+20) sat-is-fy-ing $\OT1/lmr/m/n/10 (+20) (\OML/lmm/m/it/10 P[]\OT1/lmr/m/n/10 (+20) )[] + \OML/lmm/m/it/10 QP[] \OT1/lmr/m/n/10 (+20) = \OML/lmm/m/it/10 QR$ \T1/lmr/m/it/10 (+20) (nu-mer-i-cally
+ []
+
+
+Underfull \hbox (badness 2057) in paragraph at lines 169--170
+\OML/lmm/m/it/10 P[] \OMS/lmsy/m/n/10 ^^Y \OT1/lmr/m/n/10 (+20) 0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 02702$ \T1/lmr/m/it/10 (+20) for $\OML/lmm/m/it/10 Q \OT1/lmr/m/n/10 (+20) = 0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 01$\T1/lmr/m/it/10 (+20) , $\OML/lmm/m/it/10 R \OT1/lmr/m/n/10 (+20) = 0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 1$\T1/lmr/m/it/10 (+20) ): (i)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--170
+\T1/lmtt/m/it/10 BioRobot.Kalman.kalman_riccati_fixed_point
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--170
+\T1/lmr/m/it/10 (+20) proves $\OML/lmm/m/it/10 P[]\OT1/lmr/m/n/10 (+20) (\OML/lmm/m/it/10 P[]\OT1/lmr/m/n/10 (+20) ) = \OML/lmm/m/it/10 P[]$\T1/lmr/m/it/10 (+20) ; (ii)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--170
+\T1/lmtt/m/it/10 BioRobot.Kalman.kalman_riccati_contraction
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--170
+\T1/lmtt/m/it/10 BioRobot.Kalman.kalman_riccati_monotone_below
+ []
+
+[5]
+Underfull \hbox (badness 10000) in paragraph at lines 171--172
+\T1/lmr/m/n/10 (+20) Concrete step ver-i-fi-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--172
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Kalman.kalman_concrete_p1 \T1/lmr/m/n/10 (+20) and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) In mod-ule \T1/lmtt/m/n/10 Stomach.lean\T1/lmr/m/n/10 (+20) , reser-voir up-date vol-
+ []
+
+
+Underfull \hbox (badness 4967) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) ume is proved strictly in-vari-ant in-side $\OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 40] []$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Stomach.nextReservoirMl_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) blend weight sat-is-fies $\OML/lmm/m/it/10 ^^L \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1]$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Stomach.blendFactor_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) and particulate-plus-dissolved COD mix-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) obeys an ex-act affine convex-hull iden-tity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Stomach.totalCod_blend_identity \T1/lmr/m/n/10 (+20) and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmtt/m/n/10 BioRobot.Stomach.totalCod_monotone_toward_feed\T1/lmr/m/n/10 (+20) ).
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) In mod-ule \T1/lmtt/m/n/10 Digestion.lean\T1/lmr/m/n/10 (+20) , cir-cu-la-tory
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) pump speed bounds $\OML/lmm/m/it/10 ^^V[] \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 80\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 35]$
+ []
+
+
+Overfull \hbox (8.74135pt too wide) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (-20) hy-drol-y-sis (\T1/lmtt/m/n/10 BioRobot.Digestion.hydrolyzedCod_bounds\T1/lmr/m/n/10 (-20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) and ex-change weight $\OML/lmm/m/it/10 [] \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1]$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--175
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Digestion.exchangeAlpha_bounds \T1/lmr/m/n/10 (+20) for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+[][]\T1/lmr/bx/n/10 (+20) Proposition 1 \T1/lmr/m/n/10 (+20) (Di-ges-tive Mass & Mem-brane
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+\T1/lmr/m/n/10 (+20) Con-ser-va-tion)\T1/lmr/bx/n/10 (+20) . []\T1/lmr/m/it/10 (+20) Un-der valid non-neg-a-tive con-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+\T1/lmr/m/it/10 (+20) cen-tra-tions and ex-change ra-tio $\OML/lmm/m/it/10 [] \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1]$\T1/lmr/m/it/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+\T1/lmtt/m/it/10 BioRobot.Digestion.membrane_conservation
+ []
+
+
+Underfull \hbox (badness 4013) in paragraph at lines 176--177
+\T1/lmr/m/it/10 (+20) proves $\OML/lmm/m/it/10 C[] \OT1/lmr/m/n/10 (+20) + \OML/lmm/m/it/10 C[] \OT1/lmr/m/n/10 (+20) = \OML/lmm/m/it/10 C[] \OT1/lmr/m/n/10 (+20) + \OML/lmm/m/it/10 C[]$\T1/lmr/m/it/10 (+20) , and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+\T1/lmtt/m/it/10 BioRobot.Digestion.total_digestible_cod_balance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--177
+\T1/lmr/m/it/10 (+20) proves that step to-tal di-gestible COD equals
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+[]\T1/lmr/m/n/10 (+20) In mod-ule \T1/lmtt/m/n/10 Electrochem.lean\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmtt/m/n/10 BioRobot.Electrochem.monod_nonneg\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmtt/m/n/10 BioRobot.Electrochem.monod_lt_one\T1/lmr/m/n/10 (+20) , and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmtt/m/n/10 BioRobot.Electrochem.monod_mono \T1/lmr/m/n/10 (+20) es-tab-lish
+ []
+
+
+Underfull \hbox (badness 1270) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) half-saturation con-stants ($\OML/lmm/m/it/10 K[] \OMS/lmsy/m/n/10 2 f\OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 5\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 15\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 8\OMS/lmsy/m/n/10 g []$\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) bound-ing biofilm ac-tiv-ity in $\OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 65\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 35]$
+ []
+
+
+Overfull \hbox (36.87021pt too wide) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (-20) pH in $\OT1/lmr/m/n/10 (-20) [5\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (-20) 6\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (-20) 7\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (-20) 6]$ \T1/lmr/m/n/10 (-20) (\T1/lmtt/m/n/10 BioRobot.Electrochem.nextStomachPh_bounds\T1/lmr/m/n/10 (-20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) ther-mal fac-tor in $\OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 25\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 1\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 028]$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Electrochem.tempActivityFactor_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) stack OCV in $\OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 4\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 78791) V$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Electrochem.stackOcv_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 178--179
+\T1/lmr/m/n/10 (+20) and stack power $\OMS/lmsy/m/n/10 ^^U \OT1/lmr/m/n/10 (+20) 0$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) In mod-ule \T1/lmtt/m/n/10 Energy.lean\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmtt/m/n/10 BioRobot.Energy.drivePower_eq \T1/lmr/m/n/10 (+20) and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmtt/m/n/10 BioRobot.Energy.drivePower_reduction_exact
+ []
+
+
+Underfull \hbox (badness 2142) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) prove $\OML/lmm/m/it/10 P[] \OT1/lmr/m/n/10 (+20) = []\OML/lmm/m/it/10 P[]$ \T1/lmr/m/n/10 (+20) with ex-act elas-tic sav-ings
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) in \T1/lmtt/m/n/10 BioRobot.Energy.drivePower_active_value\T1/lmr/m/n/10 (+20) ).
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) Clamped su-per-ca-pac-i-tor en-ergy
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Energy.nextCapEnergy_bounds $\OMS/lmsy/m/n/10 2
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\OT1/lmr/m/n/10 (+20) [80\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 2720] []$\T1/lmr/m/n/10 (+20) ) im-plies squared-voltage bounds
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) match-ing $\OT1/lmr/m/n/10 (+20) (0\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 56 V)[] \OML/lmm/m/it/10 < V[] < \OT1/lmr/m/n/10 (+20) (3\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 30 V)[]$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Energy.capVoltage_envelope_sq\T1/lmr/m/n/10 (+20) ).
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) Across un-sat-u-rated sur-plus, deficit with
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (+20) Tier 3 as-sist, and deficit with-out as-sist,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 181--182
+\T1/lmtt/m/n/10 BioRobot.Energy.energy_conservation_surplus\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Overfull \hbox (13.77675pt too wide) in paragraph at lines 181--182
+\T1/lmtt/m/n/10 BioRobot.Energy.energy_conservation_deficit_assist\T1/lmr/m/n/10 (-20) ,
+ []
+
+
+Overfull \hbox (29.5267pt too wide) in paragraph at lines 181--182
+\T1/lmtt/m/n/10 BioRobot.Energy.energy_conservation_deficit_no_assist\T1/lmr/m/n/10 (-20) ,
+ []
+
+
+Overfull \hbox (61.61658pt too wide) in paragraph at lines 181--182
+\T1/lmr/m/n/10 (-20) and the uni-fied \T1/lmtt/m/n/10 BioRobot.Energy.energy_conservation_unsaturated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+[]\T1/lmr/m/n/10 (+20) Finally, mod-ule \T1/lmtt/m/n/10 Homeostasis.lean \T1/lmr/m/n/10 (+20) proves
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) sali-vary wa-ter per-sis-tence in-side $\OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 30] []$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Homeostasis.nextColonWaste_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) tem-per-a-ture per-sis-tence $\OMS/lmsy/m/n/10 ^^U \OT1/lmr/m/n/10 (+20) 25 []C$
+ []
+
+
+Overfull \hbox (16.41798pt too wide) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (-20) (\T1/lmtt/m/n/10 BioRobot.Homeostasis.thermalLagUpdate_preserves_ge\T1/lmr/m/n/10 (-20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmtt/m/n/10 BioRobot.Homeostasis.mfctsTempNext_ge_ambient\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Overfull \hbox (1.83803pt too wide) in paragraph at lines 183--184
+\T1/lmtt/m/n/10 BioRobot.Homeostasis.stomachTempNext_ge_ambient\T1/lmr/m/n/10 (-20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) bounded heat rise $\OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 18] []C$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Homeostasis.heatSourceRise_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) closed-loop load safety $\OML/lmm/m/it/10 R[] \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) [300\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 18[]000] 
+$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Homeostasis.nextLoadOhm_bounds\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 1117) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) and bounded volt-age di-vi-sion $[] \OMS/lmsy/m/n/10 2 \OT1/lmr/m/n/10 (+20) (0\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 15\OML/lmm/m/it/10 =\OT1/lmr/m/n/10 (+20) 16]$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Homeostasis.voltageDivider_bounds\T1/lmr/m/n/10 (+20) ,
+ []
+
+
+Underfull \hbox (badness 1596) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) given \T1/lmtt/m/n/10 BioRobot.Homeostasis.rInt_ge_1200\T1/lmr/m/n/10 (+20) ). Mod-
+ []
+
+
+Underfull \hbox (badness 4872) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) ule \T1/lmtt/m/n/10 Arena.lean \T1/lmr/m/n/10 (+20) proves strict in-te-rior con-fine-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 183--184
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 BioRobot.Arena.nextPos_preserves_box \T1/lmr/m/n/10 (+20) and
+ []
+
+[6]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 222.
+
+Underfull \hbox (badness 10000) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) Nineteen bio-chem-i-cal species span-ning an-odic
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) sub-strates/fermentation volatile fatty acids
+ []
+
+
+Underfull \hbox (badness 6792) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 A_Substrate_VFA\T1/lmr/m/n/10 (+20) ), in-tra-cel-lu-lar bioen-er-getic co-fac-
+ []
+
+
+Underfull \hbox (badness 1810) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) lac-tate), ac-cel-er-at-ing elec-tro-mi-gra-tion across an-odic
+ []
+
+
+Underfull \hbox (badness 4647) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) biofilms, whereas phos-pho-ry-lated nu-cleotides ATP
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 250--251
+\T1/lmr/m/n/10 (+20) elec-tron shuttles---riboflavin (CID 493570), FMN
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \hbox (badness 1337) in paragraph at lines 252--253
+[]\T1/lmr/m/n/10 (+20) Cross-referencing ChEMBL (\T1/lmtt/m/n/10 ChEMBL_37\T1/lmr/m/n/10 (+20) ) con-firmed
+ []
+
+
+Underfull \hbox (badness 2393) in paragraph at lines 252--253
+\T1/lmr/m/n/10 (+20) cu-rated molec-u-lar iden-ti-fiers for dextrose/D-glucose
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 252--253
+\T1/lmr/m/n/10 (+20) acid (\T1/lmtt/m/n/10 CHEMBL14021\T1/lmr/m/n/10 (+20) ), bu-tyric acid (\T1/lmtt/m/n/10 CHEMBL14227\T1/lmr/m/n/10 (+20) ),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 252--253
+\T1/lmr/m/n/10 (+20) ri-boflavin (\T1/lmtt/m/n/10 CHEMBL1534\T1/lmr/m/n/10 (+20) ), and methy-lene blue
+ []
+
+
+Underfull \hbox (badness 2762) in paragraph at lines 252--253
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 CHEMBL405110\T1/lmr/m/n/10 (+20) , \T1/lmtt/m/n/10 CHEMBL550495\T1/lmr/m/n/10 (+20) ). Fur-ther-more, the
+ []
+
+
+Underfull \hbox (badness 1910) in paragraph at lines 252--253
+\T1/lmr/m/n/10 (+20) Or-gan 3 pro-te-ol-y-sis), hu-man gas-tric tri-a-cyl-glyc-erol
+ []
+
+[7]
+Underfull \hbox (badness 1577) in paragraph at lines 254--255
+\T1/lmr/m/n/10 (+20) man Pro-tein At-las (\T1/lmtt/m/n/10 HPA\T1/lmr/m/n/10 (+20) ) fur-ther sub-stan-ti-ates this
+ []
+
+
+Underfull \hbox (badness 3701) in paragraph at lines 254--255
+\T1/lmr/m/n/10 (+20) organ-by-organ par-ti-tion-ing across nine bench-mark
+ []
+
+
+Underfull \hbox (badness 1478) in paragraph at lines 254--255
+\T1/lmr/m/n/10 (+20) high se-lec-tively in sali-vary gland (Or-gan 1); \T1/lmtt/m/n/10 PGA3
+ []
+
+<../verification/chemical_structures.png, id=280, 1686.3pt x 1706.375pt>
+File: ../verification/chemical_structures.png Graphic file (type png)
+<use ../verification/chemical_structures.png>
+Package pdftex.def Info: ../verification/chemical_structures.png  used on input line 258.
+(pdftex.def)             Requested size: 250.05469pt x 253.02904pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 298--298
+[]\T1/lmr/bx/n/12 (+20) ClinicalTrials.gov Trans-la-tional
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 299--300
+\T1/lmr/m/n/10 (+20) hu-man biomed-i-cal en-gi-neer-ing par-al-lels across all
+ []
+
+
+Underfull \hbox (badness 1454) in paragraph at lines 299--300
+\T1/lmr/m/n/10 (+20) four phys-i-o-log-i-cal con-trol do-mains of the bio-robot
+ []
+
+[8 <../verification/chemical_structures.png (PNG copy)>]
+Underfull \hbox (badness 1259) in paragraph at lines 303--304
+\OT1/lmr/m/n/10 (+20) 134$\T1/lmr/m/n/10 (+20) , com-pleted), \T1/lmtt/m/n/10 NCT05381116 \T1/lmr/m/n/10 (+20) ($\OML/lmm/m/it/10 n \OT1/lmr/m/n/10 (+20) = 125$\T1/lmr/m/n/10 (+20) , self-
+ []
+
+
+Underfull \hbox (badness 4168) in paragraph at lines 303--304
+\T1/lmr/m/n/10 (+20) ($\OML/lmm/m/it/10 n \OT1/lmr/m/n/10 (+20) = 50$\T1/lmr/m/n/10 (+20) , low-power ex-ter-nal bio-elec-tron-ics),
+ []
+
+<figures/fig2_feedstock_kinetics.pdf, id=285, 514.56241pt x 435.01523pt>
+File: figures/fig2_feedstock_kinetics.pdf Graphic file (type pdf)
+<use figures/fig2_feedstock_kinetics.pdf>
+Package pdftex.def Info: figures/fig2_feedstock_kinetics.pdf  used on input line 313.
+(pdftex.def)             Requested size: 516.00887pt x 436.2886pt.
+<figures/fig3_mfcts_thermotaxis.pdf, id=288, 511.67162pt x 362.07271pt>
+File: figures/fig3_mfcts_thermotaxis.pdf Graphic file (type pdf)
+<use figures/fig3_mfcts_thermotaxis.pdf>
+Package pdftex.def Info: figures/fig3_mfcts_thermotaxis.pdf  used on input line 346.
+(pdftex.def)             Requested size: 516.00887pt x 365.17122pt.
+
+Underfull \hbox (badness 1248) in paragraph at lines 351--352
+\T1/lmr/m/n/10 (+20) ness across both a con-tin-u-ous $\OT1/lmr/m/n/10 (+20) 100 s$ \T1/lmr/m/n/10 (+20) stepped sweep
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 351--352
+\T1/lmr/m/n/10 (+20) (\T1/lmtt/m/n/10 stepped_stabilizer\T1/lmr/m/n/10 (+20) , $\OT1/lmr/m/n/10 (+20) [73\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 120\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 250\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 380\OML/lmm/m/it/10 ; \OT1/lmr/m/n/10 (+20) 500] \OML/lmm/m/it/10 ^^V[]$
+ []
+
+
+Underfull \hbox (badness 1275) in paragraph at lines 351--352
+\T1/lmr/m/n/10 (+20) reg-u-la-tion held am-bi-ent mean at $\OT1/lmr/m/n/10 (+20) 23\OML/lmm/m/it/10 :\OT1/lmr/m/n/10 (+20) 83 []$\T1/lmr/m/n/10 (+20) , peaked
+ []
+
+<figures/fig4_energy_locomotion.pdf, id=293, 517.45322pt x 350.5095pt>
+File: figures/fig4_energy_locomotion.pdf Graphic file (type pdf)
+<use figures/fig4_energy_locomotion.pdf>
+Package pdftex.def Info: figures/fig4_energy_locomotion.pdf  used on input line 380.
+(pdftex.def)             Requested size: 516.00887pt x 349.54059pt.
+[9]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10 <./figures/fig2_feedstock_kinetics.pdf>]
+<figures/fig5_homeostasis.pdf, id=364, 517.45322pt x 357.7365pt>
+File: figures/fig5_homeostasis.pdf Graphic file (type pdf)
+<use figures/fig5_homeostasis.pdf>
+Package pdftex.def Info: figures/fig5_homeostasis.pdf  used on input line 410.
+(pdftex.def)             Requested size: 516.00887pt x 356.74759pt.
+
+Underfull \vbox (badness 7907) has occurred while \output is active []
+
+ [11 <./figures/fig3_mfcts_thermotaxis.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 418--418
+[]\T1/lmr/bx/n/12 (+20) Solving the Bio-Robotic Power-
+ []
+
+[12 <./figures/fig4_energy_locomotion.pdf>]
+Underfull \hbox (badness 1178) in paragraph at lines 424--424
+[]\T1/lmr/bx/n/12 (+20) Digital-Twin Gaps, Lim-i-ta-tions &
+ []
+
+[13 <./figures/fig5_homeostasis.pdf>] (./main.bbl
+Underfull \hbox (badness 7649) in paragraph at lines 28--32
+[]\T1/lmr/m/n/10 (+20) Ioannis An-drea Ieropou-los and Daniela Zer-
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 70--74
+\T1/lmr/m/n/10 (+20) Math-ieu, Anne Saint-Eve, Marie-Agnès Pey-ron,
+ []
+
+
+Underfull \hbox (badness 1953) in paragraph at lines 76--80
+[]\T1/lmr/m/n/10 (+20) Sean Kil-roy, Nee-lesh A. Patankar, Wal-ter W.
+ []
+
+[14]) [15
+
+] (./main.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+ ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 65027AE389DF302CB9DAC2D2031099D1;7143.
+ ) 
+Here is how much of TeX's memory you used:
+ 15216 strings out of 468841
+ 248491 string characters out of 5448274
+ 727708 words of memory out of 5000000
+ 43815 multiletter control sequences out of 15000+600000
+ 721542 words of font info for 275 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 74i,11n,79p,2947b,617s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx8.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx9.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmex10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi12.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi5.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi6.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi7.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi8.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi9.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr5.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr6.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr7.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr8.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr9.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmri10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy5.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy6.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy7.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy8.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy9.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt12.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt8.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt9.pfb><c:/Users/Gathu/AppData/Local/Programs/TinyTeX/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtti10.pfb>
+Output written on main.pdf (15 pages, 1171613 bytes).
+PDF statistics:
+ 634 PDF objects out of 1000 (max. 8388607)
+ 465 compressed objects within 5 object streams
+ 100 named destinations out of 1000 (max. 500000)
+ 47847 words of extra memory for PDF output out of 51595 (max. 10000000)
+

@@ -1,0 +1,499 @@
+{
+  "generated_at_utc": "2026-12-01T19:40:32Z",
+  "tool": "pubchem_api.py",
+  "compounds": {
+    "d_glucose": {
+      "name": "D-Glucose",
+      "query_name": "D-glucose",
+      "group": "A_Substrate_VFA",
+      "cid": 5793,
+      "all_resolved_cids": [
+        5793
+      ],
+      "raw_smiles": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O",
+      "inchikey": "WQZGKKKJIJFFOK-GASJEMHNSA-N",
+      "properties": {
+        "CID": 5793,
+        "MolecularFormula": "C6H12O6",
+        "MolecularWeight": "180.16",
+        "XLogP": -2.6,
+        "ExactMass": "180.06338810",
+        "TPSA": 110,
+        "HBondDonorCount": 5,
+        "HBondAcceptorCount": 6,
+        "RotatableBondCount": 1
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5793",
+      "salt_canonical_smiles": "OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O",
+      "parent_canonical_smiles": "OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O",
+      "desalted": false
+    },
+    "acetic_acid": {
+      "name": "Acetic acid",
+      "query_name": "acetic acid",
+      "group": "A_Substrate_VFA",
+      "cid": 176,
+      "all_resolved_cids": [
+        176
+      ],
+      "raw_smiles": "CC(=O)O",
+      "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 176,
+        "MolecularFormula": "C2H4O2",
+        "MolecularWeight": "60.05",
+        "XLogP": -0.2,
+        "ExactMass": "60.021129366",
+        "TPSA": 37.3,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 2,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
+      "salt_canonical_smiles": "CC(=O)O",
+      "parent_canonical_smiles": "CC(=O)O",
+      "desalted": false
+    },
+    "acetate": {
+      "name": "Acetate",
+      "query_name": "acetate",
+      "group": "A_Substrate_VFA",
+      "cid": 175,
+      "all_resolved_cids": [
+        175
+      ],
+      "raw_smiles": "CC(=O)[O-]",
+      "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-M",
+      "properties": {
+        "CID": 175,
+        "MolecularFormula": "C2H3O2-",
+        "MolecularWeight": "59.04",
+        "XLogP": 0.4,
+        "ExactMass": "59.013304334",
+        "TPSA": 40.1,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 2,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/175",
+      "salt_canonical_smiles": "CC(=O)[O-]",
+      "parent_canonical_smiles": "CC(=O)[O-]",
+      "desalted": false
+    },
+    "propionic_acid": {
+      "name": "Propionic acid",
+      "query_name": "propionic acid",
+      "group": "A_Substrate_VFA",
+      "cid": 1032,
+      "all_resolved_cids": [
+        1032
+      ],
+      "raw_smiles": "CCC(=O)O",
+      "inchikey": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 1032,
+        "MolecularFormula": "C3H6O2",
+        "MolecularWeight": "74.08",
+        "XLogP": 0.3,
+        "ExactMass": "74.036779430",
+        "TPSA": 37.3,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 2,
+        "RotatableBondCount": 1
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1032",
+      "salt_canonical_smiles": "CCC(=O)O",
+      "parent_canonical_smiles": "CCC(=O)O",
+      "desalted": false
+    },
+    "butyric_acid": {
+      "name": "Butyric acid",
+      "query_name": "butyric acid",
+      "group": "A_Substrate_VFA",
+      "cid": 264,
+      "all_resolved_cids": [
+        264
+      ],
+      "raw_smiles": "CCCC(=O)O",
+      "inchikey": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 264,
+        "MolecularFormula": "C4H8O2",
+        "MolecularWeight": "88.11",
+        "XLogP": 0.8,
+        "ExactMass": "88.052429494",
+        "TPSA": 37.3,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 2,
+        "RotatableBondCount": 2
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/264",
+      "salt_canonical_smiles": "CCCC(=O)O",
+      "parent_canonical_smiles": "CCCC(=O)O",
+      "desalted": false
+    },
+    "l_lactic_acid": {
+      "name": "L-Lactic acid",
+      "query_name": "L-lactic acid",
+      "group": "A_Substrate_VFA",
+      "cid": 107689,
+      "all_resolved_cids": [
+        107689
+      ],
+      "raw_smiles": "C[C@@H](C(=O)O)O",
+      "inchikey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+      "properties": {
+        "CID": 107689,
+        "MolecularFormula": "C3H6O3",
+        "MolecularWeight": "90.08",
+        "XLogP": -0.7,
+        "ExactMass": "90.031694049",
+        "TPSA": 57.5,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 1
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/107689",
+      "salt_canonical_smiles": "C[C@H](O)C(=O)O",
+      "parent_canonical_smiles": "C[C@H](O)C(=O)O",
+      "desalted": false
+    },
+    "urea": {
+      "name": "Urea",
+      "query_name": "urea",
+      "group": "A_Substrate_VFA",
+      "cid": 1176,
+      "all_resolved_cids": [
+        1176
+      ],
+      "raw_smiles": "C(=O)(N)N",
+      "inchikey": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 1176,
+        "MolecularFormula": "CH4N2O",
+        "MolecularWeight": "60.056",
+        "XLogP": -1.4,
+        "ExactMass": "60.032362755",
+        "TPSA": 69.1,
+        "HBondDonorCount": 2,
+        "HBondAcceptorCount": 1,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1176",
+      "salt_canonical_smiles": "NC(N)=O",
+      "parent_canonical_smiles": "NC(N)=O",
+      "desalted": false
+    },
+    "ammonia": {
+      "name": "Ammonia",
+      "query_name": "ammonia",
+      "group": "A_Substrate_VFA",
+      "cid": 222,
+      "all_resolved_cids": [
+        222
+      ],
+      "raw_smiles": "N",
+      "inchikey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 222,
+        "MolecularFormula": "H3N",
+        "MolecularWeight": "17.031",
+        "XLogP": -0.7,
+        "ExactMass": "17.026549100",
+        "TPSA": 1,
+        "HBondDonorCount": 1,
+        "HBondAcceptorCount": 1,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/222",
+      "salt_canonical_smiles": "N",
+      "parent_canonical_smiles": "N",
+      "desalted": false
+    },
+    "methane": {
+      "name": "Methane",
+      "query_name": "methane",
+      "group": "A_Substrate_VFA",
+      "cid": 297,
+      "all_resolved_cids": [
+        297
+      ],
+      "raw_smiles": "C",
+      "inchikey": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 297,
+        "MolecularFormula": "CH4",
+        "MolecularWeight": "16.043",
+        "XLogP": 0.6,
+        "ExactMass": "16.0313001276",
+        "TPSA": 0,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 0,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/297",
+      "salt_canonical_smiles": "C",
+      "parent_canonical_smiles": "C",
+      "desalted": false
+    },
+    "nadh": {
+      "name": "NADH",
+      "query_name": "NADH",
+      "group": "B_Cofactor",
+      "cid": 439153,
+      "all_resolved_cids": [
+        439153
+      ],
+      "raw_smiles": "C1C=CN(C=C1C(=O)N)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)OP(=O)(O)OC[C@@H]3[C@H]([C@H]([C@@H](O3)N4C=NC5=C(N=CN=C54)N)O)O)O)O",
+      "inchikey": "BOPGDPNILDQYTO-NNYOXOHSSA-N",
+      "properties": {
+        "CID": 439153,
+        "MolecularFormula": "C21H29N7O14P2",
+        "MolecularWeight": "665.4",
+        "XLogP": -5.7,
+        "ExactMass": "665.12477262",
+        "TPSA": 318,
+        "HBondDonorCount": 8,
+        "HBondAcceptorCount": 19,
+        "RotatableBondCount": 11
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/439153",
+      "salt_canonical_smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+      "parent_canonical_smiles": "NC(=O)C1=CN([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)C=CC1",
+      "desalted": false
+    },
+    "nad_plus": {
+      "name": "NAD+",
+      "query_name": "nicotinamide adenine dinucleotide",
+      "group": "B_Cofactor",
+      "cid": 5892,
+      "all_resolved_cids": [
+        5892
+      ],
+      "raw_smiles": "C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)([O-])OP(=O)(O)OC[C@@H]3[C@H]([C@H]([C@@H](O3)N4C=NC5=C(N=CN=C54)N)O)O)O)O)C(=O)N",
+      "inchikey": "BAWFJGJZGIEFAR-NNYOXOHSSA-N",
+      "properties": {
+        "CID": 5892,
+        "MolecularFormula": "C21H27N7O14P2",
+        "MolecularWeight": "663.4",
+        "XLogP": -6,
+        "ExactMass": "663.10912256",
+        "TPSA": 321,
+        "HBondDonorCount": 7,
+        "HBondAcceptorCount": 18,
+        "RotatableBondCount": 11
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5892",
+      "salt_canonical_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+      "parent_canonical_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c1",
+      "desalted": false
+    },
+    "atp": {
+      "name": "ATP",
+      "query_name": "adenosine triphosphate",
+      "group": "B_Cofactor",
+      "cid": 5957,
+      "all_resolved_cids": [
+        5957
+      ],
+      "raw_smiles": "C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+      "inchikey": "ZKHQWZAMYRWXGA-KQYNXXCUSA-N",
+      "properties": {
+        "CID": 5957,
+        "MolecularFormula": "C10H16N5O13P3",
+        "MolecularWeight": "507.18",
+        "XLogP": -5.7,
+        "ExactMass": "506.99574658",
+        "TPSA": 279,
+        "HBondDonorCount": 7,
+        "HBondAcceptorCount": 17,
+        "RotatableBondCount": 8
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5957",
+      "salt_canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "parent_canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "desalted": false
+    },
+    "adp": {
+      "name": "ADP",
+      "query_name": "adenosine diphosphate",
+      "group": "B_Cofactor",
+      "cid": 6022,
+      "all_resolved_cids": [
+        6022
+      ],
+      "raw_smiles": "C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)O)O)O)N",
+      "inchikey": "XTWYTFMLZFPYCI-KQYNXXCUSA-N",
+      "properties": {
+        "CID": 6022,
+        "MolecularFormula": "C10H15N5O10P2",
+        "MolecularWeight": "427.20",
+        "XLogP": -4.6,
+        "ExactMass": "427.02941569",
+        "TPSA": 233,
+        "HBondDonorCount": 6,
+        "HBondAcceptorCount": 14,
+        "RotatableBondCount": 6
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6022",
+      "salt_canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "parent_canonical_smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "desalted": false
+    },
+    "riboflavin": {
+      "name": "Riboflavin",
+      "query_name": "riboflavin",
+      "group": "C_Mediator",
+      "cid": 493570,
+      "all_resolved_cids": [
+        493570
+      ],
+      "raw_smiles": "CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](CO)O)O)O",
+      "inchikey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+      "properties": {
+        "CID": 493570,
+        "MolecularFormula": "C17H20N4O6",
+        "MolecularWeight": "376.4",
+        "XLogP": -1.5,
+        "ExactMass": "376.13828437",
+        "TPSA": 155,
+        "HBondDonorCount": 5,
+        "HBondAcceptorCount": 7,
+        "RotatableBondCount": 5
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/493570",
+      "salt_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+      "parent_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C",
+      "desalted": false
+    },
+    "fmn": {
+      "name": "FMN",
+      "query_name": "flavin mononucleotide",
+      "group": "C_Mediator",
+      "cid": 643976,
+      "all_resolved_cids": [
+        643976
+      ],
+      "raw_smiles": "CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](COP(=O)(O)O)O)O)O",
+      "inchikey": "FVTCRASFADXXNN-SCRDCRAPSA-N",
+      "properties": {
+        "CID": 643976,
+        "MolecularFormula": "C17H21N4O9P",
+        "MolecularWeight": "456.3",
+        "XLogP": -2.6,
+        "ExactMass": "456.10461526",
+        "TPSA": 202,
+        "HBondDonorCount": 6,
+        "HBondAcceptorCount": 10,
+        "RotatableBondCount": 7
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/643976",
+      "salt_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O)c2cc1C",
+      "parent_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)O)c2cc1C",
+      "desalted": false
+    },
+    "fad": {
+      "name": "FAD",
+      "query_name": "flavin adenine dinucleotide",
+      "group": "C_Mediator",
+      "cid": 643975,
+      "all_resolved_cids": [
+        643975
+      ],
+      "raw_smiles": "CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](COP(=O)(O)OP(=O)(O)OC[C@@H]4[C@H]([C@H]([C@@H](O4)N5C=NC6=C(N=CN=C65)N)O)O)O)O)O",
+      "inchikey": "VWWQXMAJTJZDQX-UYBVJOGSSA-N",
+      "properties": {
+        "CID": 643975,
+        "MolecularFormula": "C27H33N9O15P2",
+        "MolecularWeight": "785.5",
+        "XLogP": -5,
+        "ExactMass": "785.15713538",
+        "TPSA": 356,
+        "HBondDonorCount": 9,
+        "HBondAcceptorCount": 20,
+        "RotatableBondCount": 13
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/643975",
+      "salt_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C",
+      "parent_canonical_smiles": "Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(C[C@H](O)[C@H](O)[C@H](O)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](O)[C@@H]3O)c2cc1C",
+      "desalted": false
+    },
+    "pyocyanin": {
+      "name": "Pyocyanin",
+      "query_name": "pyocyanin",
+      "group": "C_Mediator",
+      "cid": 6817,
+      "all_resolved_cids": [
+        6817
+      ],
+      "raw_smiles": "CN1C2=CC=CC=C2N=C3C1=CC=CC3=O",
+      "inchikey": "YNCMLFHHXWETLD-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 6817,
+        "MolecularFormula": "C13H10N2O",
+        "MolecularWeight": "210.23",
+        "XLogP": 2,
+        "ExactMass": "210.079312947",
+        "TPSA": 32.7,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 3,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6817",
+      "salt_canonical_smiles": "Cn1c2cccc(=O)c-2nc2ccccc21",
+      "parent_canonical_smiles": "Cn1c2cccc(=O)c-2nc2ccccc21",
+      "desalted": false
+    },
+    "menadione": {
+      "name": "Menadione",
+      "query_name": "menadione",
+      "group": "C_Mediator",
+      "cid": 4055,
+      "all_resolved_cids": [
+        4055
+      ],
+      "raw_smiles": "CC1=CC(=O)C2=CC=CC=C2C1=O",
+      "inchikey": "MJVAVZPDRWSRRC-UHFFFAOYSA-N",
+      "properties": {
+        "CID": 4055,
+        "MolecularFormula": "C11H8O2",
+        "MolecularWeight": "172.18",
+        "XLogP": 2.2,
+        "ExactMass": "172.052429494",
+        "TPSA": 34.1,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 2,
+        "RotatableBondCount": 0
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/4055",
+      "salt_canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O",
+      "parent_canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O",
+      "desalted": false
+    },
+    "methylene_blue": {
+      "name": "Methylene blue",
+      "query_name": "methylene blue",
+      "group": "C_Mediator",
+      "cid": 6099,
+      "all_resolved_cids": [
+        6099
+      ],
+      "raw_smiles": "CN(C)C1=CC2=C(C=C1)N=C3C=CC(=[N+](C)C)C=C3S2.[Cl-]",
+      "inchikey": "CXKWCBBOMKCUKX-UHFFFAOYSA-M",
+      "properties": {
+        "CID": 6099,
+        "MolecularFormula": "C16H18ClN3S",
+        "MolecularWeight": "319.9",
+        "ExactMass": "319.0909965",
+        "TPSA": 43.9,
+        "HBondDonorCount": 0,
+        "HBondAcceptorCount": 4,
+        "RotatableBondCount": 1
+      },
+      "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/6099",
+      "salt_canonical_smiles": "CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1.[Cl-]",
+      "parent_canonical_smiles": "CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1",
+      "desalted": true
+    }
+  }
+}

@@ -1,0 +1,433 @@
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.68in,columnsep=0.22in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\usepackage{float}
+\usepackage{stfloats}
+\usepackage{caption}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{2pt}
+\emergencystretch 3em
+\setcounter{topnumber}{4}
+\setcounter{dbltopnumber}{4}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.85}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\definecolor{accentblue}{HTML}{005A9C}
+
+\title{\textbf{A Formally Verified Nine-Organ Human-Inspired Standing Bipedal Bio-Robot: Integrating Oral Mastication, Multi-Tier Energy Buffering, and Closed-Loop Kalman-Filtered Thermotaxis}}
+
+\author{
+\textbf{Bio-Mechatronics \& Formal Verification Research Consortium}\\
+Autonomous Symbiotic Systems Laboratory, EcoBot-9 Bio-Robotic Digital Twin Verification Suite\\
+\texttt{contact@biomimetic-symbiosis.org}
+}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Autonomous bio-inspired robots powered by microbial fuel cells (MFCs) promise genuine energy autonomy via ingestion of organic food and waste streams rather than wall-plug battery recharging. Historically, however, field deployability has been constrained by low volumetric power densities ($1$--$3\,\mathrm{mW}$), absence of upstream mechanical and salivary comminution, susceptibility to starvation brownouts during peak locomotion, and open-loop baseline drift in bio-electrochemical sensors. We present a complete digital-twin architecture, formal mathematical proof suite, chemical/clinical verification framework, and quantitative experimental evaluation of a nine-organ human-inspired standing bipedal bio-robot ($0.62\,\mathrm{m}$ bipedal rig operating in a $1.8\,\mathrm{m}\times 1.2\,\mathrm{m}$ arena). Modeling the physiological pipeline from tactile-salivary oral mastication and esophageal peristalsis through gastric hydrolysis ($40\,\mathrm{mL}$ reservoir), selective intestinal membrane absorption, colon-to-salivary water recycling ($30\,\mathrm{mL}$ tank, $18\,\mathrm{mL}$ colon with $92\%$ auto-purge), and a $48$-cell MFC stack ($14.5\,\mathrm{kJ/g\,COD}$ substrate-to-energy budget) coupled to a four-tier storage hierarchy and $36\%$ elastic tendon recovery, our controller pairs closed-loop external load modulation ($300\,\Omega$ to $18\,\mathrm{k}\Omega$) with a 1D Kalman filter ($Q=0.01$, $R=0.1$, $0.0625\,\mathrm{mV}$ ADC resolution) on bilateral MFC thermosensors (MFCTS). All core dynamical invariants---including Kalman Riccati contraction, gastric and intestinal mass conservation, energy-cascade conservation, colon capacity safety, load bounds, and strict interior arena bounds---are formally proved in Lean~4 (\texttt{v4.33.1}) across 85 theorems with zero \texttt{sorry} axioms. Biochemical stoichiometry across nine redox substrates ($13.188$--$14.949\,\mathrm{kJ\,g^{-1}\,COD}$), $19$ PubChem/RDKit pH~7.4 descriptors, six ChEMBL digestive enzyme targets, $20$ ClinicalTrials.gov translational anchors, and $18$ peer-reviewed references ground the physical model. Across five simulation experiments, solid food feedstocks (bread at $25.0\,\mathrm{g/L}$ COD) yield $+286.87\,\mathrm{mJ}$ marginal electrical energy over control over $1{,}200\,\mathrm{s}$; Kalman denoising reduces MFCTS root-mean-square error by $46.69\%$--$61.57\%$ and provides a $1.4\,\mathrm{s}$ anticipatory thermotaxis lead; $36\%$ elastic tendons reduce active locomotion power from $1.850$ to $1.184\,\mathrm{mW}$, delay first brownout from $538.7$ to $1{,}278.8\,\mathrm{s}$, and increase autonomous distance by $+59.4\%$; and a $5\,\mathrm{h}$ ($18{,}000\,\mathrm{s}$) multi-feed run achieves $100.0\%$ uptime over $1{,}080.39\,\mathrm{m}$ while recycling $229.63\,\mathrm{mL}$ of water.
+\end{abstract}
+
+\section{Introduction}
+Living organisms achieve remarkable energetic autonomy by ingesting complex, unrefined substrates from their environment, mechanically and enzymatically breaking down solid matrices before absorption, converting chemical bond energy through distributed electrochemical gradients, and buffering sporadic demand spikes with hierarchical energy stores and compliant viscoelastic tendons. Replicating this end-to-end autonomy in synthetic robots---sometimes termed \emph{gastrobots} or \emph{autotrophic symbiotic robots}---was pioneered using microbial fuel cells (MFCs) that couple anaerobic microbial catabolism directly to electrical work \cite{Wilkinson2000,Ieropoulos2005,Ieropoulos2010}. Despite over two decades of progress culminating in autonomous foraging, wastewater digestion, and distributed multi-cell stacks \cite{Ieropoulos2012,Ieropoulos2025}, widespread robotic deployment remains limited by four structural bottlenecks.
+
+First, \emph{raw volumetric power density is intrinsically modest}: practical miniaturized MFC stacks generate milliwatt-scale continuous power ($1$--$3\,\mathrm{mW}$), orders of magnitude below instantaneous actuator demand in conventional rigid locomotion. Attempting to drive actuators directly from MFC anodes collapses cell voltage and kills anodic electrogens. Biological muscles solve this via a multi-tier energy cascade---chemical reserve (fat/glycogen), fast cellular buffer (creatine phosphate), and millijoule-scale immediate turnover (ATP hydrolysis)---paired with elastic collagenous tendons that store and return mechanical work during gait \cite{Witte2004}.
+
+Second, \emph{upstream oral and gastric preprocessing is routinely omitted}: MFCs rapidly foul or stall when fed raw heterogeneous solids unless particle sizes are reduced via chewing and hydrated by salivary lubrication prior to enzymatic hydrolysis and size-exclusion sieving.
+
+Third, \emph{closed-loop osmotic and water homeostasis is critical for terrestrial operation}: consuming endogenous water reserves for oral salivation and hydrolysis depletes internal fluid rapidly unless water is reclaimed downstream and indigestible sludge is periodically purged without overflowing bioreactor volume.
+
+Fourth, \emph{bio-electrochemical sensors exhibit severe baseline drift}: when MFC units double as sensory transducers---such as Microbial Fuel Cell Thermosensors (MFCTS) for detecting dangerous thermal gradients \cite{Greenman2021}---flow-rate variations, digestion transients, and slow biofilm adaptation perturb raw voltage alongside true environmental stimuli.
+
+To systematically overcome these four barriers, we developed and formally verified a nine-organ human-inspired standing bipedal bio-robot digital twin anchored in empirical MFC thermosensor and robotics literature \cite{Greenman2021,Ieropoulos2010,Ieropoulos2025}. Rather than treating mastication, gastric digestion, electrochemical harvesting, actuation, and sensory filtering as disconnected subsystems, we couple all nine organs inside a unified discrete-time state-space engine and audit its mathematical guarantees, chemical thermodynamics, clinical translational analogies, and closed-loop long-horizon stability. Specifically, our contributions are:
+\begin{enumerate}
+    \item \textbf{Integrated Nine-Organ Bipedal Architecture:} We unify oral chewing with tactile tongue-triggered salivary spraying, esophageal peristalsis, soft gastric hydrolysis ($40\,\mathrm{mL}$), selective intestinal absorption, circulatory peristaltic pumping, a $48$-cell MFC stack, a four-tier energy hierarchy ($14.5\,\mathrm{kJ/g\,COD}$ substrate store to $0.5\,\mathrm{F}$ supercapacitor) with $36\%$ elastic tendon drive savings, colon water recycling ($30\,\mathrm{mL}$ salivary tank; $18\,\mathrm{mL}$ colon with $92\%$ auto-purge), and bilateral Kalman-filtered MFCTS thermotaxis.
+    \item \textbf{Formal Verification in Lean~4:} We formalize the discrete-time state transitions in exact rational arithmetic across eight Lean~4 modules (\texttt{Common}, \texttt{Kalman}, \texttt{Stomach}, \texttt{Digestion}, \texttt{Electrochem}, \texttt{Energy}, \texttt{Homeostasis}, \texttt{Arena}) totaling $85$ machine-checked theorems with zero \texttt{sorry} placeholders, proving contraction of the 1D Kalman Riccati recursion, mass and energy conservation, bounded supercapacitor and colonic states, and strict arena containment.
+    \item \textbf{Multi-Database Chemical and Clinical Verification:} We reconcile the simulator's $14.5\,\mathrm{kJ/g\,COD}$ conversion against exact redox stoichiometry ($13.188$--$14.949\,\mathrm{kJ\,g^{-1}\,COD}$), curate $19$ PubChem/RDKit pH~7.4 compounds and six ChEMBL digestive enzyme targets, and map the control architecture onto $20$ peer-verified ClinicalTrials.gov closed-loop metabolic, gastric motility, bioelectronic, and exoskeleton trials.
+    \item \textbf{Controlled Quantitative Ablations:} Across five reproducible simulation suites, we quantify feedstock hydrolysis trade-offs, adaptive $R_L\in[300, 18{,}000]\,\Omega$ baseline rejection across $73$--$500\,\mu\mathrm{L/min}$ pumps and $85\,^\circ\mathrm{C}$ thermal shocks, 20-seed Kalman RMSE reduction ($46.69\%$--$61.57\%$), $5\,\mathrm{h}$ continuous multi-feed homeostasis ($100.0\%$ uptime over $1{,}080.39\,\mathrm{m}$), and $36\%$ elastic tendon compliance (cutting active gait draw from $1.850$ to $1.184\,\mathrm{mW}$ for $+59.4\%$ distance).
+\end{enumerate}
+
+\section{Related Work}
+\subsection{Microbial Fuel Cells and Gastrobots}
+Wilkinson formalized the concept of \emph{gastrobots}---autonomous robots powered entirely by microbial oxidation of ingested biomass---identifying the disparity between biomass energy density and microbial conversion kinetics \cite{Wilkinson2000}. Ieropoulos and colleagues translated this vision into working hardware through the EcoBot lineage: EcoBot-II operated autonomously on refined sugar and fly substrates with pulsed capacitor accumulation \cite{Ieropoulos2005}, while EcoBot-III introduced a physical digestive architecture combining anaerobic digester volume, peristaltic recirculation, and a $48$-cell MFC stack to execute phototaxis and waste purging over days of autonomy \cite{Ieropoulos2010}. Subsequent surveys consolidated hardware modularity, miniaturized cell stacking, and urinary feedstock harvesting for robotics \cite{Ieropoulos2012,Ieropoulos2025}. Fundamental electrochemistry texts by Logan et al.\ \cite{Logan2006} and Rabaey and Verstraete \cite{Rabaey2005} established extracellular electron transfer rates, activation/ohmic losses, and Monod-type substrate saturation curves governing anodic biofilms.
+
+\subsection{Robotic Mastication, Esophageal Transport, and Bionic Stomachs}
+Parallel breakthroughs in food science and surgical training produced specialized biomimetic hardware for isolated upper-gastrointestinal organs. Zhou et al.\ developed a six-degree-of-freedom chewing robot capable of reproducing human occlusal force trajectories and bolus rheology \cite{ZhouYu2022}. Akarawita et al.\ contributed \emph{ChewNet}, a multimodal dataset pairing \emph{in vivo} human and \emph{in vitro} robotic boluses across texture and force profiles \cite{Akarawita2025}, while Avila-Sierra et al.\ introduced a hybrid soft/rigid masticator integrating compliant intraoral surfaces for solid oral processing \cite{AvilaSierra2025}. Downstream, Kilroy et al.\ built a soft-robotic esophageal benchtop simulator generating coordinated peristaltic traveling waves \cite{Kilroy2026}. In gastric modeling, Dang et al.\ created \emph{SoGut}, a pneumatically actuated soft gastric simulator driving antral contraction waves \cite{Dang2021}; Xu et al.\ introduced an origami-inspired bionic stomach with self-powered triboelectric tactile sensing \cite{Xu2024}; and Feng et al.\ validated dynamic gastric coagulation and emptying kinetics using the near-real digestive tract (NERDT) platform \cite{Feng2024}. While these machines excel in biomechanical fidelity, none couples oral chewing and esophageal peristalsis downstream to bioelectrochemical energy harvesting or closed-loop locomotion.
+
+\subsection{Bio-Sensor Stabilization, Thermotaxis, and Functional Morphology}
+Critically, Greenman et al.\ \cite{Greenman2021} demonstrated that MFCs can serve simultaneously as metabolic generators and sensory organs: by stabilizing baseline millivolt output with closed-loop adaptive external load modulation alongside recursive 1D Kalman filtering \cite{Kalman1960}, bilateral MFC thermosensors (MFCTS) detected localized thermal hazards and drove reactive robot thermotaxis despite hydrodynamic flow disturbances \cite{Greenman2021}. Meanwhile, foundational studies in functional morphology by Witte et al.\ \cite{Witte2004} and embodied soft robotics by Rossiter et al.\ \cite{Rossiter2021} underscored that elastic musculoskeletal tendons and fluidic soft actuation dramatically reduce metabolic transport costs in bipedal and soft-bodied morphologies. To our knowledge, our system is the first unified digital twin integrating all nine bio-inspired organs alongside formal Lean~4 proofs and multi-database biochemical verification.
+
+\section{System Architecture \& Methodology}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{fig1_architecture.pdf}
+    \caption{\textbf{Nine-organ standing bipedal bio-robot architecture and control topology.} (\textbf{a}) Spatial arrangement of Organs~1--9 within the $0.62\,\mathrm{m}$ bipedal chassis and forward-mounted bilateral MFCTS sensors ($\pm 50^\circ$, $0.06\,\mathrm{m}$ baseline offset). (\textbf{b}) Closed-loop mass balance ($40\,\mathrm{mL}$ gastric chamber, $30\,\mathrm{mL}$ salivary water tank, $18\,\mathrm{mL}$ colon with $92\%$ purge threshold) feeding the four-tier energy cascade ($14.5\,\mathrm{kJ/g\,COD}$ substrate reserve $\to 48$-cell MFC stack $\to 2.5\,\mathrm{J}$ buffer $\to 0.5\,\mathrm{F}$ supercapacitor) and $36\%$ elastic tendon locomotion loop. (\textbf{c}) Organ~9 autonomic Kalman filter ($Q=0.01$, $R=0.1$) and adaptive load controller ($R_L \in [300, 18{,}000]\,\Omega$) driving thermotactic avoidance.}
+    \label{fig1_architecture}
+\end{figure*}
+
+Figure~\ref{fig1_architecture} summarizes the nine-organ architecture implemented in \texttt{ecobot\_sim/physics.py}. The robot represents a $0.62\,\mathrm{m}$ standing bipedal walker maneuvering within a bounded $1.8\,\mathrm{m} \times 1.2\,\mathrm{m}$ horizontal arena with clamped discrete integration step $\Delta t = \mathrm{clamp}(\Delta t_{\mathrm{real}}, 0.01, 0.25)\cdot s_{\mathrm{mult}}$ (here $s_{\mathrm{mult}} = 3.0$ in real-time UI mode, and direct fixed $\Delta t$ steps in deterministic benchmark experiments).
+
+\subsection{Organ Subsystem Modeling (Organs 1--9)}
+\paragraph{Feedstocks.} Five benchmark substrates span real solid foods and biogenic wastes (Table~\ref{tab:feedstocks}): Apple Chunks ($19.0\,\mathrm{g/L}$ COD, solid, $8.5\,\mathrm{mm}$ initial particle), Bread/Starch ($25.0\,\mathrm{g/L}$, solid, $9.5\,\mathrm{mm}$), Food Waste Slurry ($22.0\,\mathrm{g/L}$, solid, $5.0\,\mathrm{mm}$), Anaerobic Sludge ($15.0\,\mathrm{g/L}$, liquid, $1.2\,\mathrm{mm}$), and Neat Urine ($11.5\,\mathrm{g/L}$, liquid, $0.2\,\mathrm{mm}$, high ionic conductivity $14.2\,\mathrm{mS/cm}$).
+
+\begin{table}[t]
+\centering
+\caption{Physical and Biochemical Feedstock Profiles in \texttt{physics.py}}
+\label{tab:feedstocks}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Feedstock} & \textbf{Solid} & $d_0$ & $\mathrm{COD}$ & $k_{\mathrm{hydro}}$ & $f_{\mathrm{ind}}$ & $\sigma$ \\
+& & (mm) & (g/L) & ($\mathrm{s}^{-1}$) & & (mS/cm) \\
+\midrule
+Apple Chunks & Yes & 8.5 & 19.0 & 0.060 & 0.14 & 4.8 \\
+Bread / Starch & Yes & 9.5 & 25.0 & 0.035 & 0.10 & 4.0 \\
+Food Waste & Yes & 5.0 & 22.0 & 0.052 & 0.18 & 7.5 \\
+Anaerobic Sludge & No & 1.2 & 15.0 & 0.038 & 0.22 & 8.8 \\
+Neat Urine & No & 0.2 & 11.5 & 0.095 & 0.03 & 14.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Organ 1: Mouth (Teeth, Soft Tongue, Salivary Glands).} Upon ingestion of a bolus of initial moisture $m_0$ ($0.20$ for solids, $0.90$ for liquids), jaw oscillation ($\theta_{\mathrm{jaw}} = 0.22 + 0.20\sin(5t)$) and out-of-phase soft tongue tactile pressure ($p_{\mathrm{tongue}} = 0.55 + 0.45\sin(5t + 1.2)$) engage at $0.22\,\mathrm{mW}$ draw. Whenever tactile tongue pressure exceeds $0.5$ on an under-hydrated bolus ($m < 0.92$) and salivary reserves permit ($V_{\mathrm{H_2O}} > 0.5\,\mathrm{mL}$ inside the $30\,\mathrm{mL}$ salivary water tank), salivary micro-sprayers inject water at $0.45\,\mathrm{mL/s}$, elevating bolus moisture at $+0.35\,\mathrm{s}^{-1}$:
+\begin{equation}
+\dot{d}_p = -1.45\,(0.4 + 0.8\,m), \qquad d_p \ge 1.0\,\mathrm{mm}.
+\end{equation}
+Comminution continues until $d_p \le 1.25\,\mathrm{mm}$, triggering swallow transfer to Organ~2.
+
+\paragraph{Organ 2: Esophagus (Peristaltic Bolus Transport).} A peristaltic wave advances the bolus coordinate $s \in [0,1]$ at velocity $\dot{s} = 0.42\,\mathrm{s}^{-1}$ ($2.38\,\mathrm{s}$ transit time at $0.06\,\mathrm{mW}$ draw) before depositing into the gastric reservoir.
+
+\paragraph{Organ 3: Soft Stomach ($40\,\mathrm{mL}$ Reservoir) \& Blending.} Gastric capacity is $V_{\max} = 40\,\mathrm{mL}$. Upon bolus arrival ($V_{\mathrm{bolus}}$), added volume is capped by $V_{\mathrm{add}} = \min(V_{\mathrm{bolus}}, \max(2.0, 40 - 0.30 V_{\mathrm{res}}))$, updating $V_{\mathrm{res}}' = \min(40, V_{\mathrm{res}} + V_{\mathrm{add}})$ and blend ratio $\beta = V_{\mathrm{add}}/\max(V_{\mathrm{res}}', 10^{-6})$. Specific solid/dissolved partitioning assigns solid share $\gamma_s = 0.68$ for solids and $0.25$ for liquids, convex-blending particulate COD $C_{\mathrm{part}}$, dissolved COD $C_{\mathrm{diss}}$, hydrolysis rate $k_{\mathrm{hydro}}$, indigestible fraction $f_{\mathrm{ind}}$, and conductivity $\sigma$. Circulating pump rate $u_p \in [73.0, 500.0]\,\mu\mathrm{L/min}$ defines dimensionless mixing $\mu_m = 0.80 + 0.55\min(1, u_p/480)$. Hydrolyzed COD per step is $H = \min(C_{\mathrm{part}}, C_{\mathrm{part}}\,k_{\mathrm{hydro}}\,\mu_m\,\Delta t)$, yielding dissolved COD gain $H(1 - 0.25 f_{\mathrm{ind}})$.
+
+\paragraph{Organ 4: Small Intestine (Selective Membrane Absorption).} Soluble nutrients diffuse across the intestinal membrane into the circulatory fuel pool $C_{\mathrm{blood}}$ via concentration-gradient exchange $\Delta C_{\mathrm{ex}} = (C_{\mathrm{diss}} - C_{\mathrm{blood}})\,\alpha_{\mathrm{ex}}$, where $\alpha_{\mathrm{ex}} = 0.25\,\mu_m\,\Delta t \in [0,1]$, conserving $(C_{\mathrm{diss}}' + C_{\mathrm{blood}}')$ cleanly while rejecting raw solids.
+
+\paragraph{Organ 5: Circulatory Loop \& Thermal Activity.} Peristaltic pump power scales linearly across the operational sweep $P_{\mathrm{circ}} = 0.06 + 0.14\,(u_p - 73)/427\,\mathrm{mW}$ ($73$--$500\,\mu\mathrm{L/min}$). Gastric microbial enzyme kinetics peak near human core temperature ($37\,^\circ\mathrm{C}$):
+\begin{equation}
+\tau_{\mathrm{bio}}(T) = \begin{cases} 0.74 + 0.024(T - 25), & T \le 37\,^\circ\mathrm{C}, \\ \max(0.25,\,1.02 - 0.035(T - 37)), & T > 37\,^\circ\mathrm{C}. \end{cases}
+\end{equation}
+
+\paragraph{Organ 6: Mitochondria ($48$-Cell MFC Stack) \& 4-Tier Energy Cascade.} Total digested substrate energy scales via the volumetric fuel constant $14.5\,\mathrm{kJ/g\,COD}$ ($E_{\mathrm{chem}} = C_{\mathrm{tot}}\,(V_{\mathrm{res}}/1000)\times 14.5\,\mathrm{kJ}$). Anodic oxidation follows Monod kinetics $\eta_M = C_{\mathrm{blood}}/(1.5 + C_{\mathrm{blood}})$, consuming $\Delta C_b = \min(C_{\mathrm{blood}}, 0.035\,\eta_M\,B_{\mathrm{bio}}\,\tau_{\mathrm{bio}}\,\mu_m\,\Delta t)$ where biofilm activity $B_{\mathrm{bio}} \in [0.65, 1.35]$ adapts slowly via $B_{\mathrm{bio}}' = \mathrm{clamp}(B_{\mathrm{bio}} + (0.008\eta_M - 0.0012)\Delta t, 0.65, 1.35)$. Buffered gastric pH satisfies $\mathrm{pH} = \mathrm{clamp}(6.80 - 0.024\,C_{\mathrm{diss}} + 0.01\,\sigma, 5.6, 7.6)$. With effective pool $C_{\mathrm{eff}} = C_{\mathrm{blood}} + 0.35\,C_{\mathrm{diss}}$, the $48$-cell stack produces open-circuit voltage and loaded terminal power:
+\begin{align}
+E_{\mathrm{ocv}} &= 4.05 \left(\frac{C_{\mathrm{eff}}}{1.15 + C_{\mathrm{eff}}}\right)\tau_{\mathrm{bio}}\min(1.15, B_{\mathrm{bio}}), \\
+V_{\mathrm{stack}} &= 0.78\,E_{\mathrm{ocv}}, \quad P_{\mathrm{stack}} = \frac{V_{\mathrm{stack}}^2}{2.4}(0.68 + 0.03\,\sigma).
+\end{align}
+Harvested energy $\Delta E_{\mathrm{in}} = P_{\mathrm{stack}}\Delta t$ feeds a four-tier biological energy retrieval cascade: Tier~1 chemical reserve ($14.5\,\mathrm{kJ/g\,COD}$), Tier~2 $48$-cell MFC transducer, Tier~3 glycogen-analog secondary battery buffer ($2{,}500\,\mathrm{mJ}$ capacity, state-of-charge $\mathrm{SoC}\in[0,100]\%$), and Tier~4 immediate ATP-analog $0.5\,\mathrm{F}$ supercapacitor ($E_{\mathrm{cap}} = \frac{1}{2} C_{\mathrm{cap}} V_{\mathrm{cap}}^2 \times 1000 \in [80, 2720]\,\mathrm{mJ}$). On positive net power ($\Delta E = \Delta E_{\mathrm{in}} - \Delta E_{\mathrm{draw}} \ge 0$), $65\%$ recharges the supercapacitor and $35\%$ charges Tier~3; during load deficits when $E_{\mathrm{cap}} + \Delta E < 650\,\mathrm{mJ}$ and $\mathrm{SoC} > 5\%$, Tier~3 trickle-assists at $\min(1.8\Delta t, 2.0\,\mathrm{SoC})\,\mathrm{mJ}$. Hysteresis disables locomotion below $V_{\mathrm{cap}} < 1.15\,\mathrm{V}$ and restores motion above $1.50\,\mathrm{V}$.
+
+\paragraph{Organ 7: Compliant Elastic Muscles \& Bipedal Drive.} Spring-loaded bipedal Achilles/quadriceps tendons return $r_{\mathrm{tendon}} = 36\%$ of mechanical work (\texttt{tendon\_elastic\_return\_pct = 36.0}), cutting raw active gait draw ($P_{\mathrm{raw}} = 1.85\,\mathrm{mW}$) to $P_{\mathrm{drive}} = P_{\mathrm{raw}}(1 - 0.36) = 1.184\,\mathrm{mW}$. Non-locomotion housekeeping draws remain small: mouth $0.22\,\mathrm{mW}$ (when active), esophagus $0.06\,\mathrm{mW}$ (when swallowing), stomach $0.02$--$0.05\,\mathrm{mW}$, circulatory $0.06$--$0.20\,\mathrm{mW}$, and nervous controller $0.09\,\mathrm{mW}$.
+
+\paragraph{Organ 8: Colon \& Kidneys (Water Recovery \& Purge).} Whenever $V_{\mathrm{res}} > 12.0\,\mathrm{mL}$, colonic membranes reclaim up to $0.08\,\mathrm{mL/s}$ directly back to the $30\,\mathrm{mL}$ salivary tank while indigestible sludge accumulates at $\dot{V}_{\mathrm{colon}} = 0.03\,f_{\mathrm{ind}} H$ toward $V_{\mathrm{colon},\max} = 18\,\mathrm{mL}$. Reaching $92\%$ capacity ($16.56\,\mathrm{mL}$) triggers an autonomous $1.8\,\mathrm{s}$ purge resetting the accumulated waste level to $0.4\,\mathrm{mL}$.
+
+\paragraph{Organ 9: Autonomic Brain, MFCTS Closed-Loop Control \& 1D Kalman Filter.} Left and right MFC thermosensors sit at $\pm 50^\circ$ and $0.06\,\mathrm{m}$ forward offset. Local thermal rise from any active heat source decays inverse-quadratically with directional alignment (capped at $18\,^\circ\mathrm{C}$ above $25\,^\circ\mathrm{C}$ ambient) with asymmetric thermal lag ($\tau = 12\,\mathrm{s}$ heating, $65\,\mathrm{s}$ cooling). Following Greenman et al.\ \cite{Greenman2021}, each MFCTS computes baseline-shifted open-circuit voltage $\mathrm{EMF} = 32\,[C_{\mathrm{blood}}/(1.8+C_{\mathrm{blood}})]B_{\mathrm{bio}}f_{\mathrm{flow}} + 1.65\Delta T$ behind internal resistance $R_{\mathrm{int}} \ge 1{,}200\,\Omega$. When the closed-loop stabilizer is active around setpoint $V_{\mathrm{ref}} = 24.0\,\mathrm{mV}$, proportional regulation adjusts external resistor $R_L \in [300, 18{,}000]\,\Omega$ via $R_L' = \mathrm{clamp}(R_L + 63\,(V_{\mathrm{ref}} - V_{\mathrm{ideal}})\Delta t, 300, 18{,}000)$. Gaussian sensor noise ($\sigma_n = 0.26\,\mathrm{mV}$) and $0.0625\,\mathrm{mV}$ ADC quantization yield raw reading $z_k$, smoothed by a scalar Kalman filter ($Q = 0.01$, $R = 0.1$) \cite{Kalman1960}:
+\begin{align}
+P_{k|k-1} &= P_{k-1} + Q, & K_k &= \frac{P_{k|k-1}}{P_{k|k-1} + R}, \label{eq:kf1}\\
+\hat{x}_k &= \hat{x}_{k-1} + K_k(z_k - \hat{x}_{k-1}), & P_k &= (1 - K_k)P_{k|k-1}. \label{eq:kf2}
+\end{align}
+Over a rolling history buffer of up to $60$ samples (minimum $8$ samples), MFCTS triggers thermotactic avoidance ($2.6\,\mathrm{s}$ turn away from warmer side) whenever derivative slope exceeds $\mathrm{d}\hat{x}/\mathrm{d}t > 0.032\,\mathrm{mV/s}$ or absolute thermal rise $\Delta T > 1.05\,^\circ\mathrm{C}$. Arena coordinates update within strict boundaries $[0.07, 1.73]\times[0.07, 1.13]\,\mathrm{m}$ with predictive wall-margin steering at $0.12\,\mathrm{m}$.
+
+\subsection{Experimental Benchmark Protocols (Exp~1--5)}
+All experiments executed deterministically against \texttt{ecobot\_sim/physics.py} via \texttt{experiments/run\_experiments.py} ($s_{\mathrm{mult}} = 1.0$, $\Delta t = 0.1\,\mathrm{s}$ in Exp~1--4; $\Delta t = 2.5\,\mathrm{s}$ in Exp~5):
+\textbf{Exp~1 (Feedstock Kinetics, $1{,}200\,\mathrm{s}$):} Stationary $10\,\mathrm{mL}$ single-bolus comparisons across all five feedstocks plus a no-feed basal control ($C_{\mathrm{part}}=0.5$, $C_{\mathrm{diss}}=4.5$, $C_{\mathrm{blood}}=6.2\,\mathrm{g/L}$).
+\textbf{Exp~2 (MFCTS Closed-Loop \& Thermotaxis):} (a) $30.0\,\mathrm{s}$ (\texttt{gradual\_approach}, $300$ steps) spatial thermotaxis arena run toward a $74\,^\circ\mathrm{C}$ heat source; (b) \texttt{pump\_sweep} across six independent $120\,\mathrm{s}$ runs ($[73, 120, 200, 300, 400, 500]\,\mu\mathrm{L/min}$ with $85\,^\circ\mathrm{C}$ thermal stimulus over $60$--$120\,\mathrm{s}$) plus the continuous $100\,\mathrm{s}$ \texttt{stepped\_stabilizer} sweep ($73 \to 120 \to 250 \to 380 \to 500\,\mu\mathrm{L/min}$ stepped at $0, 12, 24, 36, 48\,\mathrm{s}$ with $85\,^\circ\mathrm{C}$ thermal shock over $60$--$100\,\mathrm{s}$), comparing closed-loop adaptive $R_L$ against open-loop $R_L = 10\,\mathrm{k}\Omega$.
+\textbf{Exp~3 ($20$-Seed Kalman Benchmark):} $20$ independent RNG seeds across four ground-truth profiles (\texttt{steady\_24mv}, \texttt{ramp\_0p2mvs}, \texttt{thermal\_tau12s}, \texttt{step\_24\_to\_30mv}) under $\sigma_n = 0.26\,\mathrm{mV}$ and $0.0625\,\mathrm{mV}$ quantization, measuring RMSE reduction, false-trigger suppression, and step lag.
+\textbf{Exp~4 (4-Tier Energy \& Elastic Tendon Ablation, $1{,}500\,\mathrm{s}$):} Low-initial-fuel run ($V_{\mathrm{cap}}(0)=1.85\,\mathrm{V}$, $\mathrm{SoC}(0)=25\%$, $C_{\mathrm{part}}=0.0$, $C_{\mathrm{diss}}=0.5$, $C_{\mathrm{blood}}=1.2\,\mathrm{g/L}$) with delayed $15\,\mathrm{mL}$ bread refeed at $t=650\,\mathrm{s}$, contrasting $36\%$ elastic tendon recovery against unassisted rigid actuation.
+\textbf{Exp~5 ($5$-Hour Multi-Feed Homeostasis, $18{,}000\,\mathrm{s}$):} $360$ arena foraging feeds alternating $2.5\,\mathrm{h}$ of food waste, $1.0\,\mathrm{h}$ of fasting, and $1.5\,\mathrm{h}$ of anaerobic sludge ($s_{\mathrm{mult}}=1.0$).
+
+\section{Formal Mathematical Verification}
+
+To guarantee that numerical trajectories never violate physical bounds, divide by zero, leak conserved quantities, or escape the arena over arbitrary finite horizons, we translated the complete core state transitions of \texttt{ecobot\_sim/physics.py} into exact rational arithmetic (\texttt{Rat}) inside Lean~4 (\texttt{leanprover/lean4:v4.33.1}) across eight self-contained modules (\texttt{Common}, \texttt{Kalman}, \texttt{Stomach}, \texttt{Digestion}, \texttt{Electrochem}, \texttt{Energy}, \texttt{Homeostasis}, \texttt{Arena}) plus a dedicated \texttt{AxiomCheck} harness. Compiling the entire workspace via \texttt{lake build} and executing \texttt{lake env lean BioRobot/AxiomCheck.lean} both succeeded with exit code \texttt{0}, confirming $85$ formalized theorems/lemmas, $0$ occurrences of \texttt{sorry}, \texttt{admit}, \texttt{sorryAx}, or custom axioms, and verifying that all $80$ \texttt{\#print axioms} checks depend exclusively on the standard Lean~4 constructive/classical kernel foundation \texttt{[propext, Classical.choice, Quot.sound]}. Table~\ref{tab:lean_registry} lists representative core invariants proved across all seven physical proof domains (\texttt{T1}--\texttt{T7}).
+
+\subsection{T1: 1D Kalman Filter \& Riccati Contraction}
+Using Eqs.~\eqref{eq:kf1}--\eqref{eq:kf2}, module \texttt{Kalman.lean} establishes strictly bounded gain $0 < K_k < 1$ (\texttt{BioRobot.Kalman.kalmanGain\_bounds}) and bounded posterior variance $0 < P_k < R$ (\texttt{BioRobot.Kalman.kalmanPNext\_bounds}) from arbitrary positive priors, guaranteeing strictly positive denominators $P_{k-1}+Q+R > 0$. By writing the state update as a convex combination $\hat{x}_k = (1-K_k)\hat{x}_{k-1} + K_k z_k$, \texttt{BioRobot.Kalman.kalmanXNext\_convex\_hull} proves that the filtered voltage never overshoots the closed interval $[\min(\hat{x}_{k-1},z_k), \max(\hat{x}_{k-1},z_k)]$. Most strongly, we formalize the exact algebraic Riccati fixed-point convergence theorem:
+\begin{theorem}[Kalman Riccati Contraction]
+For $Q>0$, $R>0$, and equilibrium variance $P^*\ge 0$ satisfying $(P^*)^2 + Q P^* = Q R$ (numerically $P^*\approx 0.02702$ for $Q=0.01$, $R=0.1$): (i) \texttt{BioRobot.Kalman.kalman\_riccati\_fixed\_point} proves $P_{\mathrm{next}}(P^*) = P^*$; (ii) \texttt{BioRobot.Kalman.kalman\_riccati\_contraction} proves $P^* < P_{\mathrm{next}}(P) < P$ whenever $P > P^*$; and (iii) \texttt{BioRobot.Kalman.kalman\_riccati\_monotone\_below} proves $P < P_{\mathrm{next}}(P) < P^*$ whenever $0 \le P < P^*$.
+\end{theorem}
+\noindent Concrete step verification (\texttt{BioRobot.Kalman.kalman\_concrete\_p1} and \texttt{BioRobot.Kalman.kalman\_concrete\_p1\_lt\_r}) confirms algebraically that starting at $P_0=1$ (\texttt{physics.py:117}), $P_1 = 101/1110 < 1/10 = R$ in a single cycle.
+
+\subsection{T2--T3: Gastric Reservoir, Membrane Exchange \& Monod}
+In module \texttt{Stomach.lean}, reservoir update volume is proved strictly invariant inside $[0, 40]\,\mathrm{mL}$ (\texttt{BioRobot.Stomach.nextReservoirMl\_bounds}), blend weight satisfies $\beta \in [0,1]$ (\texttt{BioRobot.Stomach.blendFactor\_bounds}), and particulate-plus-dissolved COD mixing obeys an exact affine convex-hull identity (\texttt{BioRobot.Stomach.totalCod\_blend\_identity} and \texttt{BioRobot.Stomach.totalCod\_monotone\_toward\_feed}). In module \texttt{Digestion.lean}, circulatory pump speed bounds $\mu_m \in [0.80, 1.35]$ (\texttt{BioRobot.Digestion.mixingFactor\_bounds}), bounded hydrolysis (\texttt{BioRobot.Digestion.hydrolyzedCod\_bounds}), and exchange weight $\alpha_{\mathrm{ex}} \in [0,1]$ (\texttt{BioRobot.Digestion.exchangeAlpha\_bounds} for $\Delta t \le 2.96\,\mathrm{s}$) yield two conservation laws:
+\begin{proposition}[Digestive Mass \& Membrane Conservation]
+Under valid nonnegative concentrations and exchange ratio $\alpha_{\mathrm{ex}} \in [0,1]$, \texttt{BioRobot.Digestion.membrane\_conservation} proves $C_{\mathrm{diss}}' + C_{\mathrm{blood}}' = C_{\mathrm{diss,mid}} + C_{\mathrm{blood}}$, and \texttt{BioRobot.Digestion.total\_digestible\_cod\_balance} proves that step total digestible COD equals $C_{\mathrm{part}} + C_{\mathrm{diss}} + C_{\mathrm{blood}} - 0.25\,f_{\mathrm{ind}}\,H$, accounting identically for indigestible colon partitioning.
+\end{proposition}
+In module \texttt{Electrochem.lean}, \texttt{BioRobot.Electrochem.monod\_nonneg}, \texttt{BioRobot.Electrochem.monod\_lt\_one}, and \texttt{BioRobot.Electrochem.monod\_mono} establish $0 \le \frac{c}{c+K_s} < 1$ and monotonicity across all three empirical half-saturation constants ($K_s \in \{1.5, 1.15, 1.8\}\,\mathrm{g/L}$), bounding biofilm activity in $[0.65, 1.35]$ (\texttt{BioRobot.Electrochem.nextBiofilm\_bounds}), gastric pH in $[5.6, 7.6]$ (\texttt{BioRobot.Electrochem.nextStomachPh\_bounds}), thermal factor in $[0.25, 1.028]$ (\texttt{BioRobot.Electrochem.tempActivityFactor\_bounds}), stack OCV in $[0, 4.78791)\,\mathrm{V}$ (\texttt{BioRobot.Electrochem.stackOcv\_bounds}), and stack power $\ge 0$ (\texttt{BioRobot.Electrochem.stackPower\_nonneg}).
+
+\subsection{T4--T7: 4-Tier Energy, Colon/Load Safety \& Arena Bounds}
+In module \texttt{Energy.lean}, \texttt{BioRobot.Energy.drivePower\_eq} and \texttt{BioRobot.Energy.drivePower\_reduction\_exact} prove $P_{\mathrm{drive}} = \frac{16}{25} P_{\mathrm{raw}}$ with exact elastic savings $P_{\mathrm{raw}} - P_{\mathrm{drive}} = \frac{36}{100} P_{\mathrm{raw}}$ ($1.184\,\mathrm{mW}$ active draw proved in \texttt{BioRobot.Energy.drivePower\_active\_value}). Clamped supercapacitor energy (\texttt{BioRobot.Energy.nextCapEnergy\_bounds} $\in [80, 2720]\,\mathrm{mJ}$) implies squared-voltage bounds matching $(0.56\,\mathrm{V})^2 < V_{\mathrm{cap}}^2 < (3.30\,\mathrm{V})^2$ (\texttt{BioRobot.Energy.capVoltage\_envelope\_sq}). Across unsaturated surplus, deficit with Tier~3 assist, and deficit without assist, \texttt{BioRobot.Energy.energy\_conservation\_surplus}, \texttt{BioRobot.Energy.energy\_conservation\_deficit\_assist}, \texttt{BioRobot.Energy.energy\_conservation\_deficit\_no\_assist}, and the unified \texttt{BioRobot.Energy.energy\_conservation\_unsaturated} prove exact energy balance $(E_{\mathrm{cap}}' - E_{\mathrm{cap}}) + 25(\mathrm{SoC}' - \mathrm{SoC}) = \Delta E$ (converting the $2{,}500\,\mathrm{mJ}$ buffer scale factor $1\% \equiv 25\,\mathrm{mJ}$).
+
+Finally, module \texttt{Homeostasis.lean} proves salivary water persistence inside $[0,30]\,\mathrm{mL}$ (\texttt{BioRobot.Homeostasis.nextWaterTank\_bounds}), colon waste auto-purge invariant $V_{\mathrm{colon}}' < 16.56\,\mathrm{mL} \le 18\,\mathrm{mL}$ (\texttt{BioRobot.Homeostasis.nextColonWaste\_bounds}), temperature persistence $\ge 25\,^\circ\mathrm{C}$ (\texttt{BioRobot.Homeostasis.thermalLagUpdate\_preserves\_ge}, \texttt{BioRobot.Homeostasis.mfctsTempNext\_ge\_ambient}, \texttt{BioRobot.Homeostasis.stomachTempNext\_ge\_ambient}), bounded heat rise $\in[0,18]\,^\circ\mathrm{C}$ (\texttt{BioRobot.Homeostasis.heatSourceRise\_bounds}), closed-loop load safety $R_L' \in [300, 18{,}000]\,\Omega$ (\texttt{BioRobot.Homeostasis.nextLoadOhm\_bounds}), and bounded voltage division $\frac{R_L}{R_L + R_{\mathrm{int}}} \in (0, 15/16]$ (\texttt{BioRobot.Homeostasis.voltageDivider\_bounds}, given \texttt{BioRobot.Homeostasis.rInt\_ge\_1200}). Module \texttt{Arena.lean} proves strict interior confinement $(x',y') \in [0.07, 1.73]\times[0.07, 1.13] \subset (0, 1.8)\times(0, 1.2)$ (\texttt{BioRobot.Arena.nextPos\_preserves\_box} and \texttt{BioRobot.Arena.nextPos\_strict\_interior}).
+
+\begin{table*}[tp]
+\centering
+\caption{Representative Lean~4 Formal Verification Theorem Registry (\texttt{lean\_proofs/}, 85 Theorems, Zero Incomplete Gaps, Standard Axioms Only)}
+\label{tab:lean_registry}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Domain} & \textbf{Verified Fully Qualified Lean~4 Theorem} & \textbf{Mathematical Property Proved} \\
+\midrule
+T1 (Kalman) & \texttt{BioRobot.Kalman.kalmanGain\_bounds} & $0 < K_k < 1$ and positive filter denominator \\
+T1 (Kalman) & \texttt{BioRobot.Kalman.kalmanXNext\_convex\_hull} & Filtered signal lies inside $[\min(\hat{x}_{k-1},z_k), \max(\hat{x}_{k-1},z_k)]$ \\
+T1 (Kalman) & \texttt{BioRobot.Kalman.kalman\_riccati\_contraction} & Monotone contraction $P^* < P_{\mathrm{next}}(P) < P$ toward $(P^*)^2+QP^*=QR$ \\
+T2 (Stomach) & \texttt{BioRobot.Stomach.nextReservoirMl\_bounds} & Gastric fluid volume invariant inside $[0, 40]\,\mathrm{mL}$ \\
+T2 (Stomach) & \texttt{BioRobot.Stomach.totalCod\_blend\_identity} & Exact convex-blend identity for particulate $+$ dissolved COD \\
+T2 (Intestine) & \texttt{BioRobot.Digestion.membrane\_conservation} & Lossless solute mass exchange $C_{\mathrm{diss}}' + C_{\mathrm{blood}}' = C_{\mathrm{diss,mid}} + C_{\mathrm{blood}}$ \\
+T2 (Digestion) & \texttt{BioRobot.Digestion.total\_digestible\_cod\_balance} & Exact accounting of hydrolyzed COD and $0.25\,f_{\mathrm{ind}}$ waste sink \\
+T3 (MFC) & \texttt{BioRobot.Electrochem.monod\_lt\_one} & Strictly sub-unity Monod saturation $0 \le c/(c+K_s) < 1$ \\
+T3 (MFC) & \texttt{BioRobot.Electrochem.stackOcv\_bounds} & Bounded 48-cell OCV $0 \le E_{\mathrm{ocv}} < 4.78791\,\mathrm{V}$ ($V_{\mathrm{stack}} < 3.735\,\mathrm{V}$) \\
+T4 (Energy) & \texttt{BioRobot.Energy.drivePower\_reduction\_exact} & Exact $36\%$ elastic tendon drive power savings \\
+T4 (Energy) & \texttt{BioRobot.Energy.energy\_conservation\_unsaturated} & $(E_{\mathrm{cap}}' - E_{\mathrm{cap}}) + 25(\mathrm{SoC}' - \mathrm{SoC}) = \Delta E$ across charge/assist regimes \\
+T4 (Energy) & \texttt{BioRobot.Energy.nextCapEnergy\_bounds} & $E_{\mathrm{cap}}' \in [80, 2720]\,\mathrm{mJ}$ ($V_{\mathrm{cap}}' \in (0.56, 3.30)\,\mathrm{V}$) \\
+T5 (Water/Colon) & \texttt{BioRobot.Homeostasis.nextWaterTank\_bounds} & Salivary tank capacity invariant in $[0, 30]\,\mathrm{mL}$ \\
+T5 (Water/Colon) & \texttt{BioRobot.Homeostasis.nextColonWaste\_bounds} & Colon auto-purge enforces $V_{\mathrm{colon}}' < 16.56\,\mathrm{mL} \le 18\,\mathrm{mL}$ \\
+T6 (MFCTS/Load) & \texttt{BioRobot.Homeostasis.nextLoadOhm\_bounds} & Closed-loop resistor $R_L' \in [300, 18{,}000]\,\Omega$ ($V_{\mathrm{div}} \le 15/16$) \\
+T6 (Thermal) & \texttt{BioRobot.Homeostasis.stomachTempNext\_ge\_ambient} & Thermal state persistence $T_{\mathrm{stomach}}' \ge 25\,^\circ\mathrm{C}$ \\
+T7 (Arena) & \texttt{BioRobot.Arena.nextPos\_strict\_interior} & Robot stays strictly inside $(0, 1.8)\times(0, 1.2)\,\mathrm{m}$ arena \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\section{Chemical \& Bioelectrochemical Verification}
+
+To ensure that simulated COD energetics, ionic species, enzymatic pathways, and biological mediators represent physical chemistry rather than arbitrary scaling factors, we executed automated computational checks across redox stoichiometry, PubChem (\texttt{PUG-REST}), RDKit (\texttt{v2025.9.5} pH~7.4 microspecies), ChEMBL (\texttt{ChEMBL\_37}), and ClinicalTrials.gov (\texttt{REST API v2}).
+
+\subsection{Thermodynamic Reconciliation of the \texorpdfstring{$14.5\,\mathrm{kJ/g\,COD}$}{14.5 kJ/g COD} Constant}
+\texttt{ecobot\_sim/physics.py} converts bulk substrate COD to latent chemical energy at $14.5\,\mathrm{kJ/g\,COD}$. Balanced anodic half-reactions against cathodic $\mathrm{O}_2$ reduction ($\mathrm{O}_2 + 4\mathrm{H}^+ + 4e^- \to 2\mathrm{H}_2\mathrm{O}$) verify both exact atom/charge balance (\texttt{PASS} across all nine substrate pathways in Table~\ref{tab:stoich}) and physical free-energy magnitude. Pure carbonaceous substrates yield standard biochemical Gibbs energy density $-\Delta G'^0 / \mathrm{COD}$ spanning $13.188\,\mathrm{kJ\,g^{-1}\,COD}$ for acetic acid/acetate ($8e^-$, $63.996\,\mathrm{g\,O_2/mol}$) and $13.367$--$13.438\,\mathrm{kJ\,g^{-1}\,COD}$ for propionic and butyric short-chain fatty acids ($14e^-, 20e^-$) up to $14.168\,\mathrm{kJ\,g^{-1}\,COD}$ for L-lactic acid ($12e^-$) and $14.949\,\mathrm{kJ\,g^{-1}\,COD}$ for D-glucose ($24e^-$, $-\Delta G'^0 = 2{,}870.0\,\mathrm{kJ/mol}$, $E_{\mathrm{cell}}'^0 = 1.2394\,\mathrm{V}$). Mixed municipal and food wastes empirically cluster around $13.8$--$14.7\,\mathrm{kJ\,g^{-1}\,COD}$, placing the simulator's $14.5\,\mathrm{kJ/g\,COD}$ constant cleanly inside thermodynamic validity. Crucially, urea exhibits a sharp chemical dichotomy: enzymatic urease hydrolysis is non-redox ($0\,e^-$, $\Delta G'^0 = -40.0\,\mathrm{kJ/mol}$), releasing ammonium ions that rapidly boost ionic conductivity ($14.2\,\mathrm{mS/cm}$) and buffer pH rather than transferring electrons directly, whereas complete oxidative conversion requires either direct $6\,e^-$ electro-oxidation to $\mathrm{N}_2$ ($47.997\,\mathrm{g\,O_2/mol}$, $E_{\mathrm{cell}}'^0 = 1.1902\,\mathrm{V}$) or full $16\,e^-$ nitrification ($127.992\,\mathrm{g\,O_2/mol}$ nitrogenous oxygen demand) \cite{Logan2006,Rabaey2005}. Modeling a $48$-cell MFC stack in a practical \texttt{6S8P} ($6$ series $\times$ $8$ parallel) topology constrains nominal stack voltage ($2.65\,\mathrm{V}$) to $0.442\,\mathrm{V/cell}$ beneath the $0.675\,\mathrm{V/cell}$ OCV ceiling ($4.05\,\mathrm{V}$ stack), matching experimental polarization limits while avoiding cell-reversal instability.
+
+\begin{table}[t]
+\centering
+\caption{Verified Redox \& COD Stoichiometry ($\mathrm{kJ/g\,COD}$ Reconciliation)}
+\label{tab:stoich}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{Substrate} & \textbf{Formula} & $n_{e^-}$ & $\mathrm{COD}$ & $\Delta G'^0$ & $E_{\mathrm{cell}}'^0$ & Bal. \\
+& & & (g/mol) & (kJ/mol) & (V) & \\
+\midrule
+D-Glucose & $\mathrm{C_6H_{12}O_6}$ & 24 & 191.988 & $-2870.0$ & 1.2394 & Pass \\
+Acetic acid & $\mathrm{C_2H_4O_2}$ & 8 & 63.996 & $-844.0$ & 1.0934 & Pass \\
+Acetate & $\mathrm{CH_3COO^-}$ & 8 & 63.996 & $-844.0$ & 1.0934 & Pass \\
+Propionic acid & $\mathrm{C_3H_6O_2}$ & 14 & 111.993 & $-1497.0$ & 1.1082 & Pass \\
+Butyric acid & $\mathrm{C_4H_8O_2}$ & 20 & 159.990 & $-2150.0$ & 1.1142 & Pass \\
+L-Lactic acid & $\mathrm{C_3H_6O_3}$ & 12 & 95.994 & $-1360.0$ & 1.1746 & Pass \\
+Urea (urease) & $\mathrm{CH_4N_2O}$ & 0 & 0.000 & $-40.0$ & --- & Pass \\
+Urea ($\to \mathrm{N_2}$) & $\mathrm{CH_4N_2O}$ & 6 & 47.997 & $-689.0$ & 1.1902 & Pass \\
+Urea (nitrif.) & $\mathrm{CH_4N_2O}$ & 16 & 127.992 & --- & --- & Pass \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{PubChem/RDKit Chemical Descriptors \& ChEMBL Enzyme Targets}
+Nineteen biochemical species spanning anodic substrates/fermentation volatile fatty acids (\texttt{A\_Substrate\_VFA}), intracellular bioenergetic cofactors (\texttt{B\_Cofactor}), and extracellular electron-transfer mediators (\texttt{C\_Mediator}) were curated via PubChem and analyzed at physiological luminal $\mathrm{pH}=7.4$ using RDKit (Table~\ref{tab:pubchem} and Fig.~\ref{fig:chem_structs}). At $\mathrm{pH}=7.4$, short-chain organic acids deprotonate into soluble anionic carboxylate bases (net charge $-1$: acetate, propionate, butyrate, lactate), accelerating electromigration across anodic biofilms, whereas phosphorylated nucleotides ATP (CID~5957, $\mathrm{TPSA}=279.1\,\text{\AA}^2$) and ADP (CID~6022, $\mathrm{TPSA}=232.6\,\text{\AA}^2$) carry negative charge while NADH (CID~439153, net charge $+1$) and endogenous/exogenous electron shuttles---riboflavin (CID~493570), FMN (CID~643976), FAD (CID~643975), pyocyanin (CID~6817), menadione (CID~4055), and cationic methylene blue (CID~6099)---span amphiphilic $\mathrm{cLogP}$ from $-2.42$ to $+2.50$.
+
+Cross-referencing ChEMBL (\texttt{ChEMBL\_37}) confirmed curated molecular identifiers for dextrose/D-glucose (\texttt{CHEMBL1222250}, batch record \texttt{CHEMBL448805}), acetic acid/sodium acetate (\texttt{CHEMBL539}, \texttt{CHEMBL1354}), propionic acid (\texttt{CHEMBL14021}), butyric acid (\texttt{CHEMBL14227}), riboflavin (\texttt{CHEMBL1534}), and methylene blue (\texttt{CHEMBL405110}, \texttt{CHEMBL550495}). Furthermore, the digestive hydrolytic cascade maps directly to six curated enzymatic targets in \texttt{ChEMBL\_37}: human salivary $\alpha$-amylase~1A (\texttt{CHEMBL2478}, AMY1A, Organ~1 starch hydrolysis), human gastric pepsin~A (\texttt{CHEMBL3295}, PGA5, Organ~3 proteolysis), human gastric triacylglycerol lipase (\texttt{CHEMBL1796}, LIPF, Organ~3 lipolysis), human pancreatic triacylglycerol lipase (\texttt{CHEMBL1812}, PNLIP, Organ~4 intestinal lipolysis), and urea-hydrolyzing ureases (\texttt{CHEMBL4161} from \textit{Canavalia ensiformis} and \texttt{CHEMBL5325} from \textit{Helicobacter pylori}, governing non-redox ammonium release in Organ~3/Organ~6).
+
+Tissue-resolved immunohistochemistry from the Human Protein Atlas (\texttt{HPA}) further substantiates this organ-by-organ partitioning across nine benchmark genes: \texttt{AMY1A} (\texttt{ENSG00000237763}, UniProt \texttt{P0DUB6}) stains high selectively in salivary gland (Organ~1); \texttt{PGA3} (\texttt{ENSG00000229859}), \texttt{PGA5} (\texttt{ENSG00000256713}), and \texttt{LIPF} (\texttt{ENSG00000182333}) stain high selectively in stomach (Organ~3); \texttt{PNLIP} (\texttt{ENSG00000175535}) localizes to exocrine pancreas while luminal solute transporters \texttt{SLC5A1} (SGLT1 glucose uptake, high in duodenum/small intestine) and \texttt{SLC16A1} (MCT1 volatile fatty acid/lactate transport, high in stomach, duodenum, and colon) support Organ~4 absorption; and aquaporins \texttt{AQP2} (\texttt{ENSG00000167580}, kidney) and \texttt{AQP3} (\texttt{ENSG00000165272}, high in salivary gland, GI tract, and kidney; medium in rectum) ground the Organ~8--to--Organ~1 closed water-recovery circuit. Complementary 3D structural validation against AlphaFold~DB confirms high-confidence catalytic folds for \texttt{P0DUB6} ($\mathrm{pLDDT}=96.69$, mean PAE $3.61\,\text{\AA}$), \texttt{P0DJD9} ($\mathrm{pLDDT}=91.25$), and \texttt{P07098} ($\mathrm{pLDDT}=89.75$), matched with high-resolution RCSB PDB crystal structures \texttt{3DHP} ($1.5\,\text{\AA}$ human salivary $\alpha$-amylase bound to $\alpha$-D-glucose), \texttt{1QRP} ($1.96\,\text{\AA}$ human pepsin~3A), \texttt{1HLG} ($3.0\,\text{\AA}$ human gastric lipase), and \texttt{7O7G} ($1.6\,\text{\AA}$ \textit{Shewanella oneidensis} MR-1 extracellular decaheme cytochrome \texttt{MtrC} coordinating heme~c and acetate ions in Organ~6).
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{../verification/chemical_structures.png}
+    \caption{\textbf{Verified 2D structures of the $19$ bio-robotic substrates, cofactors, and electron-transfer shuttles.} Rendered with RDKit ACS~1996 styling across substrate/VFA metabolites, intracellular NADH/ATP cofactors, and flavin/phenazine/quinone/thiazine redox mediators curated via PubChem.}
+    \label{fig:chem_structs}
+\end{figure}
+
+\begin{table*}[tp]
+\centering
+\caption{Curated PubChem Compound Registry and RDKit $\mathrm{pH}\,7.4$ Physicochemical Descriptors ($n=19$)}
+\label{tab:pubchem}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllrrrrrc@{}}
+\toprule
+\textbf{Compound} & \textbf{Biochemical Role} & \textbf{PubChem CID} & \textbf{Formula} & \textbf{MW (g/mol)} & \textbf{cLogP} & \textbf{TPSA (\AA$^2$)} & \textbf{pH 7.4 Form} & \textbf{Charge} \\
+\midrule
+D-Glucose & Glycolytic substrate & 5793 & $\mathrm{C_6H_{12}O_6}$ & 180.156 & $-3.22$ & 110.4 & Neutral & $0$ \\
+Acetic acid & Acetate donor & 176 & $\mathrm{C_2H_4O_2}$ & 60.052 & $0.09$ & 37.3 & Anion & $-1$ \\
+Acetate & Primary VFA fuel & 175 & $\mathrm{C_2H_3O_2^-}$ & 59.044 & $-1.24$ & 40.1 & Anion & $-1$ \\
+Propionic acid & VFA fermentation product & 1032 & $\mathrm{C_3H_6O_2}$ & 74.079 & $0.48$ & 37.3 & Anion & $-1$ \\
+Butyric acid & VFA fermentation product & 264 & $\mathrm{C_4H_8O_2}$ & 88.106 & $0.87$ & 37.3 & Anion & $-1$ \\
+L-Lactic acid & Fermentative intermediate & 107689 & $\mathrm{C_3H_6O_3}$ & 90.078 & $-0.55$ & 57.5 & Anion & $-1$ \\
+Urea & Nitrogenous solute & 1176 & $\mathrm{CH_4N_2O}$ & 60.056 & $-0.98$ & 69.1 & Neutral & $0$ \\
+Ammonia & Ureolysis product / buffer & 222 & $\mathrm{H_3N}$ & 17.031 & $0.16$ & 35.0 & Neutral & $0$ \\
+Methane & Methanogenic parasitic sink & 297 & $\mathrm{CH_4}$ & 16.043 & $0.64$ & 0.0 & Neutral & $0$ \\
+NADH & Reducing equivalent & 439153 & $\mathrm{C_{21}H_{29}N_7O_{14}P_2}$ & 665.446 & $-2.69$ & 317.6 & Cation & $+1$ \\
+$\mathrm{NAD}^+$ & Oxidized electron acceptor & 5892 & $\mathrm{C_{21}H_{27}N_7O_{14}P_2}$ & 663.430 & $-3.65$ & 321.1 & Zwitterion & $0$ \\
+ATP & Tier~4 energy analog & 5957 & $\mathrm{C_{10}H_{16}N_5O_{13}P_3}$ & 507.182 & $-1.63$ & 279.1 & Anion & $-1$ \\
+ADP & Discharged phosphate state & 6022 & $\mathrm{C_{10}H_{15}N_5O_{10}P_2}$ & 427.203 & $-1.75$ & 232.6 & Anion & $-1$ \\
+Riboflavin & Endogenous flavin shuttle & 493570 & $\mathrm{C_{17}H_{20}N_4O_6}$ & 376.369 & $-1.72$ & 161.6 & Neutral & $0$ \\
+FMN & Phosphorylated flavin mediator & 643976 & $\mathrm{C_{17}H_{21}N_4O_9P}$ & 456.348 & $-1.61$ & 208.1 & Anion & $-1$ \\
+FAD & Flavin cofactor & 643975 & $\mathrm{C_{27}H_{33}N_9O_{15}P_2}$ & 785.557 & $-2.42$ & 362.9 & Neutral & $0$ \\
+Pyocyanin & Pseudomonad phenazine shuttle & 6817 & $\mathrm{C_{13}H_{10}N_2O}$ & 210.236 & $2.04$ & 34.9 & Neutral & $0$ \\
+Menadione & Lipophilic quinone mediator & 4055 & $\mathrm{C_{11}H_8O_2}$ & 172.183 & $2.01$ & 34.1 & Neutral & $0$ \\
+Methylene blue & Exogenous thiazine mediator & 6099 & $\mathrm{C_{16}H_{18}N_3S^+}$ & 284.408 & $2.50$ & 19.1 & Cation & $+1$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{ClinicalTrials.gov Translational Grounding}
+Querying ClinicalTrials.gov (\texttt{REST API v2}) established human biomedical engineering parallels across all four physiological control domains of the bio-robot (\texttt{clinical\_trials\_results.json}):
+\begin{enumerate}
+    \item \emph{Closed-Loop Metabolic Sensing (Organs 6 \& 9; $215$ active/historical APS studies):} Analogous to our closed-loop $R_L$ load/fuel homeostasis around $V_{\mathrm{ref}}$, large-scale automated insulin delivery trials demonstrate closed-loop metabolite stabilization in humans, including \texttt{NCT06081231} ($n=500$), \texttt{NCT04200313} ($n=440$, completed pivotal bionic pancreas trial), \texttt{NCT05669547} ($n=243$, completed dual-hormone closed loop), \texttt{NCT07011147} ($n=240$), and \texttt{NCT07835685} ($n=220$).
+    \item \emph{Upper-GI Motility \& Gastric Electrical Stimulation (Organs 2--4):} Peristaltic wave synchronization and gastric emptying dysfunction are characterized in \texttt{NCT03876288} ($n=3{,}000$, gastroparesis longitudinal cohort), \texttt{NCT05047289} ($n=1{,}000$, gastric electrical stimulation registry), \texttt{NCT00903799} ($n=220$, ENTERRA therapy evaluation), \texttt{NCT02159586} ($n=158$, vagal gastric stimulation), and \texttt{NCT07556237} ($n=150$).
+    \item \emph{Bioelectronic Closed-Loop Interfaces (Organ 9):} Self-adjusting low-power bioelectronic sensing and autonomic neuromodulation mirror \texttt{NCT05250830} ($n=134$, completed), \texttt{NCT05381116} ($n=125$, self-adjusting bladder neuromodulation), \texttt{NCT06836375} ($n=50$, low-power external bioelectronics), \texttt{NCT04100486} ($n=48$), and \texttt{NCT05397951} ($n=22$).
+    \item \emph{Powered Bipedal Locomotion (Organ 7):} Bipedal kinematic stability and metabolic cost of transport connect directly to clinical powered-exoskeleton gait trials including \texttt{NCT02658656} ($n=424$, completed), \texttt{NCT03395717} ($n=162$, completed stroke rehabilitation), \texttt{NCT07884591} ($n=74$, completed SCI walking), \texttt{NCT06107010} ($n=66$, Atalante bipedal exoskeleton), and \texttt{NCT03184259} ($n=64$).
+\end{enumerate}
+
+\section{Results \& Evaluation}
+
+\subsection{Experiment 1: Oral-to-MFC Feedstock Kinetics (\texorpdfstring{$1{,}200\,\mathrm{s}$}{1,200 s})}
+
+\begin{figure*}[tp]
+    \centering
+    \includegraphics[width=\textwidth]{fig2_feedstock_kinetics.pdf}
+    \caption{\textbf{Comparative $1{,}200\,\mathrm{s}$ digestion and power harvesting across six $10\,\mathrm{mL}$ bolus regimes (Exp~1).} (\textbf{a}) Oral particle size comminution and saliva-assisted swallow cutoffs ($0.1\,\mathrm{s}$ liquid vs $5.9\,\mathrm{s}$ bread). (\textbf{b}) Gastric particulate COD depletion governed by $k_{\mathrm{hydro}}$. (\textbf{c}) Delayed intestinal absorption peak into the blood fuel pool. (\textbf{d}) $48$-cell MFC stack output voltage/power curves. (\textbf{e}) Marginal digested COD mass and harvested energy above un-fed basal control. (\textbf{f}) Buffered gastric $\mathrm{pH}$ trajectories within $[6.64, 6.91]$.}
+    \label{fig2_feedstock_kinetics}
+\end{figure*}
+
+Figure~\ref{fig2_feedstock_kinetics} and Table~\ref{tab:exp1} reveal a pronounced kinetic divergence between solid whole foods and pre-solubilized liquid wastes during a $1{,}200\,\mathrm{s}$ batch cycle:
+Liquid Neat Urine (\texttt{waste\_urine}) and Anaerobic Sludge (\texttt{waste\_sludge}) bypass extended mastication ($t_{\mathrm{swallow}} = 0.1\,\mathrm{s}$, gastric deposition at $2.4\,\mathrm{s}$) and exploit high ionic conductivity ($14.2\,\mathrm{mS/cm}$) plus biofilm boosting to achieve the highest transient peak power ($2.650$ and $2.678\,\mathrm{mW}$, respectively). Conversely, high-COD solid Bread/Starch (\texttt{food\_bread}, $25.0\,\mathrm{g/L}$) requires $5.9\,\mathrm{s}$ of jaw chewing and salivary micro-spraying ($8.2\,\mathrm{s}$ gastric entry), releasing its dissolved COD progressively via gastric hydrolysis ($k_{\mathrm{hydro}} = 0.035\,\mathrm{s}^{-1}$) to produce the largest total COD digested ($698.17\,\mathrm{mg}$, $+311.99\,\mathrm{mg}$ over basal control) and highest sustained mean power ($1.381\,\mathrm{mW}$, delivering $1{,}657.79\,\mathrm{mJ}$ total / $+286.87\,\mathrm{mJ}$ marginal yield). Food Waste Slurry (\texttt{waste\_food}, $22.0\,\mathrm{g/L}$, $7.5\,\mathrm{mS/cm}$) strikes an optimal middle ground ($t_{\mathrm{swallow}} = 3.2\,\mathrm{s}$, $+257.79\,\mathrm{mJ}$, $1.357\,\mathrm{mW}$ mean). Colon water recycling recovered $8.00\,\mathrm{mL}$ (control), $8.045\,\mathrm{mL}$ (urine/sludge), and $8.810$--$8.945\,\mathrm{mL}$ (solid feedstocks), while buffered gastric $\mathrm{pH}$ remained strictly bounded between $6.64$ and $6.91$ ($6.638$ to $6.907$).
+
+\begin{table*}[t]
+\centering
+\caption{Experiment~1 Summary: $10\,\mathrm{mL}$ Feedstock Bolus Performance Over $1{,}200\,\mathrm{s}$}
+\label{tab:exp1}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+\textbf{Regime} & $t_{\mathrm{swallow}}$ & $t_{\mathrm{stomach}}$ & \textbf{Digested} & \textbf{Marginal} & \textbf{Energy} & \textbf{Marg. E} & $P_{\mathrm{mean}}$ / $P_{\mathrm{max}}$ & $\mathrm{H_2O}$ Rec. \\
+& (s) & (s) & (mg) & (mg) & (mJ) & (mJ) & (mW) & (mL) \\
+\midrule
+Control (No Feed) & --- & --- & 386.18 & 0.00 & 1370.91 & 0.00 & 1.142 / 2.468 & 8.000 \\
+Apple Chunks (\texttt{food\_apple}) & 5.3 & 7.6 & 639.31 & $+253.12$ & 1517.06 & $+146.15$ & 1.264 / 2.442 & 8.945 \\
+Bread / Starch (\texttt{food\_bread}) & 5.9 & 8.2 & 698.17 & $+311.99$ & 1657.79 & $+286.87$ & 1.381 / 2.454 & 8.945 \\
+Food Waste (\texttt{waste\_food}) & 3.2 & 5.5 & 665.88 & $+279.69$ & 1628.70 & $+257.79$ & 1.357 / 2.559 & 8.810 \\
+Anaerobic Sludge (\texttt{waste\_sludge}) & 0.1 & 2.4 & 597.20 & $+211.02$ & 1461.47 & $+90.56$ & 1.218 / 2.678 & 8.045 \\
+Neat Urine (\texttt{waste\_urine}) & 0.1 & 2.4 & 564.61 & $+178.43$ & 1448.43 & $+77.52$ & 1.207 / 2.650 & 8.045 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Experiments 2 \& 3: Closed-Loop MFCTS, Thermal Rejection \& 20-Seed Kalman Benchmark}
+
+\begin{figure*}[tp]
+    \centering
+    \includegraphics[width=\textwidth]{fig3_mfcts_thermotaxis.pdf}
+    \caption{\textbf{Closed-loop MFCTS thermotaxis, disturbance rejection, and 20-seed Kalman benchmark (Exp~2 \& Exp~3).} (\textbf{a}) Spatial avoidance trajectory ($30.0\,\mathrm{s}$ \texttt{gradual\_approach}) around a $74\,^\circ\mathrm{C}$ source, triggered by voltage derivative $\mathrm{d}\hat{x}/\mathrm{d}t > 0.032\,\mathrm{mV/s}$ $1.4\,\mathrm{s}$ earlier than the fixed $\Delta T > 1.05\,^\circ\mathrm{C}$ threshold. (\textbf{b}) Filtered MFCTS voltage across the $100\,\mathrm{s}$ \texttt{stepped\_stabilizer} protocol ($73 \to 120 \to 250 \to 380 \to 500\,\mu\mathrm{L/min}$ flow steps at $0, 12, 24, 36, 48\,\mathrm{s}$ and $85\,^\circ\mathrm{C}$ thermal shock during $60$--$100\,\mathrm{s}$): closed-loop stabilizer peaks at $31.95\,\mathrm{mV}$ and settles back to $24.05\,\mathrm{mV}$ while open-loop surges to $44.56\,\mathrm{mV}$ ($44.40\,\mathrm{mV}$ end). (\textbf{c}) Dynamic external load regulation ($R_L$ tracks step disturbances down to $2.71\,\mathrm{k}\Omega$ at $t=100\,\mathrm{s}$ vs fixed $10\,\mathrm{k}\Omega$ open-loop). (\textbf{d}) 20-seed Kalman filter denoising across steady, ramp, thermal, and step excitations.}
+    \label{fig3_mfcts_thermotaxis}
+\end{figure*}
+
+In Exp~2b (Fig.~\ref{fig3_mfcts_thermotaxis}b--c), we evaluated sensor robustness across both a continuous $100\,\mathrm{s}$ stepped sweep (\texttt{stepped\_stabilizer}, $[73, 120, 250, 380, 500]\,\mu\mathrm{L/min}$ stepped every $12\,\mathrm{s}$ with $85\,^\circ\mathrm{C}$ thermal stimulus over $60$--$100\,\mathrm{s}$) and six independent $120\,\mathrm{s}$ steady-rate runs (\texttt{pump\_sweep}, $0$--$60\,\mathrm{s}$ ambient followed by $60$--$120\,\mathrm{s}$ $85\,^\circ\mathrm{C}$ heat). In the continuous \texttt{stepped\_stabilizer} trace plotted in Fig.~\ref{fig3_mfcts_thermotaxis}b--c, open-loop sensing ($R_L = 10\,\mathrm{k}\Omega$) rose across flow steps and surged under $85\,^\circ\mathrm{C}$ heating to a $44.56\,\mathrm{mV}$ peak ($44.40\,\mathrm{mV}$ end), whereas closed-loop regulation held ambient mean at $23.83\,\mathrm{mV}$, peaked at $31.95\,\mathrm{mV}$ on thermal onset, and settled tightly to $24.05\,\mathrm{mV}$ as $R_L$ adapted down to $2.71\,\mathrm{k}\Omega$. Across the six independent $120\,\mathrm{s}$ \texttt{pump\_sweep} runs, open-loop baseline drifted from $19.48$ to $24.84\,\mathrm{mV}$ and settled at $39.65$--$45.01\,\mathrm{mV}$ under heating, whereas closed-loop $R_L$ shifted from $17.97$ to $9.04\,\mathrm{k}\Omega$ across ambient flow rates ($22.63 \to 24.05\,\mathrm{mV}$) and dropped to $2.64$--$3.25\,\mathrm{k}\Omega$ under heat (peaking at $30.54$--$35.19\,\mathrm{mV}$ before returning to $23.95$--$23.96\,\mathrm{mV}$). During spatial approach in the $1.8\times 1.2\,\mathrm{m}$ arena (Exp~2a, $30.0\,\mathrm{s}$ \texttt{gradual\_approach}, Fig.~\ref{fig3_mfcts_thermotaxis}a), derivative slope triggering ($\mathrm{d}\hat{x}/\mathrm{d}t > 0.032\,\mathrm{mV/s}$) initiated avoidance at $t = 2.0\,\mathrm{s}$ when temperature rise was only $\Delta T = 0.465\,^\circ\mathrm{C}$---providing a $1.4\,\mathrm{s}$ proactive warning ahead of the absolute $\Delta T > 1.05\,^\circ\mathrm{C}$ crossing ($t = 3.4\,\mathrm{s}$).
+
+\begin{table}[t]
+\centering
+\caption{Exp~3: 20-Seed 1D Kalman Filter Benchmark ($Q=0.01$, $R=0.1$)}
+\label{tab:exp3}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Signal Regime} & \textbf{Raw} & \textbf{Filt.} & \textbf{RMSE} & \textbf{Metric / Note} \\
+& \textbf{RMSE} & \textbf{RMSE} & \textbf{Red. (\%)} & \\
+\midrule
+Steady $24\,\mathrm{mV}$ & 0.2607 & 0.1002 & 61.57 & False trig.: $28.76\% \to 12.96\%$ \\
+Ramp $+0.2\,\mathrm{mV/s}$ & 0.2608 & 0.1086 & 58.38 & Preserves slope tracking \\
+Thermal ($\tau = 12\,\mathrm{s}$) & 0.2605 & 0.1389 & 46.69 & Tracks exponential rise \\
+Step $24 \to 30\,\mathrm{mV}$ & --- & --- & 61.48 & Post-trans.; 50\% lag $0.19\,\mathrm{s}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:exp3} summarizes Exp~3 across $20$ independent random seeds ($\sigma_n = 0.26\,\mathrm{mV}$, $0.0625\,\mathrm{mV}$ quantization). Under stationary baseline, Kalman filtering cuts voltage RMSE from $0.2607$ to $0.1002\,\mathrm{mV}$ ($61.57\%$ reduction) and reduces spurious slope-trigger rates by more than half from $28.76\%$ to $12.96\%$. Across dynamic ramps (\texttt{ramp\_0p2mvs}), $\tau = 12\,\mathrm{s}$ thermal approaches (\texttt{thermal\_tau12s}), and $24 \to 30\,\mathrm{mV}$ steps (\texttt{step\_24\_to\_30mv}), RMSE drops by $58.38\%$, $46.69\%$, and $61.48\%$ post-transient with only $0.19\,\mathrm{s}$ ($1.9$ samples) $50\%$ step rise latency.
+
+\subsection{Experiments 4 \& 5: Four-Tier Energy Savings \& 5-Hour Multi-Feed Homeostasis}
+
+\begin{figure*}[tp]
+    \centering
+    \includegraphics[width=\textwidth]{fig4_energy_locomotion.pdf}
+    \caption{\textbf{Four-tier energy retrieval and $36\%$ elastic tendon locomotion endurance ablation (Exp~4, $1{,}500\,\mathrm{s}$).} (\textbf{a}) Supercapacitor $V_{\mathrm{cap}}$ trajectories with brownout hysteresis ($1.15\,\mathrm{V}$ cutoff, $1.50\,\mathrm{V}$ resume) under $15\,\mathrm{mL}$ bread refeed at $t = 650\,\mathrm{s}$: rigid locomotion brownouts occur more than twice earlier ($538.7\,\mathrm{s}$ vs $1{,}278.8\,\mathrm{s}$). (\textbf{b}) Tier~3 buffer battery state-of-charge onset delayed from $140.8\,\mathrm{s}$ to $725.8\,\mathrm{s}$. (\textbf{c}) Organ power budget breakdown ($1.184\,\mathrm{mW}$ vs $1.850\,\mathrm{mW}$ active gait draw). (\textbf{d}) Cumulative distance ($92.50\,\mathrm{m}$ vs $58.04\,\mathrm{m}$) and active uptime ($85.25\%$ vs $54.62\%$).}
+    \label{fig4_energy_locomotion}
+\end{figure*}
+
+Experiment~4 isolates the system-level necessity of mechanical elastic compliance (Organ~7) coupled to hierarchical electrochemical buffering (Organ~6) during low-fuel locomotion followed by a delayed $15\,\mathrm{mL}$ bread refeed at $t = 650\,\mathrm{s}$ (Fig.~\ref{fig4_energy_locomotion}, Table~\ref{tab:exp4}). With rigid actuation (no elastic tendon return), active walking draws $1.850\,\mathrm{mW}$ alongside baseline organ housekeeping ($0.09\,\mathrm{mW}$ brain, $0.075\,\mathrm{mW}$ circulatory, $0.05\,\mathrm{mW}$ stomach), exhausting Tier~3 trickle-assist starting at $140.8\,\mathrm{s}$, stalling the robot in brownout at $538.7\,\mathrm{s}$, and restricting operational uptime to $54.62\%$ ($58.04\,\mathrm{m}$ traveled). Enabling $36\%$ elastic tendon return reduces active drive demand by exactly $36.0\%$ to $1.184\,\mathrm{mW}$---shifting total gait draw from exceeding average MFC power to remaining well balanced beneath peak output---delaying Tier~3 buffer depletion onset over $5\times$ to $725.8\,\mathrm{s}$, deferring the initial brownout to $1{,}278.8\,\mathrm{s}$, raising uptime to $85.25\%$, and expanding autonomous range by $+59.4\%$ to $92.50\,\mathrm{m}$.
+
+\begin{table}[t]
+\centering
+\caption{Exp~4: Compliant Elastic Tendon Ablation ($1{,}500\,\mathrm{s}$, Delayed Refeed)}
+\label{tab:exp4}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Performance Metric} & \textbf{Rigid} ($0\%$) & \textbf{Elastic} ($36\%$) & \textbf{Gain / Delta} \\
+\midrule
+Active Drive Draw (mW) & 1.850 & 1.184 & $-36.0\%$ \\
+Tier~3 Buffer Onset (s) & 140.8 & 725.8 & $+585.0\,\mathrm{s}$ \\
+First Brownout Time (s) & 538.7 & 1278.8 & $+740.1\,\mathrm{s}$ \\
+Autonomous Uptime (\%) & 54.62 & 85.25 & $+30.63\,\mathrm{pp}$ \\
+Cumulative Distance (m) & 58.04 & 92.50 & $+59.4\%$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure*}[tp]
+    \centering
+    \includegraphics[width=\textwidth]{fig5_homeostasis.pdf}
+    \caption{\textbf{Five-hour ($18{,}000\,\mathrm{s}$) multi-feed autonomous homeostasis under feeding, fasting, and sludge transitions (Exp~5).} (\textbf{a}) Gastric reservoir volume ($\mathrm{mL}$, $40\,\mathrm{mL}$ capacity) and total COD concentration ($\mathrm{g/L}$) across $2.5\,\mathrm{h}$ food-waste foraging, $1.0\,\mathrm{h}$ fasting ($9{,}000$--$12{,}600\,\mathrm{s}$), and $1.5\,\mathrm{h}$ anaerobic-sludge feeding. (\textbf{b}) Colon sludge volume ($\mathrm{mL}$) and autonomous purge ($16.56 \to 0.40\,\mathrm{mL}$ at $t = 2.19\,\mathrm{h}$ / $7{,}890\,\mathrm{s}$). (\textbf{c}) Salivary water tank ($\mathrm{mL}$, $30\,\mathrm{mL}$ capacity) and cumulative recycled $\mathrm{H_2O}$ ($229.63\,\mathrm{mL}$ total). (\textbf{d}) Anodic biofilm activity $A_{\mathrm{bio}} \in [0.65, 1.35]$ ($B_{\mathrm{bio}}$ in Section~3) and supercapacitor voltage $V_{\mathrm{cap}} \in [1.61, 3.30]\,\mathrm{V}$ maintaining $100.0\%$ continuous locomotion ($1{,}080.39\,\mathrm{m}$ traveled).}
+    \label{fig5_homeostasis}
+\end{figure*}
+
+Finally, Experiment~5 validates closed-loop physiological homeostasis over a continuous $5\,\mathrm{h}$ ($18{,}000\,\mathrm{s}$) mission encompassing $360$ feeding events across food waste ($0$--$2.5\,\mathrm{h}$), an un-fed fasting stress interval ($2.5$--$3.5\,\mathrm{h}$), and liquid anaerobic sludge ($3.5$--$5\,\mathrm{h}$) (Fig.~\ref{fig5_homeostasis}). During the run, the robot digested $18.44\,\mathrm{g}$ of COD, harvested $38.09\,\mathrm{J}$ of cumulative bioelectrical energy, and traversed $1{,}080.39\,\mathrm{m}$ at $100.0\%$ bipedal uptime: supercapacitor voltage never dropped below $1.61\,\mathrm{V}$ ($V_{\mathrm{cap}} \in [1.61, 3.30]\,\mathrm{V}$, well clear of the $1.15\,\mathrm{V}$ brownout cutoff) even during the $1\,\mathrm{h}$ complete fasting window. Colon waste accumulated stably from dietary fiber and autonomously triggered one clean purge event at $t = 7{,}890\,\mathrm{s}$ ($16.56 \to 0.40\,\mathrm{mL}$), while Organ~8 reclaimed $229.63\,\mathrm{mL}$ of water---over $7.6\times$ the $30\,\mathrm{mL}$ onboard salivary tank volume---preventing salivary desiccation across $360$ swallowing cycles.
+
+\section{Discussion}
+\subsection{Solving the Bio-Robotic Power-Density Bottleneck}
+Our quantitative findings clarify why past single-stage MFC robots appeared severely power-limited when compared with battery-powered actuators. Although $48$ stacked MFC chambers yield only $2$--$3\,\mathrm{mW}$ continuously ($1.207$--$2.678\,\mathrm{mW}$ across Exp~1 regimes), pairing human-inspired biomechanics ($36\%$ elastic tendons) with hierarchical Tier~1--4 energy buffering eliminates the mismatch between basal metabolism and intermittent peak gait loads. Specifically, cutting active drive power from $1.850$ to $1.184\,\mathrm{mW}$ reduces steady bipedal consumption into the MFC harvesting envelope, shifting a system that suffered brownouts every few hundred seconds ($54.62\%$ uptime in rigid mode) into sustained continuous locomotion ($85.25\%$ under severe delayed refeed, and $100.0\%$ over $5\,\mathrm{h}$). Thus, soft viscoelastic energy return is not an optional efficiency add-on for gastrobots---it is an enabling co-design condition for standing bipedal mobility.
+
+\subsection{Feedstock Chemistry, Urea Dichotomy \& Closed-Loop Sensing}
+Feedstock ablations and redox stoichiometry confirm that substrate selection dictates both temporal power shape and waste management load. High-conductivity nitrogenous liquids (\texttt{waste\_urine}, $14.2\,\mathrm{mS/cm}$) deliver fast peak currents aided by urease-catalyzed ionic buildup (\texttt{CHEMBL4161}, \texttt{CHEMBL5325}), whereas polymeric carbohydrate boluses (\texttt{food\_bread}, \texttt{food\_apple}) rely critically on salivary wetting (\texttt{CHEMBL2478} $\alpha$-amylase context) and gastric hydrolysis (\texttt{CHEMBL3295}, \texttt{CHEMBL1796}) to liberate slow-release energy ($+286.87\,\mathrm{mJ}$ over $1{,}200\,\mathrm{s}$). Equally, Exp~2--3 confirm that MFC stacks cannot safely act as dual sensors without dynamic load compensation: unstabilized baseline drifted above $44\,\mathrm{mV}$ across realistic pump sweeps and thermal shocks, whereas closed-loop load clamping ($300$--$18{,}000\,\Omega$) paired with scalar Kalman denoising suppressed noise RMSE by up to $61.57\%$ and preserved predictive slope alerts $1.4\,\mathrm{s}$ before dangerous thermal crossings \cite{Greenman2021}.
+
+\subsection{Digital-Twin Gaps, Limitations \& Translational Path}
+Three structural gaps define our roadmap toward physical hardware fabrication. First, our Lean~4 proofs establish exact invariants over rational arithmetic (\texttt{Rat}) in discrete state transitions ($\Delta t \le 2.96\,\mathrm{s}$ in digestion balance), whereas runtime execution in Python uses IEEE-754 floating-point arithmetic; bounded rounding discrepancy between \texttt{Rat} and \texttt{float64} over long horizons remains well below physical stochastic variance ($\sigma_n = 0.26\,\mathrm{mV}$), though hardware deployment on embedded microcontrollers will benefit from fixed-point integer implementation matching the proved bounds. Second, while individual hardware organs already exist---hybrid robotic masticators \cite{AvilaSierra2025,ZhouYu2022}, soft esophagi \cite{Kilroy2026}, bionic gastric bioreactors \cite{Dang2021,Xu2024}, and EcoBot-III-class MFC stacks \cite{Ieropoulos2010}---physically miniaturizing all nine interconnected compartments onto a $0.62\,\mathrm{m}$ dynamically balancing biped requires lightweight pneumatic/cable-driven actuation and leak-proof \texttt{6S8P} fluidic manifolds to prevent shunting currents and cell voltage reversal. Third, clinical closed-loop metabolic controllers (\texttt{NCT04200313}, \texttt{NCT05669547}) and exoskeleton gait platforms (\texttt{NCT02658656}, \texttt{NCT06107010}) suggest mature regulatory and safety patterns (dual-threshold hysteresis, redundant sensing, hardware watchdog cutoffs) directly transferable to autonomous bio-robots operating around human food wastes.
+
+\section{Conclusion}
+We presented the complete architecture, Lean~4 formal mathematical verification, multi-database biochemical/clinical grounding, and five-experiment quantitative evaluation of a nine-organ human-inspired standing bipedal bio-robot. Coupling salivary-oral mastication, gastric sieving, intestinal solute exchange, colon water recovery, a $48$-cell MFC stack ($14.5\,\mathrm{kJ/g\,COD}$), four-tier hierarchical energy storage, $36\%$ elastic tendon locomotion, and Kalman-filtered closed-loop MFCTS thermotaxis bridges the gap between milliwatt microbial electrochemistry and continuous embodied autonomy. Every core bound---Kalman Riccati contraction, mass and energy conservation, supercapacitor and colon volume safety, adaptive load regulation, and strict arena confinement---is machine-checked across $85$ Lean~4 theorems with zero \texttt{sorry} gaps, while stoichiometry, $19$ PubChem/RDKit species, six ChEMBL digestive targets, and $20$ ClinicalTrials.gov parallels establish biophysical validity. Future work will couple physical hybrid masticator and soft gastric chambers with a benchtop \texttt{6S8P} MFC array on a tendon-elastic bipedal testbed to validate hardware-in-the-loop homeostasis under unrefined organic diets.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

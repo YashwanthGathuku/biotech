@@ -1,0 +1,504 @@
+{
+  "timestamp_utc": "2026-12-03T15:04:58Z",
+  "python_version": "3.13.5",
+  "pypdf_available": true,
+  "root": "C:\\Users\\Gathu\\Projects\\BIOTECH",
+  "tier_requested": "all",
+  "tiers_executed": [
+    1,
+    2,
+    3
+  ],
+  "passed": true,
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "T1.1_physics_tests",
+      "tier": 1,
+      "name": "ecobot_sim/test_physics.py baseline",
+      "status": "PASS",
+      "duration_sec": 0.2846,
+      "details": {
+        "cmd": [
+          "C:\\Users\\Gathu\\AppData\\Local\\uv\\cache\\builds-v0\\.tmp7eszpW\\Scripts\\python.exe",
+          "C:\\Users\\Gathu\\Projects\\BIOTECH\\ecobot_sim\\test_physics.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_tail": "test_asymmetric_heat_triggers_thermotaxis_away_from_source (__main__.TestEcoBot9OrganSimulation.test_asymmetric_heat_triggers_thermotaxis_away_from_source) ... ok\ntest_kalman_filter_smooths_step_noise (__main__.TestEcoBot9OrganSimulation.test_kalman_filter_smooths_step_noise) ... ok\ntest_solid_food_triggers_tongue_saliva_chew_esophagus_and_stomach (__main__.TestEcoBot9OrganSimulation.test_solid_food_triggers_tongue_saliva_chew_esophagus_and_stomach) ... ok\ntest_waste_purge_and_stabilizer_bounds (__main__.TestEcoBot9OrganSimulation.test_waste_purge_and_stabilizer_bounds) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.011s\n\nOK"
+      },
+      "errors": []
+    },
+    {
+      "id": "T1.2_lean_toolchain",
+      "tier": 1,
+      "name": "Lean 4.33.1 toolchain & Lake manifest",
+      "status": "PASS",
+      "duration_sec": 0.0006,
+      "details": {
+        "lean_toolchain": "leanprover/lean4:v4.33.1",
+        "has_lakefile_lean": true,
+        "has_lakefile_toml": false
+      },
+      "errors": []
+    },
+    {
+      "id": "T1.3_lean_lake_build",
+      "tier": 1,
+      "name": "Lean 4.33.1 lake build",
+      "status": "PASS",
+      "duration_sec": 3.4158,
+      "details": {
+        "lake_exe": "C:\\Users\\Gathu\\.elan\\bin\\lake.EXE",
+        "cmd": [
+          "C:\\Users\\Gathu\\.elan\\bin\\lake.EXE",
+          "build"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_tail": "bot/AxiomCheck.lean:97:0: 'BioRobot.Homeostasis.nextColonWaste_lt_purgeThresh' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:98:0: 'BioRobot.Homeostasis.nextColonWaste_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:99:0: 'BioRobot.Homeostasis.thermalLagUpdate_preserves_ge' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:100:0: 'BioRobot.Homeostasis.heatSourceRise_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:101:0: 'BioRobot.Homeostasis.mfctsTempNext_ge_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:102:0: 'BioRobot.Homeostasis.stomachTempNext_ge_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:103:0: 'BioRobot.Homeostasis.rInt_ge_1200' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:104:0: 'BioRobot.Homeostasis.nextLoadOhm_closed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:105:0: 'BioRobot.Homeostasis.nextLoadOhm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:106:0: 'BioRobot.Homeostasis.voltageDivider_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:109:0: 'BioRobot.Arena.initPos_in_box' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:110:0: 'BioRobot.Arena.nextPos_active_in_box' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:111:0: 'BioRobot.Arena.nextPos_preserves_box' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BioRobot/AxiomCheck.lean:112:0: 'BioRobot.Arena.nextPos_strict_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (12 jobs)."
+      },
+      "errors": []
+    },
+    {
+      "id": "T1.4_paper_sections",
+      "tier": 1,
+      "name": "10 required manuscript sections",
+      "status": "PASS",
+      "duration_sec": 0.0118,
+      "details": {
+        "found_sections": [
+          "Abstract",
+          "Introduction",
+          "Related Work",
+          "System Architecture & Methodology",
+          "Formal Mathematical Verification",
+          "Chemical & Bioelectrochemical Verification",
+          "Results & Evaluation",
+          "Discussion",
+          "Conclusion",
+          "References"
+        ],
+        "missing_sections": []
+      },
+      "errors": []
+    },
+    {
+      "id": "T1.5_paper_pdf_presence",
+      "tier": 1,
+      "name": "paper/main.pdf presence",
+      "status": "PASS",
+      "duration_sec": 0.0002,
+      "details": {
+        "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\main.pdf",
+        "size_bytes": 1171613
+      },
+      "errors": []
+    },
+    {
+      "id": "T1.6_verification_and_bib_presence",
+      "tier": 1,
+      "name": "Bibliography, verification outputs & .licenses presence",
+      "status": "PASS",
+      "duration_sec": 0.0108,
+      "details": {
+        "bib_entry_count": 18,
+        "verification_json_count": 13,
+        "licenses_dir_exists": true
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.1_paper_nonempty_sections",
+      "tier": 2,
+      "name": "Non-empty manuscript section bodies",
+      "status": "PASS",
+      "duration_sec": 0.0207,
+      "details": {
+        "section_word_counts": {
+          "Abstract": {
+            "words": 342,
+            "chars": 2551
+          },
+          "Introduction": {
+            "words": 628,
+            "chars": 4886
+          },
+          "Related Work": {
+            "words": 403,
+            "chars": 3110
+          },
+          "System Architecture & Methodology": {
+            "words": 1153,
+            "chars": 9154
+          },
+          "Formal Mathematical Verification": {
+            "words": 945,
+            "chars": 8001
+          },
+          "Chemical & Bioelectrochemical Verification": {
+            "words": 1277,
+            "chars": 9859
+          },
+          "Results & Evaluation": {
+            "words": 1325,
+            "chars": 9487
+          },
+          "Discussion": {
+            "words": 425,
+            "chars": 3269
+          },
+          "Conclusion": {
+            "words": 158,
+            "chars": 1204
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.2_paper_no_placeholders",
+      "tier": 2,
+      "name": "Zero placeholder tokens in main.tex",
+      "status": "PASS",
+      "duration_sec": 0.0099,
+      "details": {
+        "matches": []
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.3_lean_cleanliness",
+      "tier": 2,
+      "name": "Lean zero sorry/admit/custom-axiom scan",
+      "status": "PASS",
+      "duration_sec": 0.0546,
+      "details": {
+        "lean_files_checked": 11,
+        "summary_checked": true
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.4_paper_figures",
+      "tier": 2,
+      "name": "\\includegraphics figure existence & size",
+      "status": "PASS",
+      "duration_sec": 0.0072,
+      "details": {
+        "graphics_refs": [
+          "fig1_architecture.pdf",
+          "../verification/chemical_structures.png",
+          "fig2_feedstock_kinetics.pdf",
+          "fig3_mfcts_thermotaxis.pdf",
+          "fig4_energy_locomotion.pdf",
+          "fig5_homeostasis.pdf"
+        ],
+        "resolved": [
+          {
+            "ref": "fig1_architecture.pdf",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\figures\\fig1_architecture.pdf",
+            "size_bytes": 52229
+          },
+          {
+            "ref": "../verification/chemical_structures.png",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\..\\verification\\chemical_structures.png",
+            "size_bytes": 205773
+          },
+          {
+            "ref": "fig2_feedstock_kinetics.pdf",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\figures\\fig2_feedstock_kinetics.pdf",
+            "size_bytes": 62652
+          },
+          {
+            "ref": "fig3_mfcts_thermotaxis.pdf",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\figures\\fig3_mfcts_thermotaxis.pdf",
+            "size_bytes": 85965
+          },
+          {
+            "ref": "fig4_energy_locomotion.pdf",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\figures\\fig4_energy_locomotion.pdf",
+            "size_bytes": 52818
+          },
+          {
+            "ref": "fig5_homeostasis.pdf",
+            "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\figures\\fig5_homeostasis.pdf",
+            "size_bytes": 59197
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.5_tex_log_cleanliness",
+      "tier": 2,
+      "name": "TeX build log cleanliness",
+      "status": "PASS",
+      "duration_sec": 0.0036,
+      "details": {
+        "log_path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\main.log",
+        "issues": []
+      },
+      "errors": []
+    },
+    {
+      "id": "T2.6_pdf_validity",
+      "tier": 2,
+      "name": "Compiled PDF structural validity",
+      "status": "PASS",
+      "duration_sec": 2.1123,
+      "details": {
+        "path": "C:\\Users\\Gathu\\Projects\\BIOTECH\\paper\\main.pdf",
+        "method": "pypdf",
+        "page_count": 15,
+        "size_bytes": 1171613,
+        "extracted_text_chars": 61233
+      },
+      "errors": []
+    },
+    {
+      "id": "T3.1_bibliography_and_citations",
+      "tier": 3,
+      "name": "15 mandatory works & BibTeX citation resolution",
+      "status": "PASS",
+      "duration_sec": 0.0198,
+      "details": {
+        "bib_entries_total": 18,
+        "cited_keys_total": 18,
+        "unresolved_cites": [],
+        "matched_mandatory_works": {
+          "Greenman et al. (2021)": [
+            "Greenman2021"
+          ],
+          "Ieropoulos et al. (2005)": [
+            "Ieropoulos2005"
+          ],
+          "Ieropoulos et al. (2010)": [
+            "Ieropoulos2010"
+          ],
+          "Ieropoulos et al. (2012)": [
+            "Ieropoulos2012"
+          ],
+          "Ieropoulos et al. (2025)": [
+            "Ieropoulos2025"
+          ],
+          "Wilkinson (2000)": [
+            "Wilkinson2000"
+          ],
+          "Alejandro / Avila-Sierra et al. (2025)": [
+            "AvilaSierra2025"
+          ],
+          "Akarawita et al. (2025)": [
+            "Akarawita2025"
+          ],
+          "Zhou & Yu (2022)": [
+            "ZhouYu2022"
+          ],
+          "Kilroy et al. (2026)": [
+            "Kilroy2026"
+          ],
+          "Dang et al. (2021)": [
+            "Dang2021"
+          ],
+          "Xu et al. (2024)": [
+            "Xu2024"
+          ],
+          "Feng et al. (2024)": [
+            "Feng2024"
+          ],
+          "Witte et al. (2004)": [
+            "Witte2004"
+          ],
+          "Rossiter (2021)": [
+            "Rossiter2021"
+          ]
+        },
+        "missing_from_bib": [],
+        "uncited_required": []
+      },
+      "errors": []
+    },
+    {
+      "id": "T3.2_lean_theorem_grounding",
+      "tier": 3,
+      "name": "Lean theorem cross-reference grounding",
+      "status": "PASS",
+      "duration_sec": 0.0973,
+      "details": {
+        "extracted_lean_theorem_count": 174,
+        "referenced_theorems": [
+          "BioRobot.Arena.nextPos_preserves_box",
+          "BioRobot.Arena.nextPos_strict_interior",
+          "BioRobot.Digestion.exchangeAlpha_bounds",
+          "BioRobot.Digestion.hydrolyzedCod_bounds",
+          "BioRobot.Digestion.membrane_conservation",
+          "BioRobot.Digestion.mixingFactor_bounds",
+          "BioRobot.Digestion.total_digestible_cod_balance",
+          "BioRobot.Electrochem.monod_lt_one",
+          "BioRobot.Electrochem.monod_mono",
+          "BioRobot.Electrochem.monod_nonneg",
+          "BioRobot.Electrochem.nextBiofilm_bounds",
+          "BioRobot.Electrochem.nextStomachPh_bounds",
+          "BioRobot.Electrochem.stackOcv_bounds",
+          "BioRobot.Electrochem.stackPower_nonneg",
+          "BioRobot.Electrochem.tempActivityFactor_bounds",
+          "BioRobot.Energy.capVoltage_envelope_sq",
+          "BioRobot.Energy.drivePower_active_value",
+          "BioRobot.Energy.drivePower_eq",
+          "BioRobot.Energy.drivePower_reduction_exact",
+          "BioRobot.Energy.energy_conservation_deficit_assist",
+          "BioRobot.Energy.energy_conservation_deficit_no_assist",
+          "BioRobot.Energy.energy_conservation_surplus",
+          "BioRobot.Energy.energy_conservation_unsaturated",
+          "BioRobot.Energy.nextCapEnergy_bounds",
+          "BioRobot.Homeostasis.heatSourceRise_bounds",
+          "BioRobot.Homeostasis.mfctsTempNext_ge_ambient",
+          "BioRobot.Homeostasis.nextColonWaste_bounds",
+          "BioRobot.Homeostasis.nextLoadOhm_bounds",
+          "BioRobot.Homeostasis.nextWaterTank_bounds",
+          "BioRobot.Homeostasis.rInt_ge_1200",
+          "BioRobot.Homeostasis.stomachTempNext_ge_ambient",
+          "BioRobot.Homeostasis.thermalLagUpdate_preserves_ge",
+          "BioRobot.Homeostasis.voltageDivider_bounds",
+          "BioRobot.Kalman.kalmanGain_bounds",
+          "BioRobot.Kalman.kalmanPNext_bounds",
+          "BioRobot.Kalman.kalmanXNext_convex_hull",
+          "BioRobot.Kalman.kalman_concrete_p1",
+          "BioRobot.Kalman.kalman_concrete_p1_lt_r",
+          "BioRobot.Kalman.kalman_riccati_contraction",
+          "BioRobot.Kalman.kalman_riccati_fixed_point",
+          "BioRobot.Kalman.kalman_riccati_monotone_below",
+          "BioRobot.Stomach.blendFactor_bounds",
+          "BioRobot.Stomach.nextReservoirMl_bounds",
+          "BioRobot.Stomach.totalCod_blend_identity",
+          "BioRobot.Stomach.totalCod_monotone_toward_feed"
+        ],
+        "missing_in_lean": [],
+        "missing_in_summary": []
+      },
+      "errors": []
+    },
+    {
+      "id": "T3.3_chem_clinical_id_grounding",
+      "tier": 3,
+      "name": "ChEMBL, PubChem CID & ClinicalTrials NCT ID grounding",
+      "status": "PASS",
+      "duration_sec": 0.3347,
+      "details": {
+        "paper_chembl": [
+          "CHEMBL1222250",
+          "CHEMBL1354",
+          "CHEMBL14021",
+          "CHEMBL14227",
+          "CHEMBL1534",
+          "CHEMBL1796",
+          "CHEMBL1812",
+          "CHEMBL2478",
+          "CHEMBL3295",
+          "CHEMBL405110",
+          "CHEMBL4161",
+          "CHEMBL448805",
+          "CHEMBL5325",
+          "CHEMBL539",
+          "CHEMBL550495"
+        ],
+        "paper_cid": [
+          "1032",
+          "107689",
+          "1176",
+          "175",
+          "176",
+          "222",
+          "264",
+          "297",
+          "4055",
+          "439153",
+          "493570",
+          "5793",
+          "5892",
+          "5957",
+          "6022",
+          "6099",
+          "643975",
+          "643976",
+          "6817"
+        ],
+        "paper_nct": [
+          "NCT00903799",
+          "NCT02159586",
+          "NCT02658656",
+          "NCT03184259",
+          "NCT03395717",
+          "NCT03876288",
+          "NCT04100486",
+          "NCT04200313",
+          "NCT05047289",
+          "NCT05250830",
+          "NCT05381116",
+          "NCT05397951",
+          "NCT05669547",
+          "NCT06081231",
+          "NCT06107010",
+          "NCT06836375",
+          "NCT07011147",
+          "NCT07556237",
+          "NCT07835685",
+          "NCT07884591"
+        ],
+        "json_chembl_count": 197,
+        "json_cid_count": 19,
+        "json_nct_count": 61
+      },
+      "errors": []
+    },
+    {
+      "id": "T3.4_physics_constants_grounding",
+      "tier": 3,
+      "name": "Quantitative constants grounding (physics.py <-> main.tex)",
+      "status": "PASS",
+      "duration_sec": 0.0612,
+      "details": {
+        "extracted_constants": {
+          "stack_cells": 48.0,
+          "reservoir_ml": 40.0,
+          "water_tank_ml": 30.0,
+          "colon_cap_ml": 18.0,
+          "cap_capacitance_f": 0.5,
+          "tendon_elastic_return_pct": 36.0,
+          "adc_step_mv": 0.0625,
+          "kalman_q": 0.01,
+          "kalman_r": 0.1,
+          "cod_energy_kj_per_g": 14.5,
+          "pump_min_ul_min": 73.0,
+          "pump_span_ul_min": 250.0,
+          "load_min_ohm": 300.0,
+          "load_max_ohm": 18000.0,
+          "pump_max_ul_min": 500.0
+        },
+        "checked_constants": {
+          "stack_cells": true,
+          "reservoir_ml": true,
+          "water_tank_ml": true,
+          "colon_cap_ml": true,
+          "cap_capacitance_f": true,
+          "tendon_elastic_return_pct": true,
+          "kalman_q": true,
+          "kalman_r": true,
+          "cod_energy_kj_per_g": true,
+          "pump_min_ul_min": true,
+          "pump_max_ul_min": true,
+          "load_min_ohm": true,
+          "adc_step_mv": true,
+          "load_max_ohm": true
+        },
+        "contradictions": []
+      },
+      "errors": []
+    }
+  ]
+}
